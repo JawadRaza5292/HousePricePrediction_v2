@@ -47,3 +47,6 @@ A complete Flask-based web application that predicts house prices for Pakistani 
 - static/css/style.css: Responsive styling
 - static/js/script.js: Frontend interaction and AJAX prediction
 - model/house_price_model.pkl: Pre-trained house price model
+
+
+<img width="1600" height="744" alt="WhatsApp Image 2026-07-09 at 11 34 00 AM" src="https://github.com/user-attachments/assets/86bbf505-6c1c-481c-b287-72ff0603ba14" />
