@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="hero-card">
+            <div class="hero-content">
+                <p class="eyebrow">AI Powered Real Estate Analytics</p>
+                <h1>House Price Prediction System</h1>
+                <p class="hero-text">
+                    Estimate property values in Pakistan with a professional, responsive dashboard built for university portfolios and deployment-ready web apps.
+                </p>
+            </div>
+            <div class="hero-badge">
+                <span>Live Prediction</span>
+                <strong>Flask + ML</strong>
+            </div>
+        </header>
+
+        <main class="content-grid">
+            <section class="panel form-panel">
+                <div class="panel-header">
+                    <h2>Property Details</h2>
+                    <p>Fill in the property features to generate an instant estimate.</p>
+                </div>
+
+                <form id="predictionForm" class="prediction-form">
+                    <div class="form-grid">
+                        <label>
+                            <span>City</span>
+                            <select name="city" required>
+                                <option value="">Select city</option>
+                                <option>Karachi</option>
+                                <option>Hyderabad</option>
+                                <option>Sukkur</option>
+                                <option>Nawabshah</option>
+                                <option>Larkana</option>
+                                <option>Mirpurkhas</option>
+                                <option>Khairpur</option>
+                                <option>Jacobabad</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Area (sqft)</span>
+                            <input type="number" name="area_sqft" min="100" step="0.01" placeholder="e.g. 2500" required>
+                        </label>
+
+                        <label>
+                            <span>Bedrooms</span>
+                            <input type="number" name="bedrooms" min="1" step="1" placeholder="e.g. 3" required>
+                        </label>
+
+                        <label>
+                            <span>Bathrooms</span>
+                            <input type="number" name="bathrooms" min="1" step="1" placeholder="e.g. 2" required>
+                        </label>
+
+                        <label>
+                            <span>Floors</span>
+                            <input type="number" name="floors" min="1" step="1" placeholder="e.g. 2" required>
+                        </label>
+
+                        <label>
+                            <span>Garage</span>
+                            <select name="garage" required>
+                                <option value="">Select</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Age (years)</span>
+                            <input type="number" name="age" min="0" step="1" placeholder="e.g. 5" required>
+                        </label>
+
+                        <label>
+                            <span>Furnished</span>
+                            <select name="furnished" required>
+                                <option value="">Select</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Solar System</span>
+                            <select name="solar_system" required>
+                                <option value="">Select</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Electricity Backup</span>
+                            <select name="electricity_backup" required>
+                                <option value="">Select</option>
+                                <option value="Yes">Yes</option>
+                                <option value="No">No</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            <span>Road Width</span>
+                            <input type="number" name="road_width" min="0" step="0.01" placeholder="e.g. 30" required>
+                        </label>
+
+                        <label>
+                            <span>Distance to City (km)</span>
+                            <input type="number" name="distance_city" min="0" step="0.01" placeholder="e.g. 15" required>
+                        </label>
+
+                        <label>
+                            <span>Nearby School</span>
+                            <input type="number" name="nearby_school" min="0" step="0.1" placeholder="e.g. 1" required>
+                        </label>
+
+                        <label>
+                            <span>Nearby Hospital</span>
+                            <input type="number" name="nearby_hospital" min="0" step="0.1" placeholder="e.g. 2" required>
+                        </label>
+
+                        <label>
+                            <span>Nearby Market</span>
+                            <input type="number" name="nearby_market" min="0" step="0.1" placeholder="e.g. 3" required>
+                        </label>
+
+                        <label>
+                            <span>Property Type</span>
+                            <select name="property_type" required>
+                                <option value="">Select type</option>
+                                <option>House</option>
+                                <option>Apartment</option>
+                                <option>Villa</option>
+                            </select>
+                        </label>
+                    </div>
+
+                    <div class="form-actions">
+                        <button id="predictBtn" type="submit" class="primary-btn">Predict Price</button>
+                        <div id="loadingState" class="loading-state" aria-live="polite">
+                            <span class="spinner"></span>
+                            <span>Predicting...</span>
+                        </div>
+                    </div>
+
+                    <p id="formError" class="form-error" role="alert"></p>
+                </form>
+            </section>
+
+            <aside class="panel result-panel">
+                <div class="result-header">
+                    <h2>Estimated Value</h2>
+                    <p>Your AI-generated market valuation will appear here.</p>
+                </div>
+                <div id="predictionResult" class="prediction-result">
+                    <span class="placeholder-text">Enter your property details and press Predict Price.</span>
+                </div>
+                <div class="insight-card">
+                    <h3>What this app uses</h3>
+                    <ul>
+                        <li>Pre-trained regression model</li>
+                        <li>Responsive Flask web interface</li>
+                        <li>Instant prediction with validation</li>
+                    </ul>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
