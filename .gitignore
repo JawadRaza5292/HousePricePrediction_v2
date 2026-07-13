@@ -1,0 +1,31 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Database files
+database/
+*.db
+
+# Logs
+logs/
+*.log
+
+# Export files
+exports/
+
+# Raw datasets
+dataset/raw_data/
+
+# Backup folders
+scraper_backup/
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary validation files
+validate_yaml.py
