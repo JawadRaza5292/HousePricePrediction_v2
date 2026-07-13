@@ -12,6 +12,7 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+
 from collector.cleaner import PropertyCleaner
 from collector.database import DatabaseManager
 from collector.logger import get_logger
@@ -32,12 +33,13 @@ class PropertyImporter:
         self.cleaner = PropertyCleaner()
         self.validator = PropertyValidator()
 
+
     def import_file(
         self,
         file_path: str
     ) -> dict[str, int]:
         """
-        Import property dataset from CSV or XLSX file.
+        Import CSV/XLSX file into database.
         """
 
         logger.info(
@@ -50,9 +52,8 @@ class PropertyImporter:
             path = Path(file_path)
 
             if not path.exists():
-                raise FileNotFoundError(
-                    file_path
-                )
+                raise FileNotFoundError(file_path)
+
 
             if path.suffix.lower() == ".csv":
 
@@ -60,11 +61,13 @@ class PropertyImporter:
                     str(path)
                 )
 
+
             elif path.suffix.lower() == ".xlsx":
 
                 records = self.read_excel(
                     str(path)
                 )
+
 
             else:
 
@@ -72,9 +75,11 @@ class PropertyImporter:
                     "Unsupported file format"
                 )
 
+
             return self.import_records(
                 records
             )
+
 
         except Exception as exc:
 
@@ -84,21 +89,31 @@ class PropertyImporter:
             )
 
             return {
+
                 "total_records": 0,
                 "imported": 0,
                 "failed": 0,
                 "duplicates": 0,
+
             }
+
+
+        finally:
+
+            self.database_manager.close()
+
+
 
     def read_csv(
         self,
         file_path: str
     ) -> list[dict[str, Any]]:
         """
-        Read CSV file into dictionary records.
+        Read CSV records.
         """
 
-        records: list[dict[str, Any]] = []
+        records = []
+
 
         try:
 
@@ -109,9 +124,11 @@ class PropertyImporter:
                 newline=""
             ) as file:
 
+
                 reader = csv.DictReader(
                     file
                 )
+
 
                 for row in reader:
 
@@ -119,10 +136,12 @@ class PropertyImporter:
                         dict(row)
                     )
 
+
             logger.info(
                 "CSV records loaded: %s",
                 len(records)
             )
+
 
         except Exception as exc:
 
@@ -131,17 +150,21 @@ class PropertyImporter:
                 exc
             )
 
+
         return records
+
+
 
     def read_excel(
         self,
         file_path: str
     ) -> list[dict[str, Any]]:
         """
-        Read Excel workbook into dictionary records.
+        Read Excel records.
         """
 
-        records: list[dict[str, Any]] = []
+        records = []
+
 
         try:
 
@@ -151,42 +174,63 @@ class PropertyImporter:
                 data_only=True
             )
 
+
             sheet = workbook.active
 
-            rows = list(
-                sheet.values
+
+            rows = sheet.iter_rows(
+                values_only=True
             )
 
-            if not rows:
-                return records
+
+            headers = next(rows)
+
 
             headers = [
-                str(header)
-                for header in rows[0]
+
+                str(header).strip()
+
+                if header
+
+                else ""
+
+                for header in headers
+
             ]
 
-            for row in rows[1:]:
+
+            for row in rows:
+
 
                 record = {}
+
 
                 for index, header in enumerate(headers):
 
                     record[header] = (
+
                         row[index]
+
                         if index < len(row)
+
                         else None
+
                     )
+
 
                 records.append(
                     record
                 )
 
+
             workbook.close()
+
 
             logger.info(
                 "Excel records loaded: %s",
                 len(records)
             )
+
 
         except Exception as exc:
 
@@ -195,7 +239,10 @@ class PropertyImporter:
                 exc
             )
 
+
         return records
+
+
 
     def row_to_property(
         self,
@@ -306,40 +353,56 @@ class PropertyImporter:
             description=str(
                 row.get("description") or ""
             ),
+
         )
+
+
 
     def import_records(
         self,
         records: list[dict[str, Any]]
     ) -> dict[str, int]:
         """
-        Clean, validate and store records.
+        Clean, validate and insert records.
         """
 
         self.database_manager.create_tables()
 
+
         result = {
+
             "total_records": len(records),
+
             "imported": 0,
+
             "failed": 0,
+
             "duplicates": 0,
+
         }
+
+
 
         for record in records:
 
+
             try:
+
 
                 property_obj = self.row_to_property(
                     record
                 )
 
+
                 cleaned_property = self.cleaner.clean(
                     property_obj
                 )
 
+
                 validation = self.validator.validate(
                     cleaned_property
                 )
+
 
                 if not validation["valid"]:
 
@@ -348,25 +411,29 @@ class PropertyImporter:
                     continue
 
 
-                inserted = (
-                    self.database_manager.insert_property(
-                        cleaned_property
-                    )
+
+                inserted = self.database_manager.insert_property(
+                    cleaned_property
                 )
+
 
 
                 if inserted:
 
                     result["imported"] += 1
 
+
                 else:
 
                     result["duplicates"] += 1
 
 
+
             except Exception as exc:
 
+
                 result["failed"] += 1
+
 
                 logger.exception(
                     "Record processing failed: %s",
@@ -374,12 +441,15 @@ class PropertyImporter:
                 )
 
 
+
         logger.info(
-            "Import finished: %s",
+            "Import completed: %s",
             result
         )
 
+
         return result
+
 
 
     def _safe_int(
@@ -395,11 +465,18 @@ class PropertyImporter:
             if value is None:
                 return None
 
-            return int(float(str(value).replace(",", "")))
+
+            return int(
+                float(
+                    str(value).replace(",", "")
+                )
+            )
+
 
         except Exception:
 
             return None
+
 
 
     def _safe_float(
@@ -415,9 +492,11 @@ class PropertyImporter:
             if value is None:
                 return None
 
+
             return float(
                 str(value).replace(",", "")
             )
+
 
         except Exception:
 
@@ -425,7 +504,10 @@ class PropertyImporter:
 
 
 
+
+
 if __name__ == "__main__":
+
 
     importer = PropertyImporter()
 
@@ -441,6 +523,7 @@ if __name__ == "__main__":
     print(
         "=============================================="
     )
+
 
     print(
         "Supported Formats:"
@@ -468,6 +551,7 @@ if __name__ == "__main__":
             "SUCCESS"
         )
 
+
     except Exception as exc:
 
         logger.exception(
@@ -479,9 +563,11 @@ if __name__ == "__main__":
             "FAILED"
         )
 
+
     finally:
 
         importer.database_manager.close()
+
 
 
     print(
