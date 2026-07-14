@@ -187,8 +187,7 @@ Content-Type: application/json
    gunicorn app:app
    ```
 4. Deploy and open the service URL
-
----
+(https://house-price-prediction-v2.vercel.app/)
 
 ## 📸 Screenshots
 
