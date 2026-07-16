@@ -1,0 +1,1201 @@
+house_id,source,listing_url,collection_date,city,area,area_sqft,bedrooms,bathrooms,floors,garage,age,furnished,solar_system,electricity_backup,road_width,distance_city,nearby_school,nearby_hospital,nearby_market,property_type,house_price
+NAW-0001,Graana.com,https://zameen.com/nawabshah/c2354384,2024-04-24,Nawabshah,Model Town,3862.8,2,2,1,Yes,21,Yes,No,Yes,16.9,5.9,Yes,Yes,No,Flat,12433000
+NAW-0002,OLX.com.pk,https://zameen.com/nawabshah/0cb4f7dc,2024-01-07,Nawabshah,Qasimabad,3671.8,3,3,1,Yes,30,No,Yes,Yes,39.7,9.3,No,No,Yes,Penthouse,12648000
+NAW-0003,Zameen.com,https://zameen.com/nawabshah/f171403f,2025-01-22,Nawabshah,Model Town,3029.0,6,5,2,Yes,22,Yes,Yes,Yes,65.2,24.6,Yes,Yes,No,Upper Portion,12522000
+NAW-0004,OLX.com.pk,https://zameen.com/nawabshah/43f8919a,2024-06-15,Nawabshah,New Nawabshah,2163.2,6,3,3,Yes,19,Yes,Yes,Yes,45,7.1,Yes,No,Yes,Flat,20258000
+NAW-0005,OLX.com.pk,https://zameen.com/nawabshah/fe37799d,2025-02-14,Nawabshah,New Nawabshah,891.2,5,3,1,No,12,No,Yes,No,24.1,18.8,No,No,No,Upper Portion,7606000
+NAW-0006,Zameen.com,https://zameen.com/nawabshah/ce80b112,2025-06-05,Nawabshah,Satellite Town,1000.0,1,1,1,Yes,25,No,Yes,No,39.8,24.9,No,Yes,Yes,Penthouse,21581000
+NAW-0007,OLX.com.pk,https://zameen.com/nawabshah/2706b379,2024-12-14,Nawabshah,Model Town,1891.4,2,4,1,No,16,Yes,Yes,No,69.7,12.9,Yes,Yes,No,Flat,14327000
+NAW-0008,Graana.com,https://zameen.com/nawabshah/d11f29a8,2024-01-01,Nawabshah,Peoples Colony,2026.3,1,1,2,No,7,Yes,Yes,Yes,20.6,12.4,Yes,Yes,Yes,Penthouse,12981000
+NAW-0009,Graana.com,https://zameen.com/nawabshah/2934833a,2024-06-18,Nawabshah,New Nawabshah,2921.8,5,4,1,Yes,22,No,No,No,43.5,13.2,Yes,Yes,Yes,House,10100000
+NAW-0010,Graana.com,https://zameen.com/nawabshah/05976247,2024-08-23,Nawabshah,Peoples Colony,1569.0,1,1,1,Yes,28,Yes,No,Yes,48.4,7.3,No,Yes,Yes,Penthouse,22646000
+NAW-0011,Graana.com,https://zameen.com/nawabshah/e9384b27,2025-04-29,Nawabshah,Qasimabad,4052.3,4,2,1,Yes,21,No,No,No,41.7,21.7,Yes,Yes,Yes,Lower Portion,18292000
+NAW-0012,Zameen.com,https://zameen.com/nawabshah/395e665d,2024-09-11,Nawabshah,Qasimabad,1436.9,4,2,2,Yes,8,No,Yes,Yes,43.8,21.6,Yes,Yes,Yes,House,22454000
+NAW-0013,Zameen.com,https://zameen.com/nawabshah/31ed4245,2024-06-19,Nawabshah,Satellite Town,2736.8,2,4,1,Yes,12,Yes,No,No,75.2,19.7,No,No,No,Flat,6988000
+NAW-0014,Zameen.com,https://zameen.com/nawabshah/74395f50,2024-02-29,Nawabshah,Peoples Colony,3837.2,1,3,1,Yes,18,No,Yes,Yes,77.5,2.5,Yes,Yes,Yes,Penthouse,21098000
+NAW-0015,OLX.com.pk,https://zameen.com/nawabshah/ac0114d9,2024-05-02,Nawabshah,Peoples Colony,1683.3,5,1,3,Yes,13,No,No,Yes,58.5,8.2,No,No,Yes,Penthouse,16556000
+NAW-0016,OLX.com.pk,https://zameen.com/nawabshah/198082c6,2024-11-19,Nawabshah,Model Town,641.0,5,5,1,Yes,17,Yes,No,Yes,75.7,22.1,Yes,No,No,Flat,12202000
+NAW-0017,Graana.com,https://zameen.com/nawabshah/00370d79,2024-11-05,Nawabshah,Peoples Colony,4929.0,6,5,1,No,29,Yes,Yes,No,22.5,3.1,Yes,No,No,Farm House,7423000
+NAW-0018,OLX.com.pk,https://zameen.com/nawabshah/c7f11bd3,2024-07-27,Nawabshah,New Nawabshah,2823.8,3,1,1,No,26,No,Yes,Yes,36.7,3.7,No,Yes,No,Farm House,17819000
+NAW-0019,Graana.com,https://zameen.com/nawabshah/b474f796,2024-01-10,Nawabshah,Model Town,931.1,6,2,3,Yes,26,No,Yes,No,23.3,8.1,Yes,No,Yes,Penthouse,8240000
+NAW-0020,Zameen.com,https://zameen.com/nawabshah/f39b46a0,2024-12-28,Nawabshah,Peoples Colony,4490.2,4,5,3,Yes,29,Yes,Yes,Yes,72.3,1.1,No,No,Yes,Upper Portion,6343000
+NAW-0021,Graana.com,https://zameen.com/nawabshah/8b9f4f8f,2024-04-20,Nawabshah,Satellite Town,4437.5,4,2,1,No,11,No,Yes,Yes,16.5,5.2,No,No,Yes,Upper Portion,10374000
+NAW-0022,Graana.com,https://zameen.com/nawabshah/3cc5aad1,2025-02-13,Nawabshah,Peoples Colony,2057.1,1,1,2,Yes,18,No,Yes,Yes,53.8,9,No,No,Yes,Lower Portion,21890000
+NAW-0023,Zameen.com,https://zameen.com/nawabshah/c5d34c17,2024-09-17,Nawabshah,Model Town,3718.7,1,5,3,Yes,11,No,Yes,No,55.5,16.8,Yes,No,No,Penthouse,11576000
+NAW-0024,OLX.com.pk,https://zameen.com/nawabshah/576094f1,2024-10-29,Nawabshah,Peoples Colony,1160.1,4,4,3,Yes,19,No,No,Yes,34.8,5.6,No,No,No,Lower Portion,17188000
+NAW-0025,Graana.com,https://zameen.com/nawabshah/55126907,2025-04-29,Nawabshah,Qasimabad,3498.9,3,5,3,No,2,Yes,No,Yes,67.4,4.1,Yes,Yes,No,Farm House,20844000
+NAW-0026,Zameen.com,https://zameen.com/nawabshah/59ea0736,2025-04-11,Nawabshah,Satellite Town,4499.0,5,2,3,No,15,No,Yes,Yes,57.6,0.6,Yes,No,Yes,Flat,19886000
+NAW-0027,Graana.com,https://zameen.com/nawabshah/cd3e1472,2025-06-14,Nawabshah,Satellite Town,821.0,2,1,2,Yes,25,No,No,No,54.8,18.1,No,No,Yes,Penthouse,21091000
+NAW-0028,OLX.com.pk,https://zameen.com/nawabshah/872851d4,2024-09-22,Nawabshah,Qasimabad,4295.4,3,5,2,Yes,8,No,Yes,No,30.2,8.7,Yes,Yes,Yes,Flat,11044000
+NAW-0029,Zameen.com,https://zameen.com/nawabshah/de2b0b06,2024-08-07,Nawabshah,Model Town,2425.4,3,5,2,No,1,Yes,No,No,73.8,14.8,Yes,No,No,House,22798000
+NAW-0030,OLX.com.pk,https://zameen.com/nawabshah/6c8fa27f,2025-02-03,Nawabshah,Satellite Town,2968.2,6,5,3,Yes,15,Yes,No,No,46.6,10,No,Yes,No,Flat,23595000
+NAW-0031,Graana.com,https://zameen.com/nawabshah/4a99f0b9,2024-01-28,Nawabshah,Satellite Town,3204.3,6,1,1,No,4,No,Yes,Yes,31.9,8.5,No,No,No,Lower Portion,8843000
+NAW-0032,OLX.com.pk,https://zameen.com/nawabshah/f452aca6,2024-09-15,Nawabshah,Model Town,2669.4,6,5,1,No,7,Yes,Yes,Yes,76.7,5.4,Yes,Yes,Yes,Flat,12945000
+NAW-0033,Zameen.com,https://zameen.com/nawabshah/a581b56e,2024-08-11,Nawabshah,Satellite Town,3677.6,3,2,3,Yes,24,Yes,No,Yes,52.6,23.3,No,No,Yes,House,15434000
+NAW-0034,Graana.com,https://zameen.com/nawabshah/0b188ad0,2024-09-05,Nawabshah,Model Town,3667.6,3,5,1,Yes,11,No,No,Yes,47.9,8.9,No,No,Yes,Lower Portion,23177000
+NAW-0035,Graana.com,https://zameen.com/nawabshah/d273f171,2025-04-15,Nawabshah,Qasimabad,2516.1,6,5,3,No,19,No,No,No,68.7,15,No,Yes,Yes,Upper Portion,21514000
+NAW-0036,Zameen.com,https://zameen.com/nawabshah/a365b063,2025-04-20,Nawabshah,Peoples Colony,3285.5,4,3,1,No,27,No,Yes,No,28.8,20,No,No,No,Farm House,3213000
+NAW-0037,Zameen.com,https://zameen.com/nawabshah/49241566,2024-03-28,Nawabshah,Qasimabad,3768.3,4,5,1,No,20,No,No,Yes,21,5.9,Yes,No,No,Lower Portion,14623000
+NAW-0038,OLX.com.pk,https://zameen.com/nawabshah/b51e774d,2025-03-11,Nawabshah,Peoples Colony,2055.5,6,4,2,No,8,Yes,Yes,Yes,35.5,18.7,Yes,Yes,Yes,Penthouse,13168000
+NAW-0039,Graana.com,https://zameen.com/nawabshah/3ea1611a,2025-06-21,Nawabshah,Peoples Colony,1845.2,1,2,2,Yes,11,Yes,No,Yes,61,3.6,Yes,Yes,No,Penthouse,22826000
+NAW-0040,Graana.com,https://zameen.com/nawabshah/a5452c3f,2025-05-17,Nawabshah,Model Town,4440.0,5,3,2,No,14,No,Yes,Yes,31.4,21.6,Yes,Yes,No,Lower Portion,4556000
+NAW-0041,Graana.com,https://zameen.com/nawabshah/a678c602,2024-02-24,Nawabshah,Qasimabad,1256.5,5,3,1,Yes,3,No,Yes,No,44.3,11.3,No,No,Yes,Farm House,23162000
+NAW-0042,Zameen.com,https://zameen.com/nawabshah/62ef0147,2024-07-31,Nawabshah,Qasimabad,1764.4,1,2,1,Yes,17,Yes,Yes,Yes,41.6,17.4,No,No,Yes,Flat,9050000
+NAW-0043,OLX.com.pk,https://zameen.com/nawabshah/7d5f0ca3,2025-04-09,Nawabshah,Model Town,3624.5,3,5,3,Yes,13,Yes,Yes,Yes,74,20.8,Yes,Yes,Yes,Upper Portion,15496000
+NAW-0044,Graana.com,https://zameen.com/nawabshah/ee69ec22,2024-10-22,Nawabshah,Satellite Town,1147.2,6,3,3,No,30,No,No,No,20.2,1.5,No,No,No,House,4918000
+NAW-0045,Graana.com,https://zameen.com/nawabshah/b95fe796,2024-01-22,Nawabshah,New Nawabshah,3135.5,2,4,3,No,29,No,Yes,No,56.3,12.5,Yes,No,No,Lower Portion,9999000
+NAW-0046,Graana.com,https://zameen.com/nawabshah/3b8ac8d8,2024-04-17,Nawabshah,Qasimabad,2051.1,6,4,2,No,26,Yes,No,Yes,35.4,8.4,No,Yes,No,Lower Portion,4138000
+NAW-0047,Graana.com,https://zameen.com/nawabshah/d267df73,2025-01-05,Nawabshah,Peoples Colony,3928.3,6,4,1,Yes,8,Yes,No,No,72.3,12.4,Yes,Yes,Yes,Upper Portion,14568000
+NAW-0048,Graana.com,https://zameen.com/nawabshah/33e319aa,2025-02-21,Nawabshah,Model Town,1588.7,1,4,1,Yes,15,No,No,No,69.3,24.5,Yes,No,Yes,Lower Portion,7003000
+NAW-0049,Graana.com,https://zameen.com/nawabshah/90762120,2025-06-04,Nawabshah,Qasimabad,4401.7,3,4,2,No,26,Yes,No,No,69.4,14.7,No,Yes,No,Farm House,13171000
+NAW-0050,OLX.com.pk,https://zameen.com/nawabshah/5cf231d7,2025-01-21,Nawabshah,Satellite Town,4704.5,2,2,3,No,7,No,Yes,No,63.4,17.8,No,No,Yes,Lower Portion,23261000
+NAW-0051,Zameen.com,https://zameen.com/nawabshah/6a45b76e,2025-05-29,Nawabshah,Peoples Colony,2060.8,1,4,1,No,0,Yes,No,Yes,19.9,19.6,No,No,No,Penthouse,4687000
+NAW-0052,OLX.com.pk,https://zameen.com/nawabshah/0451d78f,2025-01-24,Nawabshah,New Nawabshah,3357.9,4,5,1,Yes,7,No,Yes,Yes,43.2,2.9,Yes,No,Yes,Penthouse,9289000
+NAW-0053,Zameen.com,https://zameen.com/nawabshah/451fa49e,2024-02-17,Nawabshah,New Nawabshah,4103.0,3,3,2,No,4,Yes,No,Yes,26,2.4,No,Yes,No,Farm House,6005000
+NAW-0054,OLX.com.pk,https://zameen.com/nawabshah/d261a8ae,2024-09-17,Nawabshah,Satellite Town,1723.4,1,4,2,Yes,2,No,No,No,56.5,10.9,No,No,No,Flat,23987000
+NAW-0055,OLX.com.pk,https://zameen.com/nawabshah/0db3b6f3,2024-04-19,Nawabshah,Qasimabad,2278.0,3,5,2,No,0,No,No,Yes,51.8,17.3,Yes,No,No,Flat,15748000
+NAW-0056,OLX.com.pk,https://zameen.com/nawabshah/4c820dd2,2024-08-12,Nawabshah,Qasimabad,3331.9,6,2,3,Yes,28,Yes,No,No,17.2,9.4,Yes,Yes,No,Upper Portion,18697000
+NAW-0057,Zameen.com,https://zameen.com/nawabshah/bd71e2b5,2024-07-24,Nawabshah,Qasimabad,4060.7,3,5,3,No,26,Yes,No,No,77.9,7.7,No,Yes,No,House,5956000
+NAW-0058,Zameen.com,https://zameen.com/nawabshah/171e8821,2025-02-10,Nawabshah,Peoples Colony,2209.4,4,1,2,Yes,14,No,No,No,68.5,23.5,Yes,Yes,No,House,16010000
+NAW-0059,Graana.com,https://zameen.com/nawabshah/57b41f3d,2024-12-01,Nawabshah,Peoples Colony,1574.0,1,4,3,No,20,No,Yes,Yes,17.9,1.4,No,Yes,Yes,Flat,21632000
+NAW-0060,Zameen.com,https://zameen.com/nawabshah/f6031b73,2025-02-01,Nawabshah,Satellite Town,2232.5,6,5,2,Yes,28,No,Yes,No,55,23.5,No,Yes,No,Flat,12311000
+NAW-0061,Zameen.com,https://zameen.com/nawabshah/eddcf48b,2025-01-06,Nawabshah,Model Town,4916.1,3,5,3,No,1,No,No,Yes,77.9,23.8,No,Yes,Yes,Penthouse,16429000
+NAW-0062,Zameen.com,https://zameen.com/nawabshah/8990324c,2024-02-21,Nawabshah,New Nawabshah,1671.7,2,5,1,Yes,26,Yes,Yes,Yes,36.4,4.1,Yes,No,Yes,Flat,14345000
+NAW-0063,Zameen.com,https://zameen.com/nawabshah/0cdfae0c,2024-04-22,Nawabshah,Model Town,1179.9,3,2,3,No,0,Yes,No,Yes,23.2,10.8,Yes,Yes,No,Lower Portion,19338000
+NAW-0064,Graana.com,https://zameen.com/nawabshah/8ca5afd8,2024-04-21,Nawabshah,Satellite Town,2816.9,5,1,3,No,14,Yes,Yes,No,70.1,10.9,Yes,No,No,House,21885000
+NAW-0065,OLX.com.pk,https://zameen.com/nawabshah/987ec081,2024-05-31,Nawabshah,Model Town,1155.2,5,5,3,No,12,No,No,No,21.4,17.7,Yes,No,No,Flat,11690000
+NAW-0066,OLX.com.pk,https://zameen.com/nawabshah/dc776326,2025-02-12,Nawabshah,Satellite Town,3810.3,3,4,2,No,11,Yes,No,Yes,20.9,2.6,No,Yes,No,Flat,14684000
+NAW-0067,Graana.com,https://zameen.com/nawabshah/c87a6f5e,2024-12-03,Nawabshah,Model Town,2407.6,6,4,3,Yes,30,No,No,No,21.7,12.9,Yes,No,Yes,House,10352000
+NAW-0068,Graana.com,https://zameen.com/nawabshah/3f4b0b05,2025-01-11,Nawabshah,Model Town,3955.5,5,2,2,Yes,19,No,Yes,Yes,32.8,19.2,No,No,Yes,Flat,21267000
+NAW-0069,Graana.com,https://zameen.com/nawabshah/374ad89e,2025-02-14,Nawabshah,Model Town,1224.2,6,1,1,Yes,12,No,No,No,25.2,8.1,No,Yes,Yes,Flat,6306000
+NAW-0070,Graana.com,https://zameen.com/nawabshah/16b5aebd,2024-02-20,Nawabshah,Model Town,1797.3,6,4,2,No,13,No,Yes,Yes,37.4,3.2,No,No,Yes,Flat,11301000
+NAW-0071,Graana.com,https://zameen.com/nawabshah/588e0a15,2024-02-26,Nawabshah,Model Town,1499.5,2,2,2,No,10,Yes,Yes,No,63.6,4.8,No,Yes,No,House,11338000
+NAW-0072,Graana.com,https://zameen.com/nawabshah/59aa4eeb,2024-02-13,Nawabshah,Satellite Town,682.5,1,3,3,No,18,No,No,No,22.5,1,No,Yes,No,Penthouse,22315000
+NAW-0073,Zameen.com,https://zameen.com/nawabshah/87fe0dd2,2025-03-23,Nawabshah,Model Town,1670.6,5,4,3,Yes,12,No,No,Yes,36.6,4.6,Yes,Yes,No,Upper Portion,18275000
+NAW-0074,Graana.com,https://zameen.com/nawabshah/dcadfbe3,2024-05-31,Nawabshah,Qasimabad,1052.3,3,2,1,Yes,24,Yes,Yes,No,45.2,14.3,No,No,No,Flat,12235000
+NAW-0075,OLX.com.pk,https://zameen.com/nawabshah/70997161,2025-03-28,Nawabshah,New Nawabshah,4103.9,5,1,2,Yes,9,No,No,Yes,18.7,20.9,Yes,Yes,No,Lower Portion,15187000
+NAW-0076,Graana.com,https://zameen.com/nawabshah/7059ced7,2024-02-12,Nawabshah,Satellite Town,4599.8,5,2,2,No,16,Yes,Yes,No,21.7,22.5,No,Yes,Yes,House,8203000
+NAW-0077,OLX.com.pk,https://zameen.com/nawabshah/eb1efb40,2025-03-25,Nawabshah,Peoples Colony,2900.1,2,3,2,No,12,No,No,Yes,66.3,16.4,Yes,No,Yes,Farm House,17246000
+NAW-0078,OLX.com.pk,https://zameen.com/nawabshah/b868003b,2024-09-15,Nawabshah,Peoples Colony,4442.4,3,1,3,Yes,29,No,No,No,23.4,17.9,Yes,No,No,Penthouse,19625000
+NAW-0079,Zameen.com,https://zameen.com/nawabshah/1206cc66,2025-06-23,Nawabshah,Model Town,3442.5,4,5,2,Yes,11,No,Yes,Yes,37.2,19.3,Yes,Yes,Yes,Flat,4620000
+NAW-0080,Zameen.com,https://zameen.com/nawabshah/cf0be8f3,2025-06-03,Nawabshah,Peoples Colony,4274.5,5,1,3,No,28,Yes,No,Yes,25.5,20.9,Yes,No,Yes,Lower Portion,10650000
+NAW-0081,Graana.com,https://zameen.com/nawabshah/8e726db3,2024-08-31,Nawabshah,Satellite Town,3286.6,6,4,1,Yes,9,No,Yes,No,59.1,14.5,No,No,No,Lower Portion,13561000
+NAW-0082,OLX.com.pk,https://zameen.com/nawabshah/a0017595,2024-06-14,Nawabshah,Qasimabad,4125.5,2,3,1,No,27,No,Yes,Yes,33.5,19.2,No,No,Yes,Lower Portion,4926000
+NAW-0083,Zameen.com,https://zameen.com/nawabshah/917eb77a,2025-04-06,Nawabshah,New Nawabshah,4694.1,4,1,2,No,7,No,Yes,No,29.6,8.3,Yes,No,Yes,Flat,3804000
+NAW-0084,OLX.com.pk,https://zameen.com/nawabshah/d30c26b5,2024-05-22,Nawabshah,Satellite Town,2573.8,1,1,1,No,6,Yes,No,Yes,65.5,6.3,Yes,Yes,Yes,Lower Portion,16418000
+NAW-0085,Graana.com,https://zameen.com/nawabshah/3bb7e927,2025-04-13,Nawabshah,Model Town,1087.8,4,5,3,Yes,20,Yes,Yes,No,42.9,15.6,Yes,No,Yes,Penthouse,17033000
+NAW-0086,Graana.com,https://zameen.com/nawabshah/e77f5797,2025-01-04,Nawabshah,Model Town,4795.0,5,5,3,Yes,12,No,Yes,No,78.8,6.7,Yes,No,Yes,Upper Portion,8064000
+NAW-0087,Graana.com,https://zameen.com/nawabshah/ceebd199,2024-04-16,Nawabshah,Peoples Colony,3834.8,3,2,1,No,17,No,Yes,No,78.8,12.2,Yes,Yes,Yes,Penthouse,19300000
+NAW-0088,OLX.com.pk,https://zameen.com/nawabshah/4afbf43d,2024-02-07,Nawabshah,New Nawabshah,1487.0,2,1,2,No,16,No,No,No,17.4,16.3,No,No,Yes,Penthouse,9970000
+NAW-0089,Zameen.com,https://zameen.com/nawabshah/30843497,2025-01-11,Nawabshah,Satellite Town,4513.7,6,4,2,No,5,No,No,No,75.1,13.2,Yes,No,Yes,Lower Portion,15652000
+NAW-0090,Zameen.com,https://zameen.com/nawabshah/762c514a,2024-10-27,Nawabshah,New Nawabshah,1051.4,3,3,2,No,19,No,Yes,No,37.9,1.5,No,No,No,Penthouse,23581000
+NAW-0091,Zameen.com,https://zameen.com/nawabshah/050ab658,2024-03-17,Nawabshah,Satellite Town,2198.6,6,2,1,Yes,27,No,Yes,Yes,19.4,19.6,No,No,No,Farm House,3680000
+NAW-0092,Zameen.com,https://zameen.com/nawabshah/8fe15cf5,2025-04-05,Nawabshah,New Nawabshah,2236.9,1,5,1,No,12,No,No,Yes,77.4,1.1,Yes,No,No,Farm House,5473000
+NAW-0093,OLX.com.pk,https://zameen.com/nawabshah/46383ac1,2025-04-01,Nawabshah,Qasimabad,4984.0,3,4,1,Yes,4,Yes,No,Yes,73.4,11.4,Yes,No,No,Penthouse,4364000
+NAW-0094,Graana.com,https://zameen.com/nawabshah/7aa77879,2024-10-24,Nawabshah,New Nawabshah,4346.0,6,2,2,Yes,3,Yes,Yes,Yes,66.4,1.1,No,No,Yes,Farm House,21569000
+NAW-0095,Zameen.com,https://zameen.com/nawabshah/e0163b9b,2024-11-12,Nawabshah,Satellite Town,4998.2,6,4,3,No,24,No,Yes,Yes,78.2,16.2,No,No,No,Flat,21437000
+NAW-0096,Graana.com,https://zameen.com/nawabshah/1a8eed4b,2024-07-05,Nawabshah,Qasimabad,2503.5,1,1,3,Yes,9,Yes,Yes,No,75.8,6,No,Yes,No,Flat,16336000
+NAW-0097,Graana.com,https://zameen.com/nawabshah/6126cf27,2024-10-08,Nawabshah,Qasimabad,3350.1,5,5,1,Yes,18,Yes,Yes,No,69.8,14.3,Yes,Yes,Yes,Penthouse,19191000
+NAW-0098,OLX.com.pk,https://zameen.com/nawabshah/23c5417e,2024-08-03,Nawabshah,Peoples Colony,2433.0,6,1,2,No,20,No,No,Yes,67.3,17.3,No,No,Yes,Penthouse,4258000
+NAW-0099,OLX.com.pk,https://zameen.com/nawabshah/20ca3c33,2025-03-01,Nawabshah,Satellite Town,2643.5,3,5,1,No,27,No,No,No,23.5,9.6,Yes,No,Yes,Lower Portion,5573000
+NAW-0100,OLX.com.pk,https://zameen.com/nawabshah/29f193ea,2024-09-10,Nawabshah,Qasimabad,1026.0,3,4,3,No,7,Yes,No,No,27.3,4.4,No,No,No,Lower Portion,3487000
+NAW-0101,OLX.com.pk,https://zameen.com/nawabshah/2e9c3686,2025-06-01,Nawabshah,Satellite Town,4853.4,2,5,2,Yes,1,No,No,No,33.6,0.7,Yes,No,Yes,Upper Portion,18278000
+NAW-0102,OLX.com.pk,https://zameen.com/nawabshah/440e871b,2025-01-09,Nawabshah,Model Town,2362.6,5,5,1,No,17,No,Yes,No,47.8,19.2,No,Yes,Yes,House,11272000
+NAW-0103,OLX.com.pk,https://zameen.com/nawabshah/ee04bf72,2025-01-09,Nawabshah,Qasimabad,1475.9,5,4,3,Yes,1,Yes,Yes,No,67.3,13.2,Yes,Yes,No,Farm House,9689000
+NAW-0104,OLX.com.pk,https://zameen.com/nawabshah/ce1f911d,2024-11-02,Nawabshah,Peoples Colony,2080.0,5,5,2,No,15,Yes,No,No,58.8,24.5,No,Yes,No,Upper Portion,23308000
+NAW-0105,Graana.com,https://zameen.com/nawabshah/ab1a725f,2024-08-21,Nawabshah,Model Town,3167.5,2,5,3,No,4,Yes,Yes,Yes,27.4,11.3,No,Yes,No,Penthouse,7282000
+NAW-0106,Graana.com,https://zameen.com/nawabshah/c71421f7,2025-04-27,Nawabshah,Model Town,3705.4,5,2,3,No,21,No,No,No,77.2,11.8,No,No,No,Farm House,13168000
+NAW-0107,Zameen.com,https://zameen.com/nawabshah/9d0af578,2024-10-12,Nawabshah,Peoples Colony,1913.4,3,3,3,Yes,22,No,No,No,37.7,23.4,No,No,Yes,Farm House,17209000
+NAW-0108,OLX.com.pk,https://zameen.com/nawabshah/8b01894a,2025-02-08,Nawabshah,New Nawabshah,4800.3,2,3,1,No,30,Yes,No,No,57.6,18.8,Yes,Yes,No,Farm House,17620000
+NAW-0109,Zameen.com,https://zameen.com/nawabshah/95358279,2024-04-21,Nawabshah,Peoples Colony,3859.9,2,2,1,Yes,20,Yes,Yes,Yes,41.9,18.1,Yes,Yes,Yes,Farm House,23536000
+NAW-0110,Zameen.com,https://zameen.com/nawabshah/b3fe22d3,2025-02-20,Nawabshah,Satellite Town,2700.8,2,3,2,No,20,Yes,Yes,Yes,49.8,18.2,Yes,Yes,No,Flat,22612000
+NAW-0111,Zameen.com,https://zameen.com/nawabshah/fe92433c,2025-02-10,Nawabshah,Satellite Town,1419.8,6,3,1,Yes,9,Yes,No,No,44.5,16.2,No,Yes,No,Upper Portion,7049000
+NAW-0112,Zameen.com,https://zameen.com/nawabshah/aec18a1e,2024-12-04,Nawabshah,Qasimabad,3816.9,6,3,3,Yes,0,No,No,Yes,26.4,21.5,No,No,No,House,11417000
+NAW-0113,Zameen.com,https://zameen.com/nawabshah/564741ec,2024-07-08,Nawabshah,Qasimabad,2700.8,2,1,2,No,7,No,No,No,34.6,18.2,Yes,No,No,Penthouse,7962000
+NAW-0114,Graana.com,https://zameen.com/nawabshah/fa6d8907,2024-05-01,Nawabshah,Satellite Town,1949.9,4,5,3,No,22,Yes,No,No,55,5.9,Yes,No,Yes,Lower Portion,18702000
+NAW-0115,Graana.com,https://zameen.com/nawabshah/bd00eb4c,2025-01-17,Nawabshah,Satellite Town,3688.5,4,5,3,Yes,24,Yes,Yes,No,49.3,9.4,Yes,Yes,Yes,Farm House,14270000
+NAW-0116,Zameen.com,https://zameen.com/nawabshah/761b1331,2024-12-01,Nawabshah,Peoples Colony,2544.1,6,2,3,No,2,No,Yes,No,23.6,10.7,Yes,No,No,Penthouse,3457000
+NAW-0117,OLX.com.pk,https://zameen.com/nawabshah/edf0779d,2024-01-04,Nawabshah,Qasimabad,3144.6,1,4,2,Yes,17,Yes,Yes,No,17.1,10.5,Yes,No,No,Lower Portion,12419000
+NAW-0118,OLX.com.pk,https://zameen.com/nawabshah/6ecc56d6,2025-01-19,Nawabshah,Model Town,3604.0,6,5,1,No,3,Yes,No,Yes,62.3,6,Yes,Yes,No,Lower Portion,17143000
+NAW-0119,Graana.com,https://zameen.com/nawabshah/4f4ad14d,2025-03-10,Nawabshah,Peoples Colony,2268.8,2,2,2,No,4,No,Yes,Yes,17.1,16.7,Yes,Yes,Yes,House,5119000
+NAW-0120,Zameen.com,https://zameen.com/nawabshah/543554b2,2025-04-02,Nawabshah,Peoples Colony,3556.9,1,2,3,Yes,12,No,Yes,Yes,64,19.5,Yes,No,Yes,Penthouse,15098000
+NAW-0121,Graana.com,https://zameen.com/nawabshah/d0a82eab,2024-11-24,Nawabshah,Qasimabad,1927.8,2,5,1,No,9,No,Yes,Yes,55.7,11,No,Yes,No,Penthouse,17098000
+NAW-0122,Graana.com,https://zameen.com/nawabshah/0b99c56a,2024-11-22,Nawabshah,Satellite Town,2396.3,3,4,1,No,7,Yes,No,Yes,67.4,22.9,No,No,Yes,Lower Portion,8100000
+NAW-0123,Zameen.com,https://zameen.com/nawabshah/ebbb6dec,2024-12-04,Nawabshah,Model Town,4657.8,3,1,3,Yes,1,No,No,Yes,71.8,5.1,Yes,No,Yes,Upper Portion,9367000
+NAW-0124,Zameen.com,https://zameen.com/nawabshah/04fb35b8,2024-08-04,Nawabshah,Qasimabad,4833.1,1,4,1,Yes,12,Yes,No,No,39.7,13.6,No,No,No,Upper Portion,13769000
+NAW-0125,OLX.com.pk,https://zameen.com/nawabshah/27cbab9c,2025-04-22,Nawabshah,Model Town,4132.4,6,4,2,Yes,11,No,No,Yes,51.6,5.9,Yes,Yes,No,Farm House,22630000
+NAW-0126,Graana.com,https://zameen.com/nawabshah/2a39bfac,2025-03-03,Nawabshah,New Nawabshah,1270.6,3,2,2,Yes,15,No,No,No,77.8,16.2,No,No,Yes,Penthouse,19694000
+NAW-0127,Zameen.com,https://zameen.com/nawabshah/5151cf65,2024-05-23,Nawabshah,Peoples Colony,2748.6,5,1,3,Yes,26,Yes,Yes,Yes,41.8,21.1,Yes,Yes,Yes,House,7593000
+NAW-0128,OLX.com.pk,https://zameen.com/nawabshah/c84f6c75,2025-01-17,Nawabshah,Model Town,3318.5,6,5,2,No,0,Yes,No,Yes,16.1,18.2,No,Yes,No,Flat,5247000
+NAW-0129,Zameen.com,https://zameen.com/nawabshah/11904000,2025-06-20,Nawabshah,Qasimabad,1660.3,5,5,2,No,8,No,Yes,No,77.4,11.7,Yes,Yes,No,Penthouse,20389000
+NAW-0130,Zameen.com,https://zameen.com/nawabshah/12070d42,2024-02-02,Nawabshah,Model Town,2383.2,4,5,2,Yes,20,Yes,Yes,Yes,47.5,11.1,No,Yes,Yes,Flat,7440000
+NAW-0131,Graana.com,https://zameen.com/nawabshah/3d782d09,2025-05-01,Nawabshah,New Nawabshah,804.9,1,3,3,Yes,5,No,Yes,Yes,53.2,18.9,No,Yes,No,Flat,14843000
+NAW-0132,Graana.com,https://zameen.com/nawabshah/bc9783c9,2025-02-02,Nawabshah,Peoples Colony,2059.6,6,2,3,Yes,16,No,Yes,Yes,43.4,21,No,No,No,House,16317000
+NAW-0133,OLX.com.pk,https://zameen.com/nawabshah/32595121,2025-05-17,Nawabshah,Qasimabad,2165.6,4,4,1,No,2,No,Yes,Yes,20.3,4.3,Yes,No,No,Upper Portion,5238000
+NAW-0134,Zameen.com,https://zameen.com/nawabshah/47b18695,2024-11-11,Nawabshah,Satellite Town,2183.6,3,1,1,Yes,5,No,No,No,21.7,2.7,Yes,No,No,House,9129000
+NAW-0135,OLX.com.pk,https://zameen.com/nawabshah/572960ae,2024-03-27,Nawabshah,Peoples Colony,4582.9,2,5,3,Yes,21,No,Yes,Yes,32.5,7.1,Yes,Yes,Yes,Lower Portion,8795000
+NAW-0136,OLX.com.pk,https://zameen.com/nawabshah/966a7ccb,2025-05-10,Nawabshah,Model Town,2188.9,2,4,3,Yes,14,Yes,Yes,No,15.4,10.2,No,No,No,Upper Portion,12043000
+NAW-0137,Graana.com,https://zameen.com/nawabshah/98f73064,2024-05-19,Nawabshah,New Nawabshah,2010.9,6,2,2,No,5,No,No,No,62.8,16,Yes,No,No,Upper Portion,20146000
+NAW-0138,OLX.com.pk,https://zameen.com/nawabshah/9fba14e2,2025-01-08,Nawabshah,Model Town,4701.1,2,5,3,Yes,21,Yes,No,Yes,43.5,7.6,Yes,No,No,Flat,16300000
+NAW-0139,Zameen.com,https://zameen.com/nawabshah/b1684826,2024-09-15,Nawabshah,Qasimabad,3747.0,4,1,2,No,18,No,No,Yes,66.4,9.3,Yes,Yes,Yes,Penthouse,16959000
+NAW-0140,Zameen.com,https://zameen.com/nawabshah/c7b239b3,2024-02-15,Nawabshah,Peoples Colony,4927.9,6,4,2,No,3,Yes,Yes,No,29.4,18.8,Yes,No,No,Lower Portion,12724000
+NAW-0141,Graana.com,https://zameen.com/nawabshah/756aab5f,2025-05-27,Nawabshah,Qasimabad,2117.9,1,4,1,No,13,Yes,Yes,Yes,37.6,8.9,Yes,No,No,Lower Portion,5050000
+NAW-0142,Graana.com,https://zameen.com/nawabshah/e1f39ff8,2025-04-08,Nawabshah,New Nawabshah,895.6,1,1,1,No,20,Yes,Yes,Yes,48.5,14,No,No,No,Flat,19753000
+NAW-0143,Graana.com,https://zameen.com/nawabshah/dbb2c9e0,2024-07-07,Nawabshah,Qasimabad,3418.1,4,4,1,Yes,14,No,No,Yes,60.8,5.5,Yes,Yes,Yes,Upper Portion,9846000
+NAW-0144,OLX.com.pk,https://zameen.com/nawabshah/a681a993,2024-04-26,Nawabshah,New Nawabshah,3551.1,4,5,3,No,19,No,No,Yes,37.6,21.2,Yes,No,Yes,Penthouse,5813000
+NAW-0145,Zameen.com,https://zameen.com/nawabshah/da779786,2024-09-01,Nawabshah,New Nawabshah,1114.6,3,2,3,No,13,Yes,No,No,27.1,16.1,Yes,Yes,No,Upper Portion,5946000
+NAW-0146,OLX.com.pk,https://zameen.com/nawabshah/25c3789a,2025-04-06,Nawabshah,Peoples Colony,835.9,3,1,2,Yes,6,No,No,No,59.5,10.7,No,No,Yes,House,14873000
+NAW-0147,Zameen.com,https://zameen.com/nawabshah/8bd6bedd,2024-10-26,Nawabshah,Model Town,1809.4,5,3,1,No,18,No,Yes,Yes,32.4,13.8,No,Yes,No,Farm House,7589000
+NAW-0148,OLX.com.pk,https://zameen.com/nawabshah/8ef20d3f,2024-04-14,Nawabshah,Qasimabad,1909.9,1,4,2,No,27,Yes,No,Yes,65.4,6.3,No,No,Yes,Farm House,5924000
+NAW-0149,Zameen.com,https://zameen.com/nawabshah/b8b8d57d,2024-07-30,Nawabshah,Model Town,3108.3,5,3,3,Yes,10,No,No,No,76.9,13.1,Yes,Yes,No,House,23842000
+NAW-0150,Graana.com,https://zameen.com/nawabshah/d2fba5f2,2024-05-09,Nawabshah,Qasimabad,1698.6,6,3,1,No,15,Yes,No,No,39.4,2.4,Yes,No,No,Penthouse,22663000
+KAR-0001,OLX.com.pk,https://zameen.com/karachi/3591943c,2025-04-10,Karachi,Clifton,2040.1,1,1,3,No,20,No,Yes,No,29.2,11,Yes,No,No,Upper Portion,40790000
+KAR-0002,OLX.com.pk,https://zameen.com/karachi/bf3683d1,2024-05-13,Karachi,Malir,4350.7,3,1,1,Yes,20,No,Yes,Yes,75.4,4.4,No,Yes,No,Flat,47819000
+KAR-0003,Zameen.com,https://zameen.com/karachi/9265be36,2024-11-05,Karachi,Gulshan-e-Iqbal,4447.5,3,1,3,No,8,Yes,No,Yes,18.4,15.8,Yes,No,Yes,Penthouse,9998000
+KAR-0004,Zameen.com,https://zameen.com/karachi/a455c6d5,2025-05-03,Karachi,DHA Phase 6,1183.9,2,5,3,No,0,Yes,No,Yes,79.2,10.8,Yes,No,Yes,Flat,22089000
+KAR-0005,Graana.com,https://zameen.com/karachi/0e6410d5,2024-04-14,Karachi,DHA Phase 6,1978.7,3,2,2,Yes,20,Yes,Yes,Yes,54.7,4.5,No,Yes,Yes,Lower Portion,31875000
+KAR-0006,OLX.com.pk,https://zameen.com/karachi/bb50fd51,2024-08-10,Karachi,DHA Phase 6,4545.0,2,1,3,No,11,No,No,Yes,31.1,16.3,Yes,No,Yes,Penthouse,42785000
+KAR-0007,Zameen.com,https://zameen.com/karachi/a90b3a68,2025-06-14,Karachi,Malir,2841.9,6,4,2,Yes,25,Yes,No,No,22.3,12.7,Yes,Yes,No,Upper Portion,11543000
+KAR-0008,Graana.com,https://zameen.com/karachi/f9eb1a74,2025-03-06,Karachi,North Nazimabad,3004.0,2,4,1,Yes,18,Yes,Yes,No,29,23.1,No,No,No,Lower Portion,35476000
+KAR-0009,Zameen.com,https://zameen.com/karachi/6d6b705f,2024-06-05,Karachi,North Nazimabad,967.8,1,5,1,Yes,17,No,No,Yes,35.2,11.2,Yes,Yes,Yes,House,44834000
+KAR-0010,Zameen.com,https://zameen.com/karachi/3e80ee8f,2025-04-09,Karachi,Malir,3278.9,3,2,1,Yes,22,Yes,Yes,Yes,47.3,9,No,Yes,No,Flat,37491000
+KAR-0011,OLX.com.pk,https://zameen.com/karachi/7f0e243d,2024-04-30,Karachi,DHA Phase 6,2074.0,4,3,3,Yes,8,Yes,No,No,48.2,1.9,Yes,No,Yes,Upper Portion,38480000
+KAR-0012,Graana.com,https://zameen.com/karachi/a897f655,2024-04-28,Karachi,Gulshan-e-Iqbal,3859.4,1,1,1,Yes,1,No,No,No,74.8,4.9,Yes,No,Yes,Upper Portion,16427000
+KAR-0013,Graana.com,https://zameen.com/karachi/218a1f0e,2024-11-23,Karachi,North Nazimabad,4234.4,5,3,1,Yes,5,Yes,Yes,No,19.5,11.9,No,No,No,House,29230000
+KAR-0014,Zameen.com,https://zameen.com/karachi/0963f3f4,2025-01-12,Karachi,Gulshan-e-Iqbal,1883.0,3,5,1,No,11,No,Yes,Yes,24.8,23.3,Yes,Yes,No,Penthouse,41262000
+KAR-0015,Zameen.com,https://zameen.com/karachi/67ec94ab,2024-12-09,Karachi,DHA Phase 6,3939.3,4,3,1,Yes,16,Yes,No,No,77.5,24.3,Yes,No,Yes,House,44694000
+KAR-0016,Graana.com,https://zameen.com/karachi/593f550c,2025-02-26,Karachi,North Nazimabad,2617.2,6,1,3,Yes,16,Yes,No,Yes,53.5,2,Yes,Yes,No,Upper Portion,41738000
+KAR-0017,OLX.com.pk,https://zameen.com/karachi/01e359df,2024-11-30,Karachi,North Nazimabad,2592.1,2,1,1,Yes,24,Yes,Yes,Yes,25.7,11.9,No,Yes,No,Flat,24981000
+KAR-0018,OLX.com.pk,https://zameen.com/karachi/2d42d1db,2024-09-28,Karachi,DHA Phase 6,997.9,6,3,3,Yes,6,No,Yes,Yes,61.2,24.2,No,Yes,No,Upper Portion,40444000
+KAR-0019,Zameen.com,https://zameen.com/karachi/5d85ea7b,2024-02-01,Karachi,Clifton,4360.2,5,5,1,Yes,14,Yes,Yes,Yes,15.8,20.8,Yes,Yes,Yes,Lower Portion,21634000
+KAR-0020,Graana.com,https://zameen.com/karachi/be8733ac,2024-03-27,Karachi,Malir,3178.9,1,1,1,Yes,28,No,Yes,Yes,73.8,20.8,No,Yes,Yes,Lower Portion,8127000
+KAR-0021,Graana.com,https://zameen.com/karachi/4f2faa0e,2025-03-19,Karachi,Clifton,2783.0,4,4,1,No,6,Yes,No,No,44,4.1,Yes,No,No,Lower Portion,43077000
+KAR-0022,OLX.com.pk,https://zameen.com/karachi/04287dda,2024-03-03,Karachi,DHA Phase 6,1831.0,2,4,1,Yes,20,Yes,No,No,46.2,19.6,No,No,No,Upper Portion,13552000
+KAR-0023,OLX.com.pk,https://zameen.com/karachi/d0dbd60d,2024-08-12,Karachi,DHA Phase 6,4541.4,3,1,2,No,24,Yes,Yes,Yes,31.1,6.4,Yes,Yes,No,Upper Portion,45279000
+KAR-0024,Zameen.com,https://zameen.com/karachi/517bbcee,2024-06-29,Karachi,Gulshan-e-Iqbal,3207.1,6,3,3,Yes,22,No,Yes,Yes,69.4,20.4,No,No,Yes,Lower Portion,7594000
+KAR-0025,Zameen.com,https://zameen.com/karachi/ec4cb8f4,2024-08-26,Karachi,Malir,1562.8,5,4,1,No,29,Yes,Yes,No,61.6,23,No,Yes,Yes,Flat,30638000
+KAR-0026,Zameen.com,https://zameen.com/karachi/8df4e790,2024-04-23,Karachi,Malir,4386.9,1,3,3,No,18,Yes,No,No,36,24.4,No,No,No,Flat,35702000
+KAR-0027,Graana.com,https://zameen.com/karachi/260e9485,2024-12-31,Karachi,Gulshan-e-Iqbal,3528.3,2,4,2,No,4,Yes,Yes,No,70.3,19.4,Yes,Yes,No,Farm House,15278000
+KAR-0028,Graana.com,https://zameen.com/karachi/ae48a8ba,2024-04-16,Karachi,Clifton,1218.8,6,1,1,No,10,Yes,Yes,No,44,7,Yes,Yes,No,Upper Portion,39055000
+KAR-0029,Graana.com,https://zameen.com/karachi/c8453744,2024-01-02,Karachi,DHA Phase 6,2298.1,6,4,1,No,15,No,No,No,21.6,12.2,Yes,Yes,No,House,39566000
+KAR-0030,Zameen.com,https://zameen.com/karachi/2fba0262,2024-10-28,Karachi,DHA Phase 6,2002.4,1,1,2,Yes,28,No,Yes,Yes,50.6,22.5,Yes,No,No,Penthouse,7302000
+KAR-0031,Graana.com,https://zameen.com/karachi/5ca70f25,2024-06-17,Karachi,Malir,4514.9,2,1,1,No,6,Yes,No,No,57.9,7.8,Yes,Yes,No,Farm House,29086000
+KAR-0032,OLX.com.pk,https://zameen.com/karachi/33eb3e76,2024-06-06,Karachi,DHA Phase 6,2187.6,4,1,2,No,6,Yes,Yes,Yes,26.1,7.6,Yes,No,Yes,Upper Portion,38965000
+KAR-0033,OLX.com.pk,https://zameen.com/karachi/ceeff7ec,2025-05-15,Karachi,North Nazimabad,1001.0,5,4,1,No,28,No,No,Yes,44,7,No,No,Yes,Upper Portion,29698000
+KAR-0034,Zameen.com,https://zameen.com/karachi/eeb7e975,2024-04-09,Karachi,DHA Phase 6,3539.8,5,4,3,Yes,17,Yes,No,No,77.8,17.3,No,Yes,No,Upper Portion,9316000
+KAR-0035,Graana.com,https://zameen.com/karachi/fc44a369,2024-02-05,Karachi,Malir,3113.4,5,5,3,Yes,3,No,Yes,Yes,78.2,20.3,Yes,Yes,No,House,47508000
+KAR-0036,OLX.com.pk,https://zameen.com/karachi/92312417,2024-07-25,Karachi,Gulshan-e-Iqbal,4270.1,3,3,3,Yes,2,No,No,No,70.7,13.2,Yes,No,Yes,Lower Portion,12285000
+KAR-0037,Graana.com,https://zameen.com/karachi/10784ebc,2024-04-12,Karachi,DHA Phase 6,3075.8,1,3,3,No,28,No,No,No,57.6,14.5,No,Yes,Yes,Upper Portion,22925000
+KAR-0038,Graana.com,https://zameen.com/karachi/6a2a3ad7,2025-02-15,Karachi,DHA Phase 6,2341.5,3,2,1,No,29,No,No,Yes,37,19.9,No,No,No,Penthouse,34764000
+KAR-0039,Zameen.com,https://zameen.com/karachi/2a670dcd,2024-05-17,Karachi,North Nazimabad,4886.6,4,3,2,No,19,Yes,Yes,No,28.7,20.7,No,No,Yes,Farm House,39243000
+KAR-0040,Zameen.com,https://zameen.com/karachi/442bf177,2024-11-14,Karachi,Malir,2374.9,5,5,1,Yes,6,Yes,Yes,Yes,17.1,1.7,No,Yes,No,Upper Portion,40587000
+KAR-0041,Graana.com,https://zameen.com/karachi/081fedb7,2025-02-10,Karachi,DHA Phase 6,3597.2,2,3,2,No,5,No,No,No,25.6,22.4,Yes,No,Yes,Lower Portion,8085000
+KAR-0042,Graana.com,https://zameen.com/karachi/ccf5a73f,2024-08-07,Karachi,Gulshan-e-Iqbal,3448.5,6,2,2,No,16,Yes,Yes,No,74.2,16.4,Yes,Yes,No,Farm House,39814000
+KAR-0043,OLX.com.pk,https://zameen.com/karachi/51d1650b,2024-10-08,Karachi,Clifton,4540.1,3,4,2,Yes,14,No,No,Yes,15.5,25,No,No,No,Penthouse,10540000
+KAR-0044,Zameen.com,https://zameen.com/karachi/ff7a2b71,2024-12-10,Karachi,North Nazimabad,3418.6,3,3,3,No,6,Yes,Yes,Yes,67.4,20.2,No,No,Yes,Penthouse,7069000
+KAR-0045,OLX.com.pk,https://zameen.com/karachi/93173652,2024-10-29,Karachi,North Nazimabad,4590.4,4,4,3,Yes,18,Yes,No,Yes,59.6,16.1,No,No,No,Flat,41307000
+KAR-0046,Graana.com,https://zameen.com/karachi/58b35046,2024-07-04,Karachi,North Nazimabad,1029.5,2,3,3,Yes,30,No,Yes,Yes,38.1,18.7,No,No,No,Upper Portion,16943000
+KAR-0047,OLX.com.pk,https://zameen.com/karachi/2a55766e,2025-04-19,Karachi,DHA Phase 6,2670.4,6,5,3,Yes,15,Yes,Yes,No,49.4,10.6,Yes,Yes,Yes,Upper Portion,23186000
+KAR-0048,Graana.com,https://zameen.com/karachi/ca0c31cc,2025-04-13,Karachi,Gulshan-e-Iqbal,1992.1,6,2,1,No,10,Yes,No,Yes,15.3,7.2,Yes,Yes,No,House,11435000
+KAR-0049,OLX.com.pk,https://zameen.com/karachi/fd4aa4a5,2025-03-15,Karachi,Clifton,2487.7,4,4,1,Yes,17,Yes,No,Yes,73,19,Yes,Yes,Yes,Penthouse,36811000
+KAR-0050,Zameen.com,https://zameen.com/karachi/d3e07ec2,2024-12-18,Karachi,North Nazimabad,1167.3,4,5,3,No,5,Yes,Yes,No,76.7,11.7,No,No,Yes,Upper Portion,47838000
+KAR-0051,OLX.com.pk,https://zameen.com/karachi/2c8d435b,2025-01-02,Karachi,Gulshan-e-Iqbal,1325.5,4,1,1,Yes,23,Yes,Yes,Yes,53.3,4.6,No,Yes,No,Penthouse,16743000
+KAR-0052,Graana.com,https://zameen.com/karachi/d0a015bf,2024-02-19,Karachi,Malir,4976.6,6,1,3,Yes,1,Yes,No,No,39.7,13.9,No,Yes,Yes,Penthouse,34801000
+KAR-0053,Zameen.com,https://zameen.com/karachi/302c5dbf,2024-11-04,Karachi,Clifton,3511.3,6,5,2,Yes,13,Yes,Yes,No,22.4,3.1,Yes,Yes,No,Farm House,46871000
+KAR-0054,OLX.com.pk,https://zameen.com/karachi/dc3cfffa,2025-02-23,Karachi,North Nazimabad,1305.6,5,4,1,No,10,Yes,Yes,Yes,58.7,22.7,No,Yes,Yes,Farm House,9152000
+KAR-0055,Graana.com,https://zameen.com/karachi/786a9da0,2024-04-13,Karachi,North Nazimabad,3435.1,4,3,2,No,1,Yes,Yes,Yes,70.4,9.3,No,No,Yes,House,41752000
+KAR-0056,Zameen.com,https://zameen.com/karachi/56c734cc,2024-01-10,Karachi,Gulshan-e-Iqbal,3518.8,2,3,2,No,30,No,Yes,No,68,5,No,No,No,Upper Portion,41100000
+KAR-0057,Graana.com,https://zameen.com/karachi/b5bb7d7a,2025-05-04,Karachi,Clifton,3454.9,2,1,1,Yes,30,Yes,Yes,No,74.2,12.3,No,Yes,No,Upper Portion,31677000
+KAR-0058,Graana.com,https://zameen.com/karachi/3126367b,2024-05-13,Karachi,Clifton,4649.8,1,4,2,Yes,2,No,No,Yes,60.8,17.1,Yes,No,Yes,Lower Portion,33792000
+KAR-0059,Zameen.com,https://zameen.com/karachi/42671b73,2025-05-08,Karachi,North Nazimabad,3520.3,6,4,1,Yes,0,Yes,No,No,71.5,2.3,No,No,Yes,Upper Portion,46746000
+KAR-0060,Zameen.com,https://zameen.com/karachi/e16ab327,2025-06-03,Karachi,Gulshan-e-Iqbal,3022.2,4,4,1,Yes,14,No,No,Yes,70.7,11.5,Yes,No,Yes,House,22944000
+KAR-0061,Zameen.com,https://zameen.com/karachi/30d48b25,2024-01-01,Karachi,DHA Phase 6,4083.8,5,3,3,Yes,20,No,No,No,68.6,20.5,No,No,No,Penthouse,33601000
+KAR-0062,Graana.com,https://zameen.com/karachi/3d547a97,2025-04-08,Karachi,DHA Phase 6,1028.7,6,2,1,No,11,No,No,Yes,18,4.5,Yes,No,Yes,Upper Portion,31656000
+KAR-0063,Zameen.com,https://zameen.com/karachi/8442a0f8,2024-05-03,Karachi,Clifton,1548.6,2,3,1,No,1,Yes,No,No,57.8,23.9,Yes,No,Yes,Farm House,36921000
+KAR-0064,Graana.com,https://zameen.com/karachi/3b286ade,2025-03-19,Karachi,Malir,2724.9,5,2,3,Yes,23,Yes,Yes,No,57.7,15.4,No,No,No,Farm House,44468000
+KAR-0065,Zameen.com,https://zameen.com/karachi/47e9190c,2024-10-07,Karachi,Clifton,4839.8,3,4,1,Yes,13,No,No,Yes,28.1,15.8,No,No,Yes,Penthouse,33304000
+KAR-0066,Zameen.com,https://zameen.com/karachi/8023e243,2025-05-30,Karachi,Malir,3655.0,3,1,2,No,18,No,No,No,67.5,13.3,Yes,No,Yes,House,34151000
+KAR-0067,Zameen.com,https://zameen.com/karachi/03b381c3,2024-09-30,Karachi,Gulshan-e-Iqbal,4927.5,6,3,1,Yes,22,No,Yes,Yes,38.3,11.6,Yes,No,Yes,Farm House,38941000
+KAR-0068,Graana.com,https://zameen.com/karachi/06398d8f,2024-10-21,Karachi,DHA Phase 6,4676.5,4,4,3,No,30,Yes,Yes,No,28.2,21.8,No,Yes,No,Farm House,28958000
+KAR-0069,Graana.com,https://zameen.com/karachi/4668b101,2024-07-20,Karachi,Gulshan-e-Iqbal,1894.4,2,1,1,Yes,23,Yes,No,Yes,42.9,14.1,Yes,Yes,No,House,19884000
+KAR-0070,Graana.com,https://zameen.com/karachi/d5090799,2024-06-07,Karachi,DHA Phase 6,1276.3,3,5,1,No,15,No,Yes,No,49.2,23.9,Yes,Yes,No,Farm House,28556000
+KAR-0071,Zameen.com,https://zameen.com/karachi/499b1c0b,2024-12-23,Karachi,Gulshan-e-Iqbal,4486.9,6,3,2,No,9,Yes,No,Yes,22.5,9,Yes,Yes,Yes,Penthouse,43198000
+KAR-0072,OLX.com.pk,https://zameen.com/karachi/104f8538,2024-04-26,Karachi,Clifton,1729.0,6,3,1,No,16,No,No,Yes,34.3,16.5,No,Yes,Yes,Flat,46808000
+KAR-0073,Graana.com,https://zameen.com/karachi/f0bfb443,2024-01-08,Karachi,DHA Phase 6,1527.4,6,2,3,No,26,Yes,Yes,No,57,23.5,Yes,Yes,No,Penthouse,19932000
+KAR-0074,Zameen.com,https://zameen.com/karachi/917b0dad,2024-03-16,Karachi,DHA Phase 6,1383.2,3,5,1,Yes,29,No,No,No,44.3,10.4,No,Yes,No,Penthouse,10969000
+KAR-0075,Zameen.com,https://zameen.com/karachi/4af10008,2024-03-05,Karachi,Malir,800.3,1,3,3,Yes,9,No,Yes,No,64.7,11.2,No,Yes,No,Flat,28406000
+KAR-0076,Zameen.com,https://zameen.com/karachi/e56cdd2c,2025-02-04,Karachi,Malir,1897.9,6,2,2,No,30,Yes,Yes,Yes,17.7,14.5,No,Yes,No,Flat,37428000
+KAR-0077,Graana.com,https://zameen.com/karachi/27b93ac8,2024-12-18,Karachi,Gulshan-e-Iqbal,2415.7,6,5,1,Yes,5,Yes,No,Yes,22.5,16.9,Yes,No,Yes,Upper Portion,34211000
+KAR-0078,OLX.com.pk,https://zameen.com/karachi/5fc89c1c,2024-04-10,Karachi,Gulshan-e-Iqbal,3792.6,4,3,2,Yes,21,Yes,Yes,No,55.3,22.6,No,No,No,Upper Portion,31886000
+KAR-0079,OLX.com.pk,https://zameen.com/karachi/3aa3e4a5,2024-06-05,Karachi,Malir,3094.2,3,4,1,Yes,10,Yes,Yes,No,33,9.3,No,No,No,Lower Portion,21067000
+KAR-0080,OLX.com.pk,https://zameen.com/karachi/1693fc1e,2025-05-13,Karachi,Malir,1078.9,6,5,1,No,27,Yes,Yes,No,62.7,15.9,Yes,Yes,Yes,Farm House,30314000
+KAR-0081,Graana.com,https://zameen.com/karachi/ee3a4616,2024-08-05,Karachi,DHA Phase 6,3027.0,5,5,2,Yes,11,No,Yes,No,23.7,12.8,Yes,No,No,Farm House,6445000
+KAR-0082,Zameen.com,https://zameen.com/karachi/274f9fc3,2024-06-18,Karachi,Malir,1217.6,2,2,3,Yes,23,No,No,Yes,29.2,12.4,Yes,No,No,Flat,7798000
+KAR-0083,Zameen.com,https://zameen.com/karachi/464dcc89,2025-06-14,Karachi,North Nazimabad,2307.6,4,1,1,No,3,No,No,Yes,39.5,9.8,Yes,No,No,Flat,27688000
+KAR-0084,OLX.com.pk,https://zameen.com/karachi/79c685ea,2024-12-19,Karachi,Clifton,4087.7,5,1,3,Yes,14,Yes,Yes,Yes,48.4,7.4,Yes,Yes,Yes,Upper Portion,31285000
+KAR-0085,Zameen.com,https://zameen.com/karachi/10255da6,2024-08-23,Karachi,Clifton,4169.2,6,1,2,No,15,Yes,Yes,No,16.5,1.6,Yes,Yes,Yes,Farm House,12168000
+KAR-0086,Zameen.com,https://zameen.com/karachi/0e94e75a,2024-09-21,Karachi,Gulshan-e-Iqbal,2873.2,4,5,3,Yes,28,No,Yes,Yes,44.2,24.8,No,Yes,Yes,Lower Portion,31235000
+KAR-0087,Graana.com,https://zameen.com/karachi/b93d1c5c,2024-07-05,Karachi,Malir,3502.5,3,2,3,No,29,No,Yes,Yes,39.6,3.7,Yes,Yes,No,Flat,31431000
+KAR-0088,Zameen.com,https://zameen.com/karachi/106db557,2025-05-02,Karachi,Malir,3239.2,5,5,1,Yes,15,Yes,Yes,No,48.9,9.6,Yes,No,Yes,Lower Portion,39161000
+KAR-0089,OLX.com.pk,https://zameen.com/karachi/aeece71f,2024-12-24,Karachi,Malir,4140.3,6,5,1,No,4,No,No,Yes,74.2,2.6,No,No,Yes,House,35784000
+KAR-0090,Zameen.com,https://zameen.com/karachi/e09f835e,2025-06-19,Karachi,DHA Phase 6,2887.0,4,2,3,No,13,No,Yes,Yes,42.7,14.8,No,No,No,Farm House,17574000
+KAR-0091,Graana.com,https://zameen.com/karachi/b1da812f,2025-02-10,Karachi,Gulshan-e-Iqbal,2418.2,5,4,1,No,17,No,No,No,52.5,19.5,No,Yes,Yes,Penthouse,15650000
+KAR-0092,Graana.com,https://zameen.com/karachi/faf35a7f,2024-06-14,Karachi,DHA Phase 6,1543.6,4,3,3,Yes,5,No,Yes,Yes,68.5,12.1,No,Yes,Yes,Upper Portion,15314000
+KAR-0093,Zameen.com,https://zameen.com/karachi/5ec31afd,2024-02-08,Karachi,Clifton,4695.0,4,5,3,No,22,Yes,Yes,No,43.5,5.4,No,Yes,Yes,Farm House,27443000
+KAR-0094,Graana.com,https://zameen.com/karachi/5b49ea19,2024-08-25,Karachi,Malir,1345.7,1,3,1,Yes,5,Yes,No,No,38,10.2,Yes,Yes,Yes,House,29083000
+KAR-0095,Graana.com,https://zameen.com/karachi/babff9a0,2024-12-22,Karachi,North Nazimabad,4838.5,3,2,3,Yes,14,No,Yes,No,26.4,12.9,Yes,No,No,House,39724000
+KAR-0096,OLX.com.pk,https://zameen.com/karachi/aadc18d3,2024-09-13,Karachi,Clifton,4850.6,5,4,1,No,30,No,No,Yes,46.3,6.8,No,Yes,Yes,Upper Portion,23322000
+KAR-0097,OLX.com.pk,https://zameen.com/karachi/0648e3e5,2025-06-12,Karachi,Malir,642.8,3,2,2,Yes,12,No,Yes,Yes,46,9.2,No,Yes,Yes,Lower Portion,36959000
+KAR-0098,Zameen.com,https://zameen.com/karachi/c1dd1d40,2024-09-04,Karachi,North Nazimabad,1509.8,2,2,3,No,4,Yes,Yes,Yes,58.9,16.8,Yes,Yes,No,Upper Portion,32068000
+KAR-0099,OLX.com.pk,https://zameen.com/karachi/5dc037a2,2024-10-08,Karachi,Clifton,1404.6,5,3,2,Yes,24,Yes,Yes,No,46.1,13.7,No,No,Yes,Lower Portion,47013000
+KAR-0100,Graana.com,https://zameen.com/karachi/329fe61f,2025-06-14,Karachi,Clifton,1988.9,1,1,3,Yes,12,Yes,No,No,54.8,6.9,No,Yes,No,Lower Portion,46258000
+KAR-0101,OLX.com.pk,https://zameen.com/karachi/60d2a52b,2025-01-09,Karachi,Gulshan-e-Iqbal,2794.6,2,4,3,No,11,No,No,No,26.7,3.7,Yes,Yes,No,Flat,29324000
+KAR-0102,OLX.com.pk,https://zameen.com/karachi/907c87e3,2024-07-19,Karachi,Gulshan-e-Iqbal,4120.2,6,2,2,Yes,5,No,No,Yes,79.7,21.3,No,No,No,Upper Portion,29610000
+KAR-0103,Graana.com,https://zameen.com/karachi/eb26123e,2024-02-18,Karachi,Clifton,1035.5,2,1,1,No,15,Yes,No,No,31.9,9.3,No,No,Yes,Lower Portion,11092000
+KAR-0104,Graana.com,https://zameen.com/karachi/926e294f,2024-07-22,Karachi,Malir,3133.9,6,5,1,No,11,No,No,No,72.8,9.8,No,No,Yes,Flat,32904000
+KAR-0105,OLX.com.pk,https://zameen.com/karachi/c8b6fa88,2025-03-07,Karachi,Malir,3115.2,1,1,1,No,7,No,No,No,61.2,15.3,No,No,No,Upper Portion,37412000
+KAR-0106,Graana.com,https://zameen.com/karachi/fa71fca0,2025-04-06,Karachi,Clifton,1336.2,1,2,3,Yes,21,No,Yes,Yes,25.8,3,Yes,No,Yes,House,38379000
+KAR-0107,Graana.com,https://zameen.com/karachi/5b528a48,2024-03-26,Karachi,DHA Phase 6,1754.8,2,1,3,No,9,Yes,Yes,No,43.8,3.6,Yes,Yes,Yes,Penthouse,20987000
+KAR-0108,OLX.com.pk,https://zameen.com/karachi/d8008984,2025-05-02,Karachi,Clifton,4889.9,5,3,3,No,4,Yes,No,No,49,16.2,No,No,No,Farm House,15539000
+KAR-0109,Zameen.com,https://zameen.com/karachi/ae54e234,2025-03-28,Karachi,North Nazimabad,2209.4,3,2,2,Yes,0,Yes,No,No,45.5,0.7,No,No,No,House,38167000
+KAR-0110,OLX.com.pk,https://zameen.com/karachi/bbd50ba2,2024-08-24,Karachi,DHA Phase 6,3012.1,2,4,3,No,12,Yes,Yes,No,68.8,5.9,Yes,No,Yes,Farm House,38111000
+KAR-0111,Graana.com,https://zameen.com/karachi/c5cfff6d,2024-10-05,Karachi,North Nazimabad,3453.2,5,3,2,Yes,27,Yes,Yes,Yes,33.8,16.1,No,No,No,Flat,19467000
+KAR-0112,Zameen.com,https://zameen.com/karachi/f3fae142,2024-02-20,Karachi,Malir,697.4,1,3,2,Yes,22,No,Yes,Yes,20.9,0.9,Yes,No,No,Upper Portion,39000000
+KAR-0113,OLX.com.pk,https://zameen.com/karachi/3408ea03,2025-01-15,Karachi,Clifton,3666.5,1,3,1,Yes,1,No,No,Yes,50.3,4.9,No,No,Yes,House,46933000
+KAR-0114,Graana.com,https://zameen.com/karachi/f381f471,2024-09-11,Karachi,Clifton,3993.4,4,2,3,Yes,6,No,Yes,Yes,45.7,17.2,No,No,Yes,Penthouse,36586000
+KAR-0115,Graana.com,https://zameen.com/karachi/e6fee729,2025-06-17,Karachi,DHA Phase 6,1714.6,6,3,1,No,28,Yes,Yes,Yes,30.3,11.1,Yes,Yes,No,Farm House,11025000
+KAR-0116,Zameen.com,https://zameen.com/karachi/48af90fd,2024-01-10,Karachi,DHA Phase 6,3156.7,6,4,3,Yes,11,Yes,Yes,Yes,47.5,17.3,No,Yes,Yes,Upper Portion,33072000
+KAR-0117,Graana.com,https://zameen.com/karachi/9f4e817f,2024-04-19,Karachi,Gulshan-e-Iqbal,2746.5,3,5,3,No,25,No,Yes,Yes,59.8,9.3,Yes,No,Yes,Lower Portion,35678000
+KAR-0118,Graana.com,https://zameen.com/karachi/c2c041bd,2024-10-28,Karachi,Malir,3667.0,2,5,1,No,10,No,No,Yes,19.5,4.3,No,No,No,Lower Portion,6030000
+KAR-0119,Graana.com,https://zameen.com/karachi/54f97403,2025-06-02,Karachi,Clifton,3828.1,1,5,2,Yes,10,Yes,No,Yes,49.1,12.7,Yes,No,No,Lower Portion,32918000
+KAR-0120,Zameen.com,https://zameen.com/karachi/757e8218,2024-04-08,Karachi,Malir,3499.1,1,2,1,Yes,6,Yes,No,Yes,21.4,14.5,No,No,No,House,21387000
+KAR-0121,Graana.com,https://zameen.com/karachi/a072f6c9,2024-03-13,Karachi,DHA Phase 6,4692.9,2,4,1,No,25,Yes,No,No,68.4,20,Yes,No,Yes,Penthouse,8956000
+KAR-0122,OLX.com.pk,https://zameen.com/karachi/3be8fa25,2024-03-20,Karachi,Gulshan-e-Iqbal,4826.6,1,1,3,Yes,17,No,Yes,Yes,49.2,6.6,Yes,No,Yes,Penthouse,30216000
+KAR-0123,Graana.com,https://zameen.com/karachi/ce5af8d9,2025-04-14,Karachi,Clifton,4484.4,2,2,3,No,16,No,Yes,No,75.7,22.6,No,No,No,Penthouse,24085000
+KAR-0124,Graana.com,https://zameen.com/karachi/a9f463c9,2024-11-27,Karachi,Malir,1659.2,5,2,2,No,11,No,No,No,15,1.3,No,Yes,Yes,Upper Portion,6276000
+KAR-0125,Zameen.com,https://zameen.com/karachi/b2b5d277,2024-08-07,Karachi,North Nazimabad,695.5,6,3,3,Yes,3,Yes,No,No,25.1,7,Yes,Yes,No,Upper Portion,9860000
+KAR-0126,OLX.com.pk,https://zameen.com/karachi/75dccd88,2024-08-10,Karachi,DHA Phase 6,3783.8,4,2,2,Yes,19,No,Yes,No,20.1,1.9,No,No,No,Lower Portion,45070000
+KAR-0127,Zameen.com,https://zameen.com/karachi/dfc10f93,2024-08-20,Karachi,Malir,4686.1,6,4,1,No,16,Yes,No,Yes,36.2,17.6,Yes,Yes,No,Lower Portion,37619000
+KAR-0128,Graana.com,https://zameen.com/karachi/978d495c,2025-05-31,Karachi,DHA Phase 6,1577.2,3,4,1,Yes,10,Yes,No,Yes,50.6,6.9,No,No,Yes,Flat,26199000
+KAR-0129,Zameen.com,https://zameen.com/karachi/6e26a94d,2025-05-14,Karachi,Clifton,3469.9,2,5,3,Yes,7,Yes,No,No,36,23.1,Yes,Yes,No,Lower Portion,21341000
+KAR-0130,Zameen.com,https://zameen.com/karachi/ff108ea3,2024-11-24,Karachi,North Nazimabad,3213.1,1,3,1,No,19,No,Yes,No,17.9,20.5,Yes,No,Yes,Penthouse,41816000
+KAR-0131,Zameen.com,https://zameen.com/karachi/996a7df1,2024-02-25,Karachi,Gulshan-e-Iqbal,4775.3,2,3,1,No,22,Yes,No,No,45.6,8.6,Yes,Yes,No,Farm House,26287000
+KAR-0132,Graana.com,https://zameen.com/karachi/86bab917,2024-05-24,Karachi,DHA Phase 6,2257.1,6,5,1,No,5,Yes,No,Yes,66.3,15.6,Yes,No,Yes,House,22323000
+KAR-0133,OLX.com.pk,https://zameen.com/karachi/9b4e3ce5,2025-01-03,Karachi,DHA Phase 6,683.9,6,4,1,No,16,Yes,No,No,71.3,13.5,Yes,Yes,No,Farm House,44907000
+KAR-0134,Zameen.com,https://zameen.com/karachi/414fdc3f,2024-02-10,Karachi,Gulshan-e-Iqbal,4658.0,3,3,2,No,23,Yes,Yes,No,59.5,9.2,No,Yes,No,House,32283000
+KAR-0135,OLX.com.pk,https://zameen.com/karachi/7f34018e,2024-01-31,Karachi,Malir,4776.1,2,2,2,No,21,Yes,Yes,No,48.8,17.1,Yes,No,Yes,Farm House,12415000
+KAR-0136,OLX.com.pk,https://zameen.com/karachi/5518aa21,2024-12-03,Karachi,Clifton,2985.8,2,2,3,Yes,27,Yes,No,Yes,43,22.8,Yes,Yes,No,House,29408000
+KAR-0137,Graana.com,https://zameen.com/karachi/483e6098,2024-05-01,Karachi,Gulshan-e-Iqbal,1997.4,2,1,2,No,30,No,No,No,63.5,20.6,No,Yes,Yes,House,11525000
+KAR-0138,Zameen.com,https://zameen.com/karachi/75fca501,2024-09-30,Karachi,Malir,3095.0,2,5,1,Yes,21,Yes,No,Yes,59.7,12.2,No,No,Yes,Lower Portion,26641000
+KAR-0139,Zameen.com,https://zameen.com/karachi/2b201d08,2024-06-16,Karachi,Gulshan-e-Iqbal,1595.6,4,1,2,No,7,Yes,Yes,Yes,26.5,23.9,No,No,No,Lower Portion,43279000
+KAR-0140,OLX.com.pk,https://zameen.com/karachi/cab4d478,2025-02-18,Karachi,DHA Phase 6,3274.9,4,3,2,Yes,16,Yes,No,No,68.8,1.5,Yes,No,Yes,Farm House,22271000
+KAR-0141,Graana.com,https://zameen.com/karachi/ade678e3,2024-02-20,Karachi,Gulshan-e-Iqbal,1881.2,4,3,2,No,5,No,No,Yes,59.8,22.6,No,No,Yes,Penthouse,27028000
+KAR-0142,Zameen.com,https://zameen.com/karachi/de46248f,2024-05-18,Karachi,Clifton,2419.7,4,1,1,No,18,Yes,No,Yes,31.3,17.4,Yes,Yes,Yes,House,35662000
+KAR-0143,Graana.com,https://zameen.com/karachi/3ec7f5de,2025-01-06,Karachi,DHA Phase 6,2904.8,4,5,3,Yes,12,No,Yes,Yes,74.3,14.4,Yes,Yes,Yes,Flat,38305000
+KAR-0144,Zameen.com,https://zameen.com/karachi/ac0fcae2,2025-03-05,Karachi,North Nazimabad,1961.9,4,3,3,Yes,3,Yes,Yes,Yes,55.5,6.7,No,No,No,Farm House,39913000
+KAR-0145,Graana.com,https://zameen.com/karachi/2af88bb2,2025-05-20,Karachi,Gulshan-e-Iqbal,1554.2,6,4,2,No,14,Yes,Yes,Yes,72.3,7.3,Yes,Yes,Yes,Flat,8313000
+KAR-0146,OLX.com.pk,https://zameen.com/karachi/d52ab2d4,2024-02-07,Karachi,Gulshan-e-Iqbal,4356.8,6,5,3,No,10,Yes,Yes,Yes,42.1,4.9,No,Yes,No,Penthouse,30317000
+KAR-0147,Zameen.com,https://zameen.com/karachi/5003e55f,2024-04-05,Karachi,North Nazimabad,2020.4,4,1,2,Yes,9,No,Yes,Yes,60.2,7.2,No,Yes,Yes,Farm House,8444000
+KAR-0148,Graana.com,https://zameen.com/karachi/ee483ff5,2024-03-30,Karachi,Clifton,3785.9,5,3,2,No,8,No,Yes,No,48.8,16,No,Yes,Yes,Penthouse,18200000
+KAR-0149,Zameen.com,https://zameen.com/karachi/1cfbbd9a,2024-01-02,Karachi,DHA Phase 6,705.5,6,1,3,Yes,25,No,No,Yes,36.7,14.2,Yes,Yes,Yes,Penthouse,17828000
+KAR-0150,Zameen.com,https://zameen.com/karachi/ef229701,2024-11-11,Karachi,North Nazimabad,2829.4,3,1,1,No,10,No,Yes,Yes,27.6,20.9,No,No,Yes,Penthouse,11702000
+HYD-0001,Zameen.com,https://zameen.com/hyderabad/ce3d7b55,2025-04-16,Hyderabad,Paretabad,4542.1,4,4,3,Yes,26,No,No,Yes,28.5,17.3,No,Yes,Yes,Upper Portion,41311000
+HYD-0002,OLX.com.pk,https://zameen.com/hyderabad/03881269,2025-01-19,Hyderabad,Paretabad,4306.6,5,5,2,Yes,19,Yes,No,No,61.1,7.2,Yes,No,Yes,Upper Portion,24980000
+HYD-0003,OLX.com.pk,https://zameen.com/hyderabad/5aecaae3,2024-08-09,Hyderabad,Paretabad,1930.2,1,3,1,Yes,29,Yes,No,Yes,66.9,22.7,Yes,Yes,No,Lower Portion,36763000
+HYD-0004,Graana.com,https://zameen.com/hyderabad/c731f58a,2024-11-13,Hyderabad,Hirabad,1230.5,1,5,3,Yes,6,Yes,No,No,61.4,13.3,Yes,No,Yes,Penthouse,41621000
+HYD-0005,Zameen.com,https://zameen.com/hyderabad/d8f89fec,2024-12-07,Hyderabad,Hussainabad,4512.4,1,5,3,No,0,No,Yes,No,28,7.5,No,No,Yes,Upper Portion,12271000
+HYD-0006,OLX.com.pk,https://zameen.com/hyderabad/87ae8e56,2024-04-27,Hyderabad,Latifabad,4816.5,5,5,1,Yes,17,No,No,No,24.2,17.8,No,Yes,Yes,House,19078000
+HYD-0007,OLX.com.pk,https://zameen.com/hyderabad/74cd859b,2025-03-30,Hyderabad,Latifabad,1172.3,4,1,1,No,1,Yes,No,No,26.6,15.1,No,No,No,Upper Portion,40333000
+HYD-0008,Graana.com,https://zameen.com/hyderabad/7ad7eb86,2024-03-21,Hyderabad,Hussainabad,3098.3,1,4,1,No,9,No,No,Yes,76.6,4,No,No,No,Flat,35384000
+HYD-0009,Graana.com,https://zameen.com/hyderabad/e353ff5a,2024-12-04,Hyderabad,Hirabad,2594.4,1,1,2,Yes,11,No,No,Yes,33.3,9,Yes,Yes,No,Penthouse,39464000
+HYD-0010,OLX.com.pk,https://zameen.com/hyderabad/6ea2d1bc,2024-03-13,Hyderabad,Hirabad,2944.1,4,5,2,Yes,19,Yes,Yes,No,39.9,8.8,No,No,No,Farm House,35154000
+HYD-0011,Zameen.com,https://zameen.com/hyderabad/a1e65958,2024-03-20,Hyderabad,Paretabad,4281.7,1,5,3,No,10,Yes,No,Yes,35,10.4,Yes,No,No,Lower Portion,33090000
+HYD-0012,Zameen.com,https://zameen.com/hyderabad/8a81123a,2024-04-02,Hyderabad,Qasimabad,4194.9,5,1,1,Yes,14,No,No,No,27.7,17.2,No,No,No,Lower Portion,36147000
+HYD-0013,OLX.com.pk,https://zameen.com/hyderabad/f0dee985,2024-04-01,Hyderabad,Paretabad,635.7,5,4,1,No,1,No,Yes,Yes,60.7,20.6,No,Yes,No,House,15880000
+HYD-0014,Graana.com,https://zameen.com/hyderabad/32d5a84a,2025-02-07,Hyderabad,Hirabad,3731.8,4,4,2,Yes,21,Yes,No,Yes,27.2,9.9,No,No,Yes,Upper Portion,47893000
+HYD-0015,Graana.com,https://zameen.com/hyderabad/b055f2c8,2024-05-08,Hyderabad,Qasimabad,651.1,6,1,1,No,21,No,Yes,Yes,23.9,20.2,No,No,Yes,Lower Portion,27395000
+HYD-0016,Graana.com,https://zameen.com/hyderabad/afdd94b7,2025-04-05,Hyderabad,Hussainabad,2163.4,2,4,3,Yes,18,No,Yes,No,41.7,13.9,No,Yes,Yes,Farm House,26297000
+HYD-0017,OLX.com.pk,https://zameen.com/hyderabad/80bded50,2024-04-25,Hyderabad,Paretabad,2718.7,6,1,1,No,14,Yes,Yes,Yes,45.7,18.7,Yes,No,Yes,Upper Portion,28471000
+HYD-0018,Zameen.com,https://zameen.com/hyderabad/81c1a2f8,2025-04-25,Hyderabad,Hussainabad,2855.7,4,5,3,No,13,No,No,No,25.9,17.5,No,No,Yes,Penthouse,25873000
+HYD-0019,Zameen.com,https://zameen.com/hyderabad/9dea6c76,2024-02-22,Hyderabad,Hirabad,4159.1,5,1,2,No,2,Yes,Yes,No,31.4,15.6,No,No,Yes,Penthouse,10685000
+HYD-0020,Zameen.com,https://zameen.com/hyderabad/8283405e,2024-06-03,Hyderabad,Hussainabad,2227.0,2,3,3,Yes,15,Yes,Yes,No,79,24.2,Yes,No,No,Lower Portion,15994000
+HYD-0021,OLX.com.pk,https://zameen.com/hyderabad/63351da6,2024-06-20,Hyderabad,Qasimabad,3142.1,3,1,3,No,24,Yes,Yes,Yes,45.2,12.2,No,Yes,No,Penthouse,35636000
+HYD-0022,OLX.com.pk,https://zameen.com/hyderabad/c14a76f3,2024-09-25,Hyderabad,Qasimabad,2933.9,4,1,2,No,12,No,Yes,Yes,74.7,16.1,No,No,No,Upper Portion,17218000
+HYD-0023,Zameen.com,https://zameen.com/hyderabad/2e0f6547,2024-09-18,Hyderabad,Paretabad,2321.1,6,2,3,Yes,16,No,Yes,No,50.6,17,Yes,Yes,No,House,28061000
+HYD-0024,Graana.com,https://zameen.com/hyderabad/fad0dc4d,2025-04-01,Hyderabad,Hirabad,1565.4,3,3,1,Yes,0,Yes,Yes,Yes,76.8,16.1,Yes,Yes,Yes,Lower Portion,33569000
+HYD-0025,Graana.com,https://zameen.com/hyderabad/e43f0d16,2024-07-08,Hyderabad,Latifabad,3660.9,3,3,2,Yes,20,No,No,No,60,16.9,No,No,Yes,House,17646000
+HYD-0026,Zameen.com,https://zameen.com/hyderabad/f444d551,2025-01-26,Hyderabad,Hussainabad,2063.7,1,3,2,Yes,14,Yes,No,Yes,54.7,4.9,No,Yes,Yes,Farm House,38286000
+HYD-0027,Zameen.com,https://zameen.com/hyderabad/f34ae6c7,2024-04-18,Hyderabad,Hussainabad,3747.8,1,1,1,Yes,18,No,No,Yes,73.3,4.1,Yes,Yes,No,Upper Portion,12368000
+HYD-0028,OLX.com.pk,https://zameen.com/hyderabad/251cd564,2025-02-04,Hyderabad,Paretabad,616.3,6,4,2,No,12,Yes,Yes,Yes,40,17.4,No,Yes,No,Upper Portion,34637000
+HYD-0029,OLX.com.pk,https://zameen.com/hyderabad/b1187a88,2024-02-26,Hyderabad,Latifabad,2207.6,3,1,2,No,20,Yes,Yes,Yes,77.9,16.7,No,No,Yes,Penthouse,34931000
+HYD-0030,OLX.com.pk,https://zameen.com/hyderabad/23ccfa6c,2024-03-27,Hyderabad,Hussainabad,3835.4,2,1,1,Yes,23,Yes,No,No,19.1,13.7,No,No,No,House,7556000
+HYD-0031,Zameen.com,https://zameen.com/hyderabad/9b7dcdd2,2024-12-11,Hyderabad,Latifabad,2384.2,2,5,2,Yes,23,Yes,Yes,Yes,62.8,12.5,Yes,No,Yes,Flat,35454000
+HYD-0032,Zameen.com,https://zameen.com/hyderabad/42b5b820,2024-01-15,Hyderabad,Qasimabad,3383.7,3,1,2,Yes,26,Yes,Yes,Yes,47.3,20.1,Yes,Yes,Yes,Lower Portion,20168000
+HYD-0033,Graana.com,https://zameen.com/hyderabad/50b2e847,2025-02-15,Hyderabad,Hirabad,1131.5,6,5,3,Yes,10,Yes,Yes,Yes,36.8,3.5,Yes,No,Yes,Penthouse,21537000
+HYD-0034,Zameen.com,https://zameen.com/hyderabad/da5cc942,2025-03-25,Hyderabad,Qasimabad,4673.0,1,2,1,No,24,Yes,Yes,No,20.2,0.7,Yes,No,No,Penthouse,39911000
+HYD-0035,OLX.com.pk,https://zameen.com/hyderabad/40dac5e9,2024-05-09,Hyderabad,Qasimabad,1229.6,3,5,2,No,7,Yes,Yes,Yes,61.6,15.5,Yes,No,No,Lower Portion,6192000
+HYD-0036,Zameen.com,https://zameen.com/hyderabad/427a5efd,2024-07-15,Hyderabad,Latifabad,4941.1,1,5,2,Yes,14,Yes,No,Yes,27.6,20,No,No,Yes,Flat,34146000
+HYD-0037,Zameen.com,https://zameen.com/hyderabad/e271574e,2024-02-25,Hyderabad,Hirabad,1854.3,4,3,2,No,1,Yes,Yes,Yes,25.3,1.2,Yes,Yes,Yes,Penthouse,24682000
+HYD-0038,Graana.com,https://zameen.com/hyderabad/761a83fd,2024-11-29,Hyderabad,Hussainabad,1474.5,6,3,1,Yes,10,Yes,Yes,Yes,63,21.8,No,Yes,Yes,Lower Portion,30574000
+HYD-0039,Zameen.com,https://zameen.com/hyderabad/99390859,2025-03-22,Hyderabad,Qasimabad,1551.1,5,4,1,No,11,Yes,No,Yes,56.1,24.4,Yes,No,Yes,House,35073000
+HYD-0040,Zameen.com,https://zameen.com/hyderabad/9bf92e26,2024-10-14,Hyderabad,Qasimabad,1088.9,4,4,2,Yes,24,No,Yes,No,54.2,19.8,Yes,Yes,Yes,Lower Portion,41993000
+HYD-0041,OLX.com.pk,https://zameen.com/hyderabad/48d3459e,2024-08-09,Hyderabad,Paretabad,2683.4,4,3,1,No,23,Yes,Yes,No,43.2,5.9,Yes,Yes,No,House,7682000
+HYD-0042,OLX.com.pk,https://zameen.com/hyderabad/9aba7d44,2025-05-31,Hyderabad,Latifabad,2473.1,4,4,3,Yes,14,No,Yes,Yes,51.3,0.8,No,Yes,Yes,Upper Portion,18423000
+HYD-0043,Graana.com,https://zameen.com/hyderabad/d2ef81f6,2024-04-02,Hyderabad,Latifabad,2711.0,3,2,3,No,27,Yes,No,No,65.2,21.9,No,Yes,No,Penthouse,25500000
+HYD-0044,Graana.com,https://zameen.com/hyderabad/f3b4d7d6,2024-01-02,Hyderabad,Latifabad,2293.5,6,3,3,Yes,9,No,No,Yes,66.2,2.5,No,Yes,No,House,10661000
+HYD-0045,OLX.com.pk,https://zameen.com/hyderabad/dd0020e0,2025-04-21,Hyderabad,Paretabad,779.8,3,2,3,Yes,17,Yes,Yes,No,30.5,3.3,No,Yes,Yes,Upper Portion,20814000
+HYD-0046,OLX.com.pk,https://zameen.com/hyderabad/c33ff787,2025-05-30,Hyderabad,Hussainabad,1819.4,1,3,2,No,15,Yes,No,No,44.4,9.5,Yes,Yes,No,House,9367000
+HYD-0047,Zameen.com,https://zameen.com/hyderabad/2df8ac64,2024-10-22,Hyderabad,Latifabad,1081.2,3,1,3,Yes,15,Yes,Yes,Yes,34.1,24.3,Yes,No,No,Lower Portion,24642000
+HYD-0048,Graana.com,https://zameen.com/hyderabad/a6b0e279,2024-01-22,Hyderabad,Hirabad,1431.9,1,2,3,No,13,No,No,No,53.6,17.6,No,No,No,Farm House,11542000
+HYD-0049,OLX.com.pk,https://zameen.com/hyderabad/97041051,2024-06-24,Hyderabad,Hirabad,1597.8,3,3,1,Yes,11,No,No,Yes,55.2,4.4,No,Yes,Yes,Penthouse,35100000
+HYD-0050,Graana.com,https://zameen.com/hyderabad/1970f01c,2024-06-06,Hyderabad,Qasimabad,1646.8,1,3,3,Yes,14,No,No,Yes,28.3,17.8,No,No,Yes,Upper Portion,24834000
+HYD-0051,Zameen.com,https://zameen.com/hyderabad/09fb4d13,2024-11-04,Hyderabad,Latifabad,4649.9,4,4,1,No,29,No,Yes,Yes,78.1,13.9,No,No,No,Upper Portion,46723000
+HYD-0052,Graana.com,https://zameen.com/hyderabad/a08cdefe,2024-05-30,Hyderabad,Paretabad,3805.6,4,3,3,Yes,23,No,Yes,Yes,59.1,3.4,Yes,No,Yes,Lower Portion,21011000
+HYD-0053,OLX.com.pk,https://zameen.com/hyderabad/4d1264c3,2024-02-26,Hyderabad,Paretabad,3421.8,5,5,1,No,6,Yes,Yes,No,59,24,No,Yes,No,Upper Portion,31333000
+HYD-0054,Graana.com,https://zameen.com/hyderabad/c104836f,2024-02-27,Hyderabad,Hirabad,2349.3,6,4,2,No,11,Yes,No,No,37.8,24.4,Yes,Yes,No,Penthouse,47689000
+HYD-0055,OLX.com.pk,https://zameen.com/hyderabad/a3f30b4a,2024-10-22,Hyderabad,Qasimabad,4145.0,4,4,1,Yes,4,Yes,No,No,79.2,13.4,No,Yes,No,House,6278000
+HYD-0056,Graana.com,https://zameen.com/hyderabad/b8d5d7f3,2024-10-06,Hyderabad,Hussainabad,1369.5,4,5,1,Yes,5,No,No,No,17.7,20.7,No,No,No,Flat,7127000
+HYD-0057,Zameen.com,https://zameen.com/hyderabad/b941d26d,2024-06-06,Hyderabad,Hirabad,1920.7,6,4,1,No,13,Yes,No,Yes,16.8,19.2,No,Yes,No,Farm House,26180000
+HYD-0058,OLX.com.pk,https://zameen.com/hyderabad/ff2e362a,2024-09-21,Hyderabad,Hussainabad,4886.7,1,3,3,Yes,27,No,Yes,Yes,24.5,11.8,Yes,No,Yes,House,17452000
+HYD-0059,OLX.com.pk,https://zameen.com/hyderabad/1d8d21ab,2024-12-30,Hyderabad,Latifabad,1875.4,5,1,3,Yes,24,Yes,Yes,Yes,50.3,21.9,No,No,No,House,28446000
+HYD-0060,OLX.com.pk,https://zameen.com/hyderabad/4d7bedc6,2024-05-27,Hyderabad,Latifabad,1202.6,3,3,2,No,10,Yes,Yes,Yes,25,5.9,Yes,Yes,No,Lower Portion,44473000
+HYD-0061,Zameen.com,https://zameen.com/hyderabad/ed3031f8,2024-05-14,Hyderabad,Latifabad,2709.9,3,3,1,No,28,No,Yes,No,16.9,20.5,Yes,Yes,Yes,Penthouse,15516000
+HYD-0062,Zameen.com,https://zameen.com/hyderabad/82122277,2024-08-02,Hyderabad,Qasimabad,4916.9,4,1,1,Yes,24,No,No,Yes,27.8,1.3,Yes,No,Yes,Upper Portion,7818000
+HYD-0063,OLX.com.pk,https://zameen.com/hyderabad/c5826388,2024-01-11,Hyderabad,Latifabad,4042.4,5,2,3,Yes,5,No,Yes,Yes,24.5,18.8,No,No,No,Flat,41916000
+HYD-0064,Graana.com,https://zameen.com/hyderabad/55a6a73c,2024-09-04,Hyderabad,Paretabad,3109.0,1,5,1,Yes,22,Yes,No,Yes,73.6,13.7,Yes,Yes,No,Upper Portion,35322000
+HYD-0065,Zameen.com,https://zameen.com/hyderabad/6adca749,2025-03-26,Hyderabad,Latifabad,1395.7,3,4,2,Yes,16,Yes,No,Yes,64.5,8.2,No,Yes,Yes,Lower Portion,38015000
+HYD-0066,Graana.com,https://zameen.com/hyderabad/dde94787,2024-10-22,Hyderabad,Paretabad,3777.4,1,3,2,Yes,12,No,No,No,59.7,21.1,Yes,No,No,Lower Portion,13929000
+HYD-0067,Zameen.com,https://zameen.com/hyderabad/2f634565,2025-05-02,Hyderabad,Hirabad,1388.9,6,4,3,Yes,12,No,Yes,Yes,24.3,10.3,Yes,Yes,Yes,Upper Portion,46959000
+HYD-0068,OLX.com.pk,https://zameen.com/hyderabad/75bc1eb7,2024-07-24,Hyderabad,Paretabad,4313.7,4,1,1,No,23,No,No,No,64.2,20.1,No,No,No,Penthouse,31333000
+HYD-0069,OLX.com.pk,https://zameen.com/hyderabad/0ea8d75a,2025-05-11,Hyderabad,Paretabad,1827.1,4,1,1,No,15,No,Yes,Yes,16.9,18.6,Yes,No,Yes,Flat,22071000
+HYD-0070,Graana.com,https://zameen.com/hyderabad/93f11d85,2024-11-30,Hyderabad,Qasimabad,1932.1,5,1,1,No,25,No,Yes,No,58,12.5,No,No,Yes,House,47610000
+HYD-0071,Zameen.com,https://zameen.com/hyderabad/ca7a6d60,2025-01-27,Hyderabad,Hussainabad,1984.1,4,4,2,Yes,1,Yes,No,Yes,46.9,3.8,No,No,Yes,Farm House,34351000
+HYD-0072,Graana.com,https://zameen.com/hyderabad/e4318aa0,2025-04-26,Hyderabad,Hussainabad,3073.9,2,5,1,No,8,No,No,No,64.8,7.5,Yes,Yes,Yes,Flat,41151000
+HYD-0073,OLX.com.pk,https://zameen.com/hyderabad/d537d5dc,2024-01-28,Hyderabad,Hirabad,2274.5,4,3,2,No,11,Yes,Yes,Yes,30.3,8.1,Yes,Yes,No,House,20179000
+HYD-0074,Zameen.com,https://zameen.com/hyderabad/5d6689dd,2024-11-29,Hyderabad,Latifabad,2628.0,4,5,3,No,8,Yes,No,Yes,79.1,9.8,No,No,Yes,Lower Portion,10202000
+HYD-0075,Graana.com,https://zameen.com/hyderabad/f36f86ae,2024-07-29,Hyderabad,Hirabad,2785.6,6,3,1,No,11,No,Yes,No,56.3,24.4,Yes,Yes,No,Upper Portion,7996000
+HYD-0076,Graana.com,https://zameen.com/hyderabad/e3f8782c,2025-02-15,Hyderabad,Qasimabad,3348.1,1,5,1,No,8,Yes,No,No,28.6,20,No,No,No,Penthouse,28678000
+HYD-0077,Zameen.com,https://zameen.com/hyderabad/a0be201f,2025-02-28,Hyderabad,Hussainabad,1705.6,5,4,3,Yes,28,Yes,Yes,No,28.8,24.1,No,No,No,Farm House,36518000
+HYD-0078,Zameen.com,https://zameen.com/hyderabad/982f0d3b,2025-06-18,Hyderabad,Qasimabad,2202.8,2,2,1,No,27,No,No,No,70.9,22.8,Yes,No,No,Upper Portion,33134000
+HYD-0079,OLX.com.pk,https://zameen.com/hyderabad/08203354,2024-08-29,Hyderabad,Hussainabad,1649.3,2,2,1,Yes,25,No,No,No,51.4,11.2,Yes,Yes,Yes,Upper Portion,11730000
+HYD-0080,OLX.com.pk,https://zameen.com/hyderabad/c10fd0f6,2024-10-11,Hyderabad,Paretabad,1374.3,1,4,1,Yes,27,Yes,No,No,71.4,22.6,No,No,Yes,Lower Portion,45613000
+HYD-0081,Graana.com,https://zameen.com/hyderabad/eab4bfb6,2024-05-23,Hyderabad,Qasimabad,1092.5,6,5,1,No,15,Yes,Yes,Yes,65.3,8.2,No,Yes,No,Flat,12060000
+HYD-0082,Zameen.com,https://zameen.com/hyderabad/de799412,2024-08-07,Hyderabad,Hirabad,2533.7,3,5,1,No,17,No,Yes,No,50.5,12.1,Yes,No,Yes,Upper Portion,25959000
+HYD-0083,OLX.com.pk,https://zameen.com/hyderabad/3c6cde01,2024-11-11,Hyderabad,Latifabad,3439.7,5,1,3,Yes,22,Yes,No,No,35.1,24,No,Yes,Yes,Lower Portion,22316000
+HYD-0084,OLX.com.pk,https://zameen.com/hyderabad/e010b851,2024-09-18,Hyderabad,Hirabad,997.1,2,3,1,Yes,29,No,No,No,66.3,7.2,Yes,No,No,Penthouse,23344000
+HYD-0085,OLX.com.pk,https://zameen.com/hyderabad/707fe49d,2025-03-08,Hyderabad,Latifabad,4227.4,6,3,3,Yes,11,No,No,No,60.2,19.2,Yes,No,Yes,House,22828000
+HYD-0086,Graana.com,https://zameen.com/hyderabad/69814590,2024-11-08,Hyderabad,Hirabad,3133.6,1,2,1,Yes,27,No,No,No,46.1,18.5,No,Yes,No,Upper Portion,14344000
+HYD-0087,OLX.com.pk,https://zameen.com/hyderabad/8b3076a2,2025-01-11,Hyderabad,Qasimabad,2331.4,4,5,1,Yes,30,Yes,Yes,Yes,78.3,5.4,Yes,Yes,No,Farm House,24014000
+HYD-0088,OLX.com.pk,https://zameen.com/hyderabad/9e673545,2024-06-01,Hyderabad,Latifabad,4815.3,2,5,1,Yes,22,No,No,No,22.7,18,Yes,No,No,Penthouse,26755000
+HYD-0089,Zameen.com,https://zameen.com/hyderabad/20e060fb,2025-03-17,Hyderabad,Qasimabad,3240.4,3,2,2,Yes,13,Yes,Yes,No,78.4,6.3,No,Yes,No,Farm House,34739000
+HYD-0090,OLX.com.pk,https://zameen.com/hyderabad/62fdb90d,2024-03-28,Hyderabad,Latifabad,2663.1,3,4,3,Yes,22,No,No,No,19.7,14.1,Yes,No,Yes,Lower Portion,44146000
+HYD-0091,Graana.com,https://zameen.com/hyderabad/f87efd02,2024-02-16,Hyderabad,Latifabad,1716.1,5,4,2,No,21,No,Yes,Yes,52.7,6.9,No,No,No,Flat,9765000
+HYD-0092,Graana.com,https://zameen.com/hyderabad/2383f59d,2025-03-19,Hyderabad,Qasimabad,1745.8,3,1,1,No,27,No,No,No,33.4,22,No,No,No,Flat,19253000
+HYD-0093,OLX.com.pk,https://zameen.com/hyderabad/3693c694,2024-06-03,Hyderabad,Paretabad,4353.3,6,4,1,Yes,4,Yes,Yes,Yes,17.3,6.9,No,No,Yes,Lower Portion,7713000
+HYD-0094,OLX.com.pk,https://zameen.com/hyderabad/eedb6b67,2025-05-11,Hyderabad,Hussainabad,2769.1,6,2,1,No,2,Yes,No,Yes,69.3,18.9,No,Yes,Yes,Farm House,38208000
+HYD-0095,Zameen.com,https://zameen.com/hyderabad/8f98c36b,2025-03-02,Hyderabad,Latifabad,1683.1,4,1,2,Yes,9,Yes,No,No,53.4,23.8,No,Yes,Yes,House,25330000
+HYD-0096,Graana.com,https://zameen.com/hyderabad/354c0f8c,2025-05-06,Hyderabad,Hussainabad,3364.8,3,5,3,Yes,10,Yes,No,No,76.6,25,Yes,Yes,Yes,Penthouse,17884000
+HYD-0097,Zameen.com,https://zameen.com/hyderabad/3674603e,2024-03-13,Hyderabad,Paretabad,4788.4,4,1,2,No,5,Yes,No,Yes,16.3,5.6,No,No,No,Penthouse,37607000
+HYD-0098,Graana.com,https://zameen.com/hyderabad/35eb75d9,2024-06-06,Hyderabad,Latifabad,1913.6,4,3,3,Yes,11,Yes,No,Yes,46.8,22.2,No,No,No,House,37773000
+HYD-0099,OLX.com.pk,https://zameen.com/hyderabad/b744094f,2024-07-09,Hyderabad,Hussainabad,3375.0,1,1,3,No,14,Yes,Yes,No,49.3,16.4,Yes,No,No,Lower Portion,9326000
+HYD-0100,OLX.com.pk,https://zameen.com/hyderabad/8a050d19,2024-11-03,Hyderabad,Qasimabad,4930.4,6,3,1,No,9,Yes,Yes,Yes,48.4,13,No,Yes,No,Penthouse,36253000
+HYD-0101,OLX.com.pk,https://zameen.com/hyderabad/08aee270,2024-12-29,Hyderabad,Hirabad,3176.5,5,1,1,No,5,Yes,No,Yes,20.4,22,No,No,No,Penthouse,24898000
+HYD-0102,OLX.com.pk,https://zameen.com/hyderabad/c3d5789a,2024-12-15,Hyderabad,Qasimabad,1528.7,1,5,2,Yes,13,Yes,Yes,No,22.6,4.7,No,No,No,Penthouse,46564000
+HYD-0103,Graana.com,https://zameen.com/hyderabad/c9dc3944,2025-05-13,Hyderabad,Hirabad,3321.4,5,3,3,No,25,No,Yes,Yes,23.8,5.2,Yes,Yes,Yes,Flat,26207000
+HYD-0104,Zameen.com,https://zameen.com/hyderabad/f0779c57,2024-09-04,Hyderabad,Hussainabad,4305.2,5,2,1,No,24,No,Yes,No,42.4,3.4,Yes,No,No,Lower Portion,6824000
+HYD-0105,OLX.com.pk,https://zameen.com/hyderabad/982f2570,2024-09-05,Hyderabad,Qasimabad,1897.3,4,1,2,Yes,3,No,No,No,62.9,15.1,No,Yes,No,Lower Portion,26416000
+HYD-0106,Graana.com,https://zameen.com/hyderabad/8b8d5f5e,2025-05-14,Hyderabad,Qasimabad,3742.9,5,1,2,No,17,Yes,No,No,72.8,3.4,No,No,No,House,12776000
+HYD-0107,Graana.com,https://zameen.com/hyderabad/d38729ab,2024-07-15,Hyderabad,Hussainabad,2112.9,2,5,1,No,29,No,Yes,No,62,10.1,No,No,No,Flat,32117000
+HYD-0108,OLX.com.pk,https://zameen.com/hyderabad/6e8ba875,2024-03-29,Hyderabad,Hussainabad,1168.0,2,2,3,No,3,No,No,No,30.3,14.1,Yes,No,No,Upper Portion,34431000
+HYD-0109,Zameen.com,https://zameen.com/hyderabad/ae26f260,2025-05-30,Hyderabad,Latifabad,4150.0,3,4,1,Yes,3,Yes,No,No,79.6,19.7,Yes,No,Yes,Penthouse,42695000
+HYD-0110,Graana.com,https://zameen.com/hyderabad/8369a75a,2024-04-16,Hyderabad,Latifabad,4677.2,4,4,1,Yes,25,Yes,Yes,Yes,25.9,3.4,Yes,No,Yes,Penthouse,18269000
+HYD-0111,OLX.com.pk,https://zameen.com/hyderabad/428eb892,2025-06-02,Hyderabad,Hussainabad,3823.2,1,2,3,No,10,Yes,Yes,Yes,43.5,10.7,Yes,Yes,No,Upper Portion,18044000
+HYD-0112,Zameen.com,https://zameen.com/hyderabad/24b0de47,2024-03-28,Hyderabad,Hirabad,2238.7,4,3,3,Yes,4,No,Yes,Yes,67.1,10.6,No,No,No,House,24588000
+HYD-0113,Zameen.com,https://zameen.com/hyderabad/2fa5a2bb,2025-06-13,Hyderabad,Latifabad,973.0,3,4,1,No,1,No,Yes,Yes,73.7,1.9,No,No,No,Penthouse,35433000
+HYD-0114,OLX.com.pk,https://zameen.com/hyderabad/0043c04f,2024-11-17,Hyderabad,Hirabad,634.8,3,5,3,Yes,22,No,No,Yes,72.7,15.8,No,No,No,Flat,43001000
+HYD-0115,Zameen.com,https://zameen.com/hyderabad/5b635fee,2024-02-07,Hyderabad,Paretabad,2071.8,6,2,3,No,6,Yes,No,No,64.2,4.4,Yes,No,Yes,Upper Portion,36513000
+HYD-0116,Graana.com,https://zameen.com/hyderabad/29a32b44,2024-04-23,Hyderabad,Latifabad,4303.0,3,5,2,Yes,1,Yes,No,No,52.2,0.6,No,Yes,Yes,Upper Portion,18566000
+HYD-0117,Graana.com,https://zameen.com/hyderabad/c31ca83d,2024-05-23,Hyderabad,Hussainabad,2886.5,2,1,2,Yes,26,No,No,Yes,24.5,10.9,No,Yes,Yes,House,23845000
+HYD-0118,Zameen.com,https://zameen.com/hyderabad/4c4ca3fd,2025-05-02,Hyderabad,Qasimabad,2563.1,3,5,2,No,27,No,No,No,79.8,17.4,No,No,Yes,Flat,27243000
+HYD-0119,OLX.com.pk,https://zameen.com/hyderabad/fbd644e0,2025-04-13,Hyderabad,Qasimabad,4859.3,5,5,1,Yes,14,No,Yes,Yes,76.4,9.5,Yes,No,Yes,House,21523000
+HYD-0120,OLX.com.pk,https://zameen.com/hyderabad/949fcdc3,2024-02-11,Hyderabad,Paretabad,1274.5,3,3,2,No,9,No,Yes,Yes,24.2,14.9,Yes,No,No,Flat,13689000
+HYD-0121,Graana.com,https://zameen.com/hyderabad/ffed42ae,2025-05-15,Hyderabad,Latifabad,1138.2,3,1,1,No,15,No,No,No,65.8,12.1,Yes,Yes,No,Lower Portion,34023000
+HYD-0122,Zameen.com,https://zameen.com/hyderabad/1e70473b,2024-11-29,Hyderabad,Latifabad,4119.2,6,5,2,No,7,No,No,Yes,77.3,22.3,No,Yes,Yes,Penthouse,7042000
+HYD-0123,Graana.com,https://zameen.com/hyderabad/79f20890,2024-11-12,Hyderabad,Paretabad,3438.7,6,5,1,Yes,30,Yes,Yes,No,47.7,1,Yes,Yes,No,Flat,16302000
+HYD-0124,Graana.com,https://zameen.com/hyderabad/08547287,2025-03-30,Hyderabad,Latifabad,4150.5,5,3,2,Yes,15,Yes,No,No,26.7,1.1,No,No,No,House,10815000
+HYD-0125,Zameen.com,https://zameen.com/hyderabad/cf7471b4,2024-06-21,Hyderabad,Hirabad,1233.8,3,1,1,No,30,No,Yes,Yes,54.9,8.5,Yes,Yes,No,Lower Portion,10147000
+HYD-0126,Zameen.com,https://zameen.com/hyderabad/2aee977a,2025-02-26,Hyderabad,Hirabad,1734.9,1,1,1,Yes,24,Yes,No,No,76.7,7.1,No,No,No,House,26335000
+HYD-0127,OLX.com.pk,https://zameen.com/hyderabad/e968c1d0,2024-08-27,Hyderabad,Latifabad,1784.3,5,1,1,Yes,9,No,No,Yes,70,12.8,Yes,No,Yes,Flat,28576000
+HYD-0128,OLX.com.pk,https://zameen.com/hyderabad/57a29f3f,2025-04-07,Hyderabad,Latifabad,604.4,4,5,2,Yes,0,Yes,No,No,53.9,21.1,No,No,Yes,Farm House,41309000
+HYD-0129,OLX.com.pk,https://zameen.com/hyderabad/656e72d6,2024-02-16,Hyderabad,Qasimabad,3852.4,5,1,2,Yes,12,Yes,Yes,No,72.1,5.7,No,No,No,Penthouse,25014000
+HYD-0130,Zameen.com,https://zameen.com/hyderabad/6a92fafe,2024-11-25,Hyderabad,Hirabad,1526.7,5,3,1,Yes,20,Yes,No,Yes,73.6,17,No,No,No,Farm House,9408000
+HYD-0131,Graana.com,https://zameen.com/hyderabad/e346854d,2024-03-20,Hyderabad,Paretabad,736.2,6,4,3,Yes,11,No,No,No,26.5,19.3,Yes,Yes,No,Upper Portion,45322000
+HYD-0132,OLX.com.pk,https://zameen.com/hyderabad/059e839b,2024-01-10,Hyderabad,Qasimabad,3869.8,3,3,1,Yes,26,No,Yes,Yes,78.7,24.2,Yes,No,No,Penthouse,35693000
+HYD-0133,Zameen.com,https://zameen.com/hyderabad/fce43e35,2024-01-08,Hyderabad,Qasimabad,4930.8,6,4,1,No,18,No,Yes,Yes,57.9,14.4,Yes,Yes,Yes,Penthouse,8732000
+HYD-0134,OLX.com.pk,https://zameen.com/hyderabad/b52ea436,2024-08-21,Hyderabad,Paretabad,3807.2,3,2,3,Yes,22,No,No,Yes,76,16.2,Yes,No,No,Lower Portion,17509000
+HYD-0135,Graana.com,https://zameen.com/hyderabad/4b670050,2025-06-14,Hyderabad,Hussainabad,2780.5,5,1,3,Yes,1,No,No,No,35.6,10.1,No,Yes,Yes,Penthouse,15476000
+HYD-0136,Graana.com,https://zameen.com/hyderabad/12e57b4a,2025-03-09,Hyderabad,Latifabad,4634.8,2,2,2,No,2,Yes,Yes,No,43.1,1.1,No,No,Yes,House,25890000
+HYD-0137,OLX.com.pk,https://zameen.com/hyderabad/5b201a64,2024-02-25,Hyderabad,Hirabad,2886.6,2,1,3,No,24,Yes,No,Yes,20.6,2,Yes,No,No,Penthouse,8731000
+HYD-0138,Zameen.com,https://zameen.com/hyderabad/9afaa04c,2024-03-04,Hyderabad,Hussainabad,841.1,5,4,1,Yes,21,Yes,Yes,No,70.2,10.3,No,Yes,Yes,Lower Portion,22125000
+HYD-0139,OLX.com.pk,https://zameen.com/hyderabad/116d4ba1,2024-04-13,Hyderabad,Hirabad,3464.1,6,1,2,No,18,Yes,Yes,Yes,15.8,18,Yes,Yes,No,Upper Portion,23682000
+HYD-0140,Graana.com,https://zameen.com/hyderabad/0527c2ba,2025-03-31,Hyderabad,Qasimabad,1669.9,1,1,1,No,18,No,No,No,52.9,13.8,Yes,Yes,No,Upper Portion,31340000
+HYD-0141,OLX.com.pk,https://zameen.com/hyderabad/7564a7c9,2025-01-12,Hyderabad,Latifabad,2877.8,6,2,1,Yes,16,Yes,No,No,27.7,5.4,Yes,Yes,No,Flat,34050000
+HYD-0142,Graana.com,https://zameen.com/hyderabad/603f21df,2025-04-23,Hyderabad,Paretabad,3646.6,5,5,2,No,13,No,Yes,Yes,44.5,19.8,Yes,No,Yes,House,32828000
+HYD-0143,Graana.com,https://zameen.com/hyderabad/c577d833,2024-08-23,Hyderabad,Hussainabad,3345.2,2,4,3,No,25,No,Yes,No,27,24.8,No,Yes,Yes,Upper Portion,7261000
+HYD-0144,Zameen.com,https://zameen.com/hyderabad/b36d5310,2024-05-25,Hyderabad,Hirabad,2537.8,6,5,2,Yes,0,Yes,Yes,No,26.3,22.2,Yes,No,Yes,Flat,14231000
+HYD-0145,Zameen.com,https://zameen.com/hyderabad/5f1ed868,2024-09-25,Hyderabad,Latifabad,692.4,6,2,2,Yes,10,Yes,No,No,30.6,20.3,Yes,No,Yes,House,12066000
+HYD-0146,Zameen.com,https://zameen.com/hyderabad/6f0799b5,2024-07-13,Hyderabad,Qasimabad,2943.2,6,3,2,No,20,Yes,Yes,Yes,70.5,7.7,Yes,No,Yes,House,32437000
+HYD-0147,OLX.com.pk,https://zameen.com/hyderabad/f0d08582,2024-05-09,Hyderabad,Paretabad,4860.9,4,2,3,Yes,25,No,Yes,Yes,48.1,18.9,No,No,No,Flat,19517000
+HYD-0148,OLX.com.pk,https://zameen.com/hyderabad/659e1b36,2025-06-22,Hyderabad,Hussainabad,3748.9,4,4,2,No,20,Yes,Yes,Yes,73.2,11.6,Yes,No,Yes,Upper Portion,23851000
+HYD-0149,OLX.com.pk,https://zameen.com/hyderabad/199fc003,2024-06-09,Hyderabad,Hirabad,1719.9,1,2,1,No,14,No,Yes,Yes,45.2,15.7,No,No,No,Lower Portion,23176000
+HYD-0150,OLX.com.pk,https://zameen.com/hyderabad/3c3d5101,2024-11-20,Hyderabad,Hirabad,2282.4,2,4,1,No,20,Yes,No,Yes,34.1,12.8,Yes,No,Yes,House,10981000
+SUK-0001,OLX.com.pk,https://zameen.com/sukkur/b8f8fe64,2024-02-09,Sukkur,Ghanta Ghar,1481.3,2,3,2,No,23,No,Yes,Yes,79.9,18.9,No,Yes,No,Upper Portion,40537000
+SUK-0002,OLX.com.pk,https://zameen.com/sukkur/3185e93b,2025-02-19,Sukkur,Ghanta Ghar,3934.3,1,4,3,Yes,27,No,Yes,Yes,62,5.6,Yes,No,No,Upper Portion,39260000
+SUK-0003,OLX.com.pk,https://zameen.com/sukkur/294230fc,2024-07-11,Sukkur,Minara Road,3988.6,6,4,1,No,14,Yes,No,Yes,52.5,3.6,Yes,No,No,Upper Portion,15471000
+SUK-0004,OLX.com.pk,https://zameen.com/sukkur/af5f97c5,2025-02-17,Sukkur,Ghanta Ghar,1918.4,5,1,3,Yes,29,Yes,Yes,No,51.9,20.1,No,No,Yes,Lower Portion,8676000
+SUK-0005,OLX.com.pk,https://zameen.com/sukkur/a524bbd2,2024-07-11,Sukkur,Minara Road,1078.0,5,4,3,No,2,Yes,Yes,Yes,17.1,17.4,No,Yes,Yes,Flat,8919000
+SUK-0006,OLX.com.pk,https://zameen.com/sukkur/0742912b,2024-10-17,Sukkur,Rohri,1625.4,6,5,1,No,1,No,Yes,Yes,36.2,22.8,No,Yes,Yes,Flat,28531000
+SUK-0007,OLX.com.pk,https://zameen.com/sukkur/66decb44,2024-03-11,Sukkur,Minara Road,4802.4,2,2,1,No,13,No,Yes,No,53.2,12.8,No,No,Yes,House,47626000
+SUK-0008,OLX.com.pk,https://zameen.com/sukkur/2b3c160b,2024-03-06,Sukkur,Minara Road,3261.3,2,5,2,No,14,No,Yes,Yes,33.7,22.1,No,No,No,Lower Portion,31747000
+SUK-0009,Zameen.com,https://zameen.com/sukkur/2607f68a,2025-03-01,Sukkur,Rohri,1390.1,5,4,2,No,29,Yes,Yes,No,60.4,1.6,Yes,No,No,Penthouse,44484000
+SUK-0010,Graana.com,https://zameen.com/sukkur/e6a8dd58,2024-08-10,Sukkur,Minara Road,2409.6,5,1,2,Yes,24,Yes,No,No,44.3,6.7,Yes,No,Yes,House,32832000
+SUK-0011,Graana.com,https://zameen.com/sukkur/1f61b250,2025-04-17,Sukkur,Minara Road,2112.1,4,2,2,Yes,0,No,Yes,Yes,36.3,18.8,No,No,Yes,House,29034000
+SUK-0012,Zameen.com,https://zameen.com/sukkur/518e1ec5,2025-03-24,Sukkur,Rohri,2671.5,3,2,1,Yes,19,Yes,Yes,No,23.1,18.7,Yes,Yes,Yes,Penthouse,17477000
+SUK-0013,OLX.com.pk,https://zameen.com/sukkur/2c08a142,2025-01-01,Sukkur,Rohri,1553.4,1,5,1,No,22,Yes,Yes,No,59.9,11.4,Yes,Yes,No,Flat,45010000
+SUK-0014,OLX.com.pk,https://zameen.com/sukkur/82d1d5a4,2024-09-01,Sukkur,Rohri,1002.1,4,1,1,No,26,Yes,Yes,Yes,77.3,2.9,Yes,Yes,Yes,Lower Portion,27525000
+SUK-0015,OLX.com.pk,https://zameen.com/sukkur/d0905678,2024-11-26,Sukkur,Ghanta Ghar,3357.9,5,2,3,No,30,No,Yes,Yes,28.9,9.2,Yes,Yes,No,Penthouse,19282000
+SUK-0016,OLX.com.pk,https://zameen.com/sukkur/7f5677d6,2024-08-05,Sukkur,Minara Road,1568.4,6,3,3,No,1,Yes,Yes,No,34.6,15.2,Yes,Yes,No,House,31194000
+SUK-0017,Graana.com,https://zameen.com/sukkur/4c260976,2025-02-01,Sukkur,Rohri,2061.0,6,3,3,No,2,No,Yes,No,39.9,16.2,Yes,Yes,Yes,House,31887000
+SUK-0018,Zameen.com,https://zameen.com/sukkur/a4b3909e,2024-11-12,Sukkur,Rohri,3846.8,2,5,1,Yes,4,No,No,No,28.1,9.7,Yes,Yes,No,Penthouse,42848000
+SUK-0019,Zameen.com,https://zameen.com/sukkur/df4847d7,2024-10-11,Sukkur,New Sukkur,3431.8,1,5,2,No,24,Yes,Yes,No,37.3,5.5,Yes,Yes,Yes,Farm House,42654000
+SUK-0020,Graana.com,https://zameen.com/sukkur/a927eeda,2024-11-25,Sukkur,Rohri,2546.4,1,1,2,Yes,30,Yes,Yes,Yes,76,3.6,Yes,Yes,Yes,Farm House,9283000
+SUK-0021,Graana.com,https://zameen.com/sukkur/0f2ac15f,2025-04-23,Sukkur,New Sukkur,1322.3,2,2,2,Yes,19,Yes,No,No,52.5,24.2,Yes,No,No,House,45943000
+SUK-0022,OLX.com.pk,https://zameen.com/sukkur/395b9745,2025-02-11,Sukkur,Minara Road,1338.2,4,4,3,No,24,Yes,No,Yes,64.5,11,Yes,No,Yes,Farm House,36519000
+SUK-0023,OLX.com.pk,https://zameen.com/sukkur/b2a1e444,2025-01-24,Sukkur,Minara Road,1945.7,3,4,3,No,2,No,Yes,No,27.7,22.9,Yes,Yes,No,Lower Portion,22991000
+SUK-0024,OLX.com.pk,https://zameen.com/sukkur/4920301f,2025-02-08,Sukkur,New Sukkur,2289.8,3,5,1,No,28,Yes,Yes,No,75.6,4.5,No,No,No,Farm House,35783000
+SUK-0025,Graana.com,https://zameen.com/sukkur/ee091e79,2025-01-12,Sukkur,Airport Road,3464.0,4,2,1,No,1,No,Yes,Yes,32,11.7,Yes,No,Yes,Farm House,30290000
+SUK-0026,Graana.com,https://zameen.com/sukkur/5e912ec6,2024-06-14,Sukkur,Airport Road,1113.6,1,4,2,Yes,16,Yes,No,Yes,68.9,6.7,No,No,No,Penthouse,23288000
+SUK-0027,Graana.com,https://zameen.com/sukkur/7afc987f,2024-04-01,Sukkur,Airport Road,3399.2,3,2,2,Yes,29,No,No,Yes,79.2,20.5,Yes,Yes,Yes,Penthouse,23549000
+SUK-0028,OLX.com.pk,https://zameen.com/sukkur/90d60ca2,2024-10-22,Sukkur,Minara Road,1350.8,3,2,3,Yes,6,No,Yes,Yes,44.3,20.5,Yes,Yes,Yes,Penthouse,13675000
+SUK-0029,Zameen.com,https://zameen.com/sukkur/4ea8463a,2024-09-22,Sukkur,Minara Road,2539.2,5,1,3,Yes,2,No,Yes,No,23.1,2.1,Yes,Yes,No,Lower Portion,34258000
+SUK-0030,Zameen.com,https://zameen.com/sukkur/413b541f,2024-01-10,Sukkur,Airport Road,1770.8,1,5,1,Yes,6,Yes,No,No,75.6,12.1,No,No,No,Upper Portion,34638000
+SUK-0031,OLX.com.pk,https://zameen.com/sukkur/05bab277,2024-11-18,Sukkur,Rohri,4740.4,6,4,2,Yes,11,No,Yes,Yes,44.7,17.6,Yes,Yes,Yes,Farm House,17738000
+SUK-0032,Graana.com,https://zameen.com/sukkur/e103dda0,2024-09-11,Sukkur,New Sukkur,2588.4,6,4,3,No,21,Yes,Yes,No,16.1,9.3,Yes,No,No,Flat,31484000
+SUK-0033,OLX.com.pk,https://zameen.com/sukkur/7344c3da,2024-03-24,Sukkur,New Sukkur,2482.8,4,1,3,No,9,Yes,Yes,Yes,23.3,20,No,No,Yes,Lower Portion,46112000
+SUK-0034,OLX.com.pk,https://zameen.com/sukkur/589a3a0c,2024-09-03,Sukkur,Rohri,1531.2,6,1,1,No,22,Yes,Yes,No,73.7,19.3,Yes,No,No,Penthouse,11170000
+SUK-0035,Zameen.com,https://zameen.com/sukkur/cb969672,2025-05-18,Sukkur,Airport Road,4100.4,3,2,3,Yes,20,No,No,No,57.5,19.7,No,Yes,Yes,Upper Portion,10859000
+SUK-0036,Zameen.com,https://zameen.com/sukkur/2d56a6f6,2024-04-24,Sukkur,Airport Road,2097.0,5,2,3,Yes,18,No,Yes,No,77,14.6,Yes,No,Yes,Farm House,28495000
+SUK-0037,OLX.com.pk,https://zameen.com/sukkur/819edeef,2025-03-09,Sukkur,New Sukkur,3993.6,6,2,3,Yes,3,No,Yes,No,35.5,20.5,No,Yes,No,Penthouse,25143000
+SUK-0038,Graana.com,https://zameen.com/sukkur/1587125c,2024-10-17,Sukkur,Rohri,3887.1,6,1,3,No,9,Yes,No,No,56,5.8,No,No,Yes,Upper Portion,12413000
+SUK-0039,Graana.com,https://zameen.com/sukkur/41fde64f,2024-08-03,Sukkur,Rohri,3681.8,1,2,2,No,9,Yes,Yes,No,36.9,17.1,No,No,No,House,28169000
+SUK-0040,OLX.com.pk,https://zameen.com/sukkur/ab2ba32f,2024-10-16,Sukkur,Rohri,3684.9,5,4,1,Yes,10,Yes,No,No,57.6,14.6,No,No,No,Flat,14810000
+SUK-0041,Graana.com,https://zameen.com/sukkur/37669dbb,2024-07-19,Sukkur,Airport Road,2193.8,5,1,3,Yes,12,No,Yes,Yes,21.2,24.4,Yes,Yes,Yes,Farm House,33304000
+SUK-0042,Graana.com,https://zameen.com/sukkur/ea9dfd3d,2025-03-20,Sukkur,Rohri,3358.7,4,2,1,Yes,7,No,No,No,59.7,23.9,No,Yes,No,Penthouse,22048000
+SUK-0043,Graana.com,https://zameen.com/sukkur/71ef2f7d,2025-03-31,Sukkur,New Sukkur,651.1,1,1,1,No,20,Yes,Yes,No,32.8,18.8,Yes,No,No,Penthouse,35515000
+SUK-0044,OLX.com.pk,https://zameen.com/sukkur/40e756dc,2024-05-08,Sukkur,Airport Road,2031.0,6,5,1,No,26,Yes,No,No,19.2,21,Yes,Yes,Yes,Flat,42204000
+SUK-0045,Graana.com,https://zameen.com/sukkur/79c54af7,2024-07-03,Sukkur,Airport Road,3040.8,3,1,1,Yes,18,Yes,Yes,Yes,51.6,21.4,Yes,Yes,Yes,Farm House,18540000
+SUK-0046,Graana.com,https://zameen.com/sukkur/a089e46e,2024-06-24,Sukkur,Minara Road,4899.3,6,1,1,No,1,No,No,Yes,52.5,17.5,No,Yes,Yes,Penthouse,40430000
+SUK-0047,Zameen.com,https://zameen.com/sukkur/70faf74f,2024-02-07,Sukkur,Rohri,1223.3,2,2,3,Yes,18,No,No,Yes,62.4,10.8,No,No,No,Penthouse,43954000
+SUK-0048,OLX.com.pk,https://zameen.com/sukkur/9b4e7fd9,2025-04-12,Sukkur,Airport Road,4756.9,6,4,3,Yes,17,Yes,Yes,No,79.7,17.6,Yes,No,Yes,Lower Portion,40506000
+SUK-0049,OLX.com.pk,https://zameen.com/sukkur/3b20f313,2025-03-20,Sukkur,Minara Road,714.0,5,2,1,No,3,Yes,No,Yes,36.4,2.7,No,No,Yes,Flat,17493000
+SUK-0050,Zameen.com,https://zameen.com/sukkur/f7c95dfe,2025-01-21,Sukkur,Rohri,2266.0,1,1,1,No,18,No,Yes,No,60.5,21.7,No,Yes,Yes,Flat,19356000
+SUK-0051,OLX.com.pk,https://zameen.com/sukkur/347c8291,2024-07-04,Sukkur,New Sukkur,4146.8,6,5,3,No,15,Yes,No,Yes,59.6,18,Yes,Yes,No,Farm House,36888000
+SUK-0052,Zameen.com,https://zameen.com/sukkur/3d8315de,2025-01-14,Sukkur,Rohri,3584.1,4,4,1,No,11,No,No,No,76.9,13.3,Yes,No,Yes,Upper Portion,23074000
+SUK-0053,OLX.com.pk,https://zameen.com/sukkur/e3c3986a,2024-04-02,Sukkur,Airport Road,937.5,2,1,1,Yes,2,No,No,Yes,77.5,10.9,Yes,No,No,Farm House,34775000
+SUK-0054,Graana.com,https://zameen.com/sukkur/eb47b5f6,2024-05-07,Sukkur,Minara Road,661.2,2,1,3,No,22,No,Yes,Yes,54.5,24.1,Yes,Yes,Yes,Upper Portion,41255000
+SUK-0055,Graana.com,https://zameen.com/sukkur/cfffacc8,2024-12-27,Sukkur,Airport Road,2460.0,4,2,2,Yes,10,Yes,Yes,No,34.4,7.7,Yes,Yes,No,Flat,44768000
+SUK-0056,Graana.com,https://zameen.com/sukkur/7b3d6560,2025-06-11,Sukkur,Airport Road,4715.8,5,4,1,No,0,No,No,No,38,0.6,Yes,No,No,House,10256000
+SUK-0057,OLX.com.pk,https://zameen.com/sukkur/ad781eb8,2024-07-21,Sukkur,Airport Road,2928.0,2,4,1,No,0,Yes,No,Yes,45.6,9.7,No,No,Yes,Farm House,40085000
+SUK-0058,Zameen.com,https://zameen.com/sukkur/2b9ce972,2025-03-25,Sukkur,Minara Road,1312.1,3,4,1,No,28,Yes,Yes,Yes,33.5,3.8,No,No,Yes,Flat,33981000
+SUK-0059,OLX.com.pk,https://zameen.com/sukkur/a5205b7a,2024-09-29,Sukkur,Airport Road,2452.8,5,4,3,Yes,10,No,No,Yes,22.1,3.1,Yes,Yes,Yes,Upper Portion,27000000
+SUK-0060,Graana.com,https://zameen.com/sukkur/e7c23de8,2024-08-30,Sukkur,Airport Road,3584.6,3,4,3,Yes,13,No,No,No,46.6,19.1,Yes,Yes,Yes,Flat,17808000
+SUK-0061,Zameen.com,https://zameen.com/sukkur/7aed81af,2024-09-26,Sukkur,Rohri,3531.9,4,2,2,Yes,22,Yes,Yes,Yes,29.9,3.7,Yes,No,Yes,Flat,23905000
+SUK-0062,Graana.com,https://zameen.com/sukkur/b30b503e,2024-07-23,Sukkur,Airport Road,4403.1,4,4,3,No,22,Yes,Yes,No,42.7,2,No,Yes,No,House,17308000
+SUK-0063,OLX.com.pk,https://zameen.com/sukkur/61a72c07,2024-12-25,Sukkur,Minara Road,1686.7,1,2,1,Yes,1,No,Yes,No,45.7,22.8,Yes,No,Yes,Upper Portion,45830000
+SUK-0064,OLX.com.pk,https://zameen.com/sukkur/b2c3d882,2024-12-08,Sukkur,New Sukkur,1090.7,6,1,3,Yes,10,No,No,No,30.5,7.3,No,Yes,Yes,Flat,32441000
+SUK-0065,Graana.com,https://zameen.com/sukkur/83615ec4,2024-05-03,Sukkur,Airport Road,3180.9,6,2,1,No,29,Yes,Yes,No,34.6,12.1,Yes,Yes,Yes,Flat,14052000
+SUK-0066,Graana.com,https://zameen.com/sukkur/26b8e4af,2024-09-15,Sukkur,Ghanta Ghar,4890.6,3,4,3,Yes,29,No,Yes,No,42.2,23.3,Yes,Yes,No,Penthouse,46634000
+SUK-0067,OLX.com.pk,https://zameen.com/sukkur/8122260a,2024-02-16,Sukkur,Ghanta Ghar,867.5,6,2,3,No,15,Yes,Yes,No,63.8,9.9,No,No,No,Flat,13731000
+SUK-0068,Zameen.com,https://zameen.com/sukkur/33317972,2024-08-11,Sukkur,Ghanta Ghar,3665.6,5,4,3,No,9,Yes,No,No,50.9,4.7,Yes,Yes,No,House,32864000
+SUK-0069,OLX.com.pk,https://zameen.com/sukkur/a7e2cd19,2024-05-16,Sukkur,New Sukkur,4442.9,1,2,1,Yes,0,No,No,No,20.4,17.8,No,Yes,No,Farm House,18386000
+SUK-0070,Zameen.com,https://zameen.com/sukkur/07ea4cd3,2024-01-11,Sukkur,New Sukkur,1564.8,3,2,2,Yes,17,Yes,No,No,71.6,16,Yes,No,Yes,Upper Portion,17289000
+SUK-0071,Graana.com,https://zameen.com/sukkur/8ad4355b,2025-02-08,Sukkur,Rohri,2562.6,6,4,2,Yes,28,No,Yes,No,26.8,5,Yes,Yes,No,Penthouse,13577000
+SUK-0072,OLX.com.pk,https://zameen.com/sukkur/6aa642f7,2024-01-22,Sukkur,New Sukkur,1316.8,2,4,3,Yes,2,Yes,Yes,No,30.9,22.8,No,Yes,Yes,Penthouse,37519000
+SUK-0073,Zameen.com,https://zameen.com/sukkur/608f8d77,2024-04-12,Sukkur,Minara Road,2289.6,1,1,3,Yes,4,Yes,Yes,No,24.3,15.9,Yes,Yes,Yes,Farm House,36918000
+SUK-0074,OLX.com.pk,https://zameen.com/sukkur/34b7c2e0,2024-03-28,Sukkur,Rohri,1212.6,5,4,1,No,10,No,Yes,Yes,18.6,17.5,Yes,Yes,Yes,House,28875000
+SUK-0075,Zameen.com,https://zameen.com/sukkur/b524e214,2025-06-07,Sukkur,Minara Road,1224.1,2,1,1,No,12,Yes,No,No,29.7,22,No,Yes,No,Flat,47612000
+SUK-0076,Zameen.com,https://zameen.com/sukkur/875a6190,2024-04-14,Sukkur,New Sukkur,2172.2,5,3,1,No,29,Yes,Yes,Yes,26.6,13.5,Yes,No,Yes,Penthouse,34861000
+SUK-0077,Graana.com,https://zameen.com/sukkur/e6db13ef,2024-10-20,Sukkur,New Sukkur,4451.8,3,4,3,No,29,No,Yes,Yes,71,24.5,Yes,No,Yes,Lower Portion,24761000
+SUK-0078,OLX.com.pk,https://zameen.com/sukkur/46dc5a8d,2024-03-09,Sukkur,Airport Road,3142.5,6,3,1,Yes,10,Yes,Yes,No,37.9,12.6,No,No,No,Flat,39690000
+SUK-0079,Graana.com,https://zameen.com/sukkur/cf1ca579,2024-09-08,Sukkur,Minara Road,2442.1,4,5,3,No,17,Yes,No,Yes,52.8,10.8,Yes,Yes,Yes,Upper Portion,6120000
+SUK-0080,Zameen.com,https://zameen.com/sukkur/7045843f,2025-01-06,Sukkur,Ghanta Ghar,2685.3,2,1,1,No,11,Yes,No,No,24.4,21.4,No,Yes,Yes,Flat,8346000
+SUK-0081,Zameen.com,https://zameen.com/sukkur/0a21dd54,2024-04-30,Sukkur,Rohri,2260.8,1,4,2,Yes,22,Yes,Yes,No,69.4,21.8,Yes,Yes,No,Flat,9318000
+SUK-0082,Zameen.com,https://zameen.com/sukkur/5023cb17,2024-01-13,Sukkur,Ghanta Ghar,4256.7,4,2,1,No,23,Yes,No,No,41.7,8.8,Yes,No,Yes,Flat,8520000
+SUK-0083,Graana.com,https://zameen.com/sukkur/0f17b373,2024-02-02,Sukkur,Ghanta Ghar,3905.0,5,2,1,No,26,No,No,No,74.7,12.8,Yes,No,Yes,Upper Portion,46871000
+SUK-0084,Graana.com,https://zameen.com/sukkur/f8a39a8f,2025-01-21,Sukkur,Rohri,3869.8,4,5,1,Yes,12,Yes,Yes,No,46,16.5,No,No,Yes,House,39740000
+SUK-0085,Graana.com,https://zameen.com/sukkur/0b686c8c,2025-03-10,Sukkur,Rohri,1787.6,1,1,2,No,0,Yes,No,Yes,50.2,2.1,Yes,No,Yes,Farm House,14472000
+SUK-0086,Zameen.com,https://zameen.com/sukkur/a696559d,2024-09-03,Sukkur,New Sukkur,974.2,5,5,1,No,1,Yes,No,Yes,76.3,0.7,No,No,No,Farm House,14185000
+SUK-0087,OLX.com.pk,https://zameen.com/sukkur/b7ca07c8,2024-12-30,Sukkur,Rohri,3691.7,1,3,2,Yes,16,Yes,Yes,No,46,21.8,Yes,No,Yes,Flat,34660000
+SUK-0088,Zameen.com,https://zameen.com/sukkur/b80e4d26,2024-04-05,Sukkur,Rohri,4491.4,6,2,3,Yes,30,No,No,Yes,37,9.3,No,Yes,No,Flat,14770000
+SUK-0089,Graana.com,https://zameen.com/sukkur/cbf6e4a6,2024-03-17,Sukkur,Rohri,3094.4,4,1,1,Yes,24,No,Yes,No,21.1,8.2,No,Yes,Yes,Upper Portion,30213000
+SUK-0090,OLX.com.pk,https://zameen.com/sukkur/d1601649,2024-04-01,Sukkur,Airport Road,1388.4,4,3,2,No,24,No,Yes,Yes,78.2,12.5,No,No,No,Lower Portion,41994000
+SUK-0091,Graana.com,https://zameen.com/sukkur/fca5d832,2024-05-12,Sukkur,Minara Road,2213.6,5,3,2,Yes,21,No,No,No,72,24.8,Yes,Yes,Yes,Penthouse,40492000
+SUK-0092,Zameen.com,https://zameen.com/sukkur/da21eb51,2024-06-07,Sukkur,Airport Road,1878.9,2,5,2,Yes,7,No,No,Yes,37.7,12,No,Yes,Yes,Flat,36735000
+SUK-0093,OLX.com.pk,https://zameen.com/sukkur/9e17c8c6,2025-03-19,Sukkur,Rohri,2366.7,1,3,2,No,6,No,Yes,No,44.5,13.9,No,Yes,Yes,Upper Portion,29865000
+SUK-0094,Graana.com,https://zameen.com/sukkur/0cab0fc2,2025-01-24,Sukkur,Airport Road,4720.4,3,4,2,Yes,1,Yes,Yes,No,32.5,16.1,Yes,Yes,Yes,Upper Portion,23013000
+SUK-0095,OLX.com.pk,https://zameen.com/sukkur/7ca78c64,2025-04-07,Sukkur,Minara Road,2909.0,6,3,1,Yes,2,No,No,No,25.7,9.1,No,No,No,Farm House,34931000
+SUK-0096,Zameen.com,https://zameen.com/sukkur/7f8688c4,2025-03-23,Sukkur,New Sukkur,4615.4,5,4,1,Yes,2,Yes,No,No,15.9,22.5,Yes,No,No,House,39265000
+SUK-0097,Graana.com,https://zameen.com/sukkur/7032a3b3,2025-02-20,Sukkur,New Sukkur,2891.0,1,4,1,No,20,Yes,Yes,Yes,63.5,5.1,Yes,No,Yes,Upper Portion,14810000
+SUK-0098,Zameen.com,https://zameen.com/sukkur/378dde84,2024-01-15,Sukkur,New Sukkur,4180.6,1,3,2,Yes,22,No,No,No,41.7,9.1,No,No,Yes,Flat,25271000
+SUK-0099,OLX.com.pk,https://zameen.com/sukkur/09fdf804,2024-06-30,Sukkur,Ghanta Ghar,3217.5,5,4,2,No,27,No,No,Yes,79.7,20.2,Yes,Yes,Yes,Farm House,45165000
+SUK-0100,Zameen.com,https://zameen.com/sukkur/339704a8,2025-05-23,Sukkur,Ghanta Ghar,4679.8,1,4,3,Yes,21,No,No,Yes,29.5,11.6,No,Yes,Yes,Lower Portion,45923000
+SUK-0101,OLX.com.pk,https://zameen.com/sukkur/4bc9b624,2025-04-20,Sukkur,Minara Road,4595.2,6,4,1,No,25,Yes,No,No,72.2,7,No,Yes,Yes,Lower Portion,7372000
+SUK-0102,Zameen.com,https://zameen.com/sukkur/f780e3a1,2024-06-06,Sukkur,New Sukkur,4299.4,5,5,2,No,5,No,Yes,No,27.5,16.3,Yes,No,Yes,Penthouse,22397000
+SUK-0103,Graana.com,https://zameen.com/sukkur/a0234a07,2024-06-26,Sukkur,Minara Road,4578.4,5,2,2,Yes,3,Yes,Yes,No,69.8,15.9,No,Yes,No,Flat,9917000
+SUK-0104,Zameen.com,https://zameen.com/sukkur/9b651de7,2025-03-23,Sukkur,Airport Road,3367.1,5,2,1,Yes,18,No,Yes,Yes,78.9,16,No,Yes,Yes,Penthouse,43712000
+SUK-0105,OLX.com.pk,https://zameen.com/sukkur/ce4df638,2024-07-17,Sukkur,Ghanta Ghar,4298.0,6,4,2,Yes,8,Yes,Yes,Yes,56.5,14.7,Yes,Yes,No,Farm House,11153000
+SUK-0106,Zameen.com,https://zameen.com/sukkur/32ce46d9,2024-10-16,Sukkur,New Sukkur,4536.3,1,1,2,No,29,Yes,No,Yes,46.9,1,Yes,No,Yes,Flat,34868000
+SUK-0107,OLX.com.pk,https://zameen.com/sukkur/cdf87abc,2024-11-17,Sukkur,Minara Road,4157.6,2,3,1,Yes,21,Yes,Yes,No,79.6,12.4,Yes,Yes,No,House,14100000
+SUK-0108,Zameen.com,https://zameen.com/sukkur/f517ae7d,2024-01-24,Sukkur,Ghanta Ghar,2851.7,2,2,2,Yes,28,Yes,Yes,No,24,2.5,Yes,No,No,Lower Portion,14368000
+SUK-0109,Zameen.com,https://zameen.com/sukkur/818ba72d,2024-12-22,Sukkur,Ghanta Ghar,3468.5,4,4,2,No,29,Yes,No,Yes,27.9,21.2,No,No,Yes,Farm House,39312000
+SUK-0110,Graana.com,https://zameen.com/sukkur/35e28cc7,2024-11-15,Sukkur,Rohri,4094.0,6,4,2,No,13,No,No,Yes,54.5,11,No,No,Yes,Lower Portion,13024000
+SUK-0111,Zameen.com,https://zameen.com/sukkur/c13a96ce,2025-06-07,Sukkur,New Sukkur,3182.2,3,5,3,No,12,Yes,Yes,Yes,67.6,11,Yes,No,Yes,House,15038000
+SUK-0112,OLX.com.pk,https://zameen.com/sukkur/9a8847a1,2025-01-15,Sukkur,Rohri,4029.9,1,1,2,Yes,22,No,Yes,No,51.9,8.4,Yes,Yes,No,Upper Portion,31276000
+SUK-0113,Graana.com,https://zameen.com/sukkur/1e1dee95,2024-08-10,Sukkur,Airport Road,3068.2,6,5,3,Yes,18,No,No,No,67.9,5.4,Yes,No,No,House,47591000
+SUK-0114,OLX.com.pk,https://zameen.com/sukkur/dd1fa4ae,2024-05-02,Sukkur,Airport Road,2592.3,5,3,3,No,7,Yes,No,Yes,56.8,21.5,Yes,No,No,Flat,41349000
+SUK-0115,OLX.com.pk,https://zameen.com/sukkur/74d056ac,2024-02-07,Sukkur,Ghanta Ghar,4639.4,1,3,3,Yes,2,No,Yes,No,62,7.2,No,No,Yes,Farm House,38534000
+SUK-0116,OLX.com.pk,https://zameen.com/sukkur/8b1875b4,2024-02-18,Sukkur,Minara Road,1913.2,4,4,3,Yes,26,No,Yes,Yes,29.6,20.7,Yes,Yes,No,Penthouse,36419000
+SUK-0117,Zameen.com,https://zameen.com/sukkur/9f8f9ee1,2024-06-23,Sukkur,Airport Road,1441.1,3,5,1,Yes,8,Yes,Yes,Yes,76.6,2.3,No,No,No,Penthouse,13154000
+SUK-0118,Zameen.com,https://zameen.com/sukkur/d1770eb1,2025-04-16,Sukkur,Airport Road,1155.7,2,5,2,No,21,Yes,Yes,No,58,24.4,No,No,Yes,House,17080000
+SUK-0119,OLX.com.pk,https://zameen.com/sukkur/04d39247,2024-03-25,Sukkur,New Sukkur,3057.5,2,2,3,Yes,2,No,Yes,Yes,15.9,5.8,No,Yes,No,House,20299000
+SUK-0120,Graana.com,https://zameen.com/sukkur/d5826822,2025-06-24,Sukkur,Ghanta Ghar,4377.2,3,4,3,Yes,27,Yes,Yes,Yes,74.6,9.9,No,Yes,No,Flat,8883000
+SUK-0121,OLX.com.pk,https://zameen.com/sukkur/278eb1cf,2024-06-17,Sukkur,New Sukkur,4786.6,5,1,1,No,28,Yes,Yes,Yes,16.1,11.8,No,Yes,No,Penthouse,28297000
+SUK-0122,OLX.com.pk,https://zameen.com/sukkur/a6c96c7e,2024-09-28,Sukkur,Airport Road,4678.5,1,3,2,Yes,4,No,No,No,18.5,7.2,Yes,Yes,No,Penthouse,44977000
+SUK-0123,Zameen.com,https://zameen.com/sukkur/e875d5da,2024-10-28,Sukkur,Rohri,2371.8,5,3,3,No,16,No,Yes,Yes,57,24,Yes,Yes,Yes,House,30160000
+SUK-0124,Zameen.com,https://zameen.com/sukkur/65a6f03a,2024-03-08,Sukkur,Ghanta Ghar,1044.5,2,5,3,No,12,No,Yes,Yes,62.7,22,No,No,Yes,Flat,39001000
+SUK-0125,OLX.com.pk,https://zameen.com/sukkur/6cf06d46,2024-10-21,Sukkur,Ghanta Ghar,1867.1,1,1,1,No,23,No,Yes,Yes,35.5,2.2,Yes,No,No,Flat,46414000
+SUK-0126,Graana.com,https://zameen.com/sukkur/cf5b0e45,2025-04-30,Sukkur,Minara Road,2069.8,2,3,1,Yes,21,Yes,No,No,52.9,12.5,Yes,No,Yes,House,40395000
+SUK-0127,Graana.com,https://zameen.com/sukkur/fac730c9,2024-10-24,Sukkur,Rohri,2911.2,2,2,1,Yes,9,No,No,No,62.8,24.7,No,No,No,Upper Portion,25268000
+SUK-0128,OLX.com.pk,https://zameen.com/sukkur/65fda9ca,2024-11-04,Sukkur,New Sukkur,4522.0,6,5,2,Yes,8,Yes,Yes,No,70.7,16.7,Yes,No,No,House,16263000
+SUK-0129,Graana.com,https://zameen.com/sukkur/ac60b9f9,2025-03-17,Sukkur,New Sukkur,1507.8,1,2,2,Yes,30,No,No,Yes,32.2,17.1,No,No,No,Upper Portion,18992000
+SUK-0130,Zameen.com,https://zameen.com/sukkur/1cf7c6c9,2025-06-16,Sukkur,New Sukkur,4270.4,1,4,2,No,9,Yes,Yes,No,75.3,4.1,Yes,No,Yes,Upper Portion,26447000
+SUK-0131,Zameen.com,https://zameen.com/sukkur/04ba32fa,2024-10-28,Sukkur,Airport Road,2597.0,2,3,3,Yes,1,No,No,Yes,43,16.7,Yes,Yes,No,Flat,20709000
+SUK-0132,OLX.com.pk,https://zameen.com/sukkur/1f0af8c9,2025-05-29,Sukkur,Ghanta Ghar,1282.2,1,3,1,Yes,13,Yes,No,Yes,17.1,23.4,Yes,No,No,Lower Portion,46610000
+SUK-0133,Zameen.com,https://zameen.com/sukkur/a7892982,2024-09-24,Sukkur,New Sukkur,3227.0,2,5,2,No,25,Yes,Yes,No,23.8,14.1,No,No,Yes,Upper Portion,29800000
+SUK-0134,Graana.com,https://zameen.com/sukkur/fc62138a,2025-04-17,Sukkur,Ghanta Ghar,1406.8,4,1,1,No,22,No,No,No,38,11.9,No,No,Yes,Farm House,7110000
+SUK-0135,OLX.com.pk,https://zameen.com/sukkur/ef207b53,2024-03-31,Sukkur,Rohri,3306.9,3,2,3,No,4,No,Yes,No,23.2,16.9,No,No,Yes,House,8297000
+SUK-0136,Graana.com,https://zameen.com/sukkur/6fb822e1,2024-04-19,Sukkur,New Sukkur,3215.1,3,5,2,No,27,Yes,Yes,Yes,60.6,13.1,No,Yes,Yes,Penthouse,32866000
+SUK-0137,Zameen.com,https://zameen.com/sukkur/5b4c71bf,2024-11-04,Sukkur,New Sukkur,3764.2,1,4,3,Yes,3,Yes,Yes,Yes,54.2,3.5,Yes,Yes,Yes,House,25897000
+SUK-0138,Graana.com,https://zameen.com/sukkur/36b7a0c0,2025-03-30,Sukkur,Minara Road,844.9,1,3,2,No,5,Yes,No,No,70.9,15.6,No,Yes,Yes,Flat,11951000
+SUK-0139,Graana.com,https://zameen.com/sukkur/7cd60b63,2024-09-03,Sukkur,Rohri,2850.7,6,5,1,No,15,No,No,Yes,77.3,12.6,No,No,No,Penthouse,39594000
+SUK-0140,OLX.com.pk,https://zameen.com/sukkur/bcaa64c1,2025-03-02,Sukkur,Minara Road,1251.9,3,4,1,No,0,No,Yes,No,17.8,22.7,Yes,No,No,Upper Portion,6383000
+SUK-0141,Zameen.com,https://zameen.com/sukkur/976360e0,2025-01-01,Sukkur,Ghanta Ghar,4365.7,5,2,2,No,16,Yes,Yes,Yes,37.9,18.1,No,No,Yes,Upper Portion,38968000
+SUK-0142,Graana.com,https://zameen.com/sukkur/0ba20e98,2024-11-06,Sukkur,Minara Road,900.1,6,4,2,No,19,Yes,No,Yes,60.4,14.9,No,No,Yes,House,7240000
+SUK-0143,Graana.com,https://zameen.com/sukkur/bd7bb794,2024-06-11,Sukkur,Rohri,1024.8,1,4,3,No,10,Yes,Yes,Yes,73.5,4.8,No,No,Yes,House,31700000
+SUK-0144,Zameen.com,https://zameen.com/sukkur/993b303a,2024-02-08,Sukkur,Airport Road,2542.7,3,5,3,Yes,29,Yes,No,Yes,60.4,9.8,Yes,Yes,No,Lower Portion,24376000
+SUK-0145,OLX.com.pk,https://zameen.com/sukkur/4a4ad5dd,2024-08-18,Sukkur,Rohri,3865.5,4,5,1,Yes,18,Yes,Yes,Yes,17.2,3.9,Yes,No,No,Farm House,28956000
+SUK-0146,Zameen.com,https://zameen.com/sukkur/d8249cda,2024-12-14,Sukkur,Rohri,3602.4,6,5,2,Yes,26,Yes,No,No,38.2,22.5,Yes,Yes,No,Lower Portion,32270000
+SUK-0147,Zameen.com,https://zameen.com/sukkur/9414820b,2024-03-21,Sukkur,Rohri,4042.5,3,1,1,No,7,Yes,No,Yes,29.6,23.5,No,No,No,House,42643000
+SUK-0148,Zameen.com,https://zameen.com/sukkur/27e7a4e2,2024-10-21,Sukkur,Airport Road,2951.5,2,5,3,No,12,Yes,Yes,No,75.9,24.6,Yes,Yes,No,Lower Portion,16957000
+SUK-0149,OLX.com.pk,https://zameen.com/sukkur/971f400f,2024-03-01,Sukkur,Rohri,1498.6,6,3,3,Yes,7,No,Yes,Yes,37.5,2.2,No,Yes,No,Flat,17361000
+SUK-0150,Zameen.com,https://zameen.com/sukkur/18796551,2024-04-16,Sukkur,Airport Road,2785.0,2,3,2,No,9,Yes,Yes,Yes,16.7,19.7,Yes,No,Yes,Farm House,26251000
+LAR-0001,OLX.com.pk,https://zameen.com/larkana/0cc6271f,2025-01-21,Larkana,Dokri Road,2490.8,4,5,1,Yes,14,Yes,No,No,27.6,11.2,Yes,Yes,Yes,House,30722000
+LAR-0002,Zameen.com,https://zameen.com/larkana/f05f462f,2025-02-26,Larkana,Naudero Road,3099.4,1,2,1,Yes,1,Yes,No,Yes,33.4,8.2,Yes,No,Yes,Farm House,22708000
+LAR-0003,Graana.com,https://zameen.com/larkana/897fac00,2024-05-05,Larkana,Rani Bagh,936.1,5,2,2,No,28,Yes,No,No,76.2,19.6,No,Yes,No,Upper Portion,35306000
+LAR-0004,Graana.com,https://zameen.com/larkana/621dac44,2024-04-16,Larkana,Rani Bagh,2125.2,4,5,2,No,2,Yes,Yes,Yes,34.8,14,Yes,No,Yes,House,47072000
+LAR-0005,Graana.com,https://zameen.com/larkana/5aa50e2b,2025-03-26,Larkana,Chandka,4793.4,1,4,1,No,8,No,No,Yes,18.9,21.4,No,No,Yes,Lower Portion,22156000
+LAR-0006,Zameen.com,https://zameen.com/larkana/4a24fd8a,2024-08-17,Larkana,Dokri Road,2269.0,6,4,3,Yes,21,No,Yes,No,75.9,22.8,No,No,Yes,House,20320000
+LAR-0007,Graana.com,https://zameen.com/larkana/c870ce20,2025-03-20,Larkana,Chandka,4043.5,6,1,1,No,30,No,No,No,52.2,14.4,No,Yes,No,Lower Portion,37317000
+LAR-0008,Zameen.com,https://zameen.com/larkana/8110f116,2024-05-15,Larkana,Rani Bagh,1835.1,6,3,1,Yes,24,No,No,No,17.5,7.2,No,No,Yes,House,18890000
+LAR-0009,Graana.com,https://zameen.com/larkana/2883a2e1,2024-11-24,Larkana,New Larkana,4329.4,4,4,1,No,0,No,Yes,No,46.2,21.2,Yes,No,Yes,Farm House,45431000
+LAR-0010,OLX.com.pk,https://zameen.com/larkana/961a969b,2024-11-17,Larkana,Rani Bagh,2537.9,3,3,2,No,4,Yes,Yes,Yes,71.6,16.6,Yes,Yes,Yes,Flat,34747000
+LAR-0011,OLX.com.pk,https://zameen.com/larkana/5c5ef743,2024-11-20,Larkana,Rani Bagh,3035.0,2,1,3,No,8,Yes,No,Yes,54,9.1,Yes,No,Yes,Farm House,9253000
+LAR-0012,Zameen.com,https://zameen.com/larkana/c6f84c5d,2024-11-29,Larkana,Naudero Road,2234.0,6,4,1,No,28,No,Yes,Yes,36.2,19.8,No,No,No,Lower Portion,45584000
+LAR-0013,OLX.com.pk,https://zameen.com/larkana/58385ec2,2024-02-01,Larkana,Dokri Road,2220.5,3,2,3,Yes,3,Yes,No,No,76.1,9.8,Yes,Yes,No,Penthouse,9295000
+LAR-0014,Zameen.com,https://zameen.com/larkana/6f236684,2024-08-17,Larkana,Naudero Road,2815.4,5,5,3,No,17,Yes,Yes,No,57.8,13.2,No,No,Yes,Farm House,18309000
+LAR-0015,Zameen.com,https://zameen.com/larkana/fd8ba943,2024-12-02,Larkana,Dokri Road,4115.6,3,2,2,No,23,Yes,Yes,No,62.6,22.1,No,Yes,No,Farm House,27237000
+LAR-0016,OLX.com.pk,https://zameen.com/larkana/b13372ca,2025-05-10,Larkana,Naudero Road,1613.5,4,2,3,Yes,29,Yes,No,Yes,54.4,20,No,No,Yes,House,23157000
+LAR-0017,Graana.com,https://zameen.com/larkana/86158e9a,2024-05-31,Larkana,Naudero Road,2774.5,2,2,2,Yes,5,Yes,No,No,64.8,17.9,No,Yes,Yes,House,41022000
+LAR-0018,Zameen.com,https://zameen.com/larkana/5a38778c,2024-06-19,Larkana,Rani Bagh,1182.5,5,4,2,No,4,No,Yes,No,22.7,22.5,No,Yes,Yes,House,37027000
+LAR-0019,OLX.com.pk,https://zameen.com/larkana/dfd4dac2,2025-04-04,Larkana,Chandka,3375.7,6,4,2,No,22,Yes,Yes,Yes,24.9,0.7,No,No,No,Upper Portion,24421000
+LAR-0020,Graana.com,https://zameen.com/larkana/e622805e,2024-10-13,Larkana,Rani Bagh,1622.0,4,3,1,No,9,No,No,No,64.2,23.9,Yes,Yes,No,Farm House,17687000
+LAR-0021,Graana.com,https://zameen.com/larkana/ada5d1f5,2024-11-17,Larkana,Rani Bagh,2128.3,2,1,2,No,15,No,Yes,Yes,33.8,23,Yes,Yes,No,Flat,10031000
+LAR-0022,Graana.com,https://zameen.com/larkana/2f5747a8,2025-06-04,Larkana,Dokri Road,720.3,1,5,3,Yes,0,No,Yes,No,28.2,23.6,No,No,Yes,Lower Portion,18388000
+LAR-0023,Zameen.com,https://zameen.com/larkana/5da4c00e,2024-05-02,Larkana,Chandka,4511.1,4,3,1,Yes,8,Yes,No,Yes,63.4,5.9,Yes,No,Yes,Farm House,20084000
+LAR-0024,OLX.com.pk,https://zameen.com/larkana/2cde91bc,2025-06-09,Larkana,Rani Bagh,3710.0,3,1,2,Yes,29,No,Yes,Yes,76.7,15.9,Yes,Yes,No,Flat,34281000
+LAR-0025,OLX.com.pk,https://zameen.com/larkana/29c827ba,2025-04-26,Larkana,Dokri Road,2731.8,2,4,2,Yes,6,Yes,Yes,Yes,43.2,12.5,Yes,Yes,Yes,Lower Portion,34895000
+LAR-0026,Graana.com,https://zameen.com/larkana/cb607220,2025-01-24,Larkana,Naudero Road,1632.7,3,4,3,Yes,28,No,Yes,No,58.4,12.5,No,No,No,Upper Portion,10054000
+LAR-0027,Zameen.com,https://zameen.com/larkana/06fb6268,2024-10-21,Larkana,Chandka,4865.2,3,2,3,No,3,Yes,No,No,57.9,9,No,Yes,No,Lower Portion,31244000
+LAR-0028,Graana.com,https://zameen.com/larkana/19f94be1,2024-08-28,Larkana,Rani Bagh,1880.1,5,2,2,Yes,17,No,No,No,41.7,20.3,No,No,No,House,17269000
+LAR-0029,Graana.com,https://zameen.com/larkana/6bcb5b2a,2024-08-12,Larkana,New Larkana,3399.6,1,3,2,No,7,Yes,Yes,Yes,76.6,15.5,No,Yes,Yes,Penthouse,6887000
+LAR-0030,OLX.com.pk,https://zameen.com/larkana/86da050a,2024-04-02,Larkana,New Larkana,4613.8,5,1,3,Yes,16,Yes,No,Yes,79,21,No,Yes,No,Flat,44247000
+LAR-0031,OLX.com.pk,https://zameen.com/larkana/7832e72d,2025-02-27,Larkana,Dokri Road,3033.0,2,1,1,Yes,24,Yes,No,No,17.7,7.4,Yes,Yes,Yes,House,17443000
+LAR-0032,Zameen.com,https://zameen.com/larkana/00444fe2,2025-01-21,Larkana,Chandka,1177.3,6,3,1,Yes,2,No,Yes,Yes,63.3,13.8,Yes,Yes,No,Flat,40922000
+LAR-0033,OLX.com.pk,https://zameen.com/larkana/60d82ffe,2024-11-27,Larkana,Chandka,2854.4,1,3,2,No,6,Yes,No,No,39.5,11,Yes,No,No,Lower Portion,17946000
+LAR-0034,Graana.com,https://zameen.com/larkana/2f18d7a9,2025-06-02,Larkana,Dokri Road,2282.6,4,4,2,Yes,14,Yes,Yes,No,65.1,11.5,No,Yes,No,Upper Portion,12038000
+LAR-0035,Graana.com,https://zameen.com/larkana/184f1fda,2024-03-26,Larkana,Rani Bagh,3067.9,2,4,3,Yes,2,Yes,No,No,49,21.1,Yes,Yes,No,Upper Portion,23298000
+LAR-0036,Graana.com,https://zameen.com/larkana/9aefdcab,2024-12-11,Larkana,Dokri Road,760.6,6,5,3,No,27,Yes,No,Yes,64.1,20,No,No,Yes,Upper Portion,25378000
+LAR-0037,OLX.com.pk,https://zameen.com/larkana/ae91540f,2025-06-10,Larkana,Naudero Road,4378.1,6,1,1,No,22,Yes,No,Yes,64.2,4.5,Yes,Yes,Yes,Lower Portion,42529000
+LAR-0038,Zameen.com,https://zameen.com/larkana/f506fcaa,2024-02-09,Larkana,Chandka,2778.8,6,5,2,Yes,23,No,No,Yes,34.3,11.2,No,No,No,Farm House,43361000
+LAR-0039,Graana.com,https://zameen.com/larkana/bff9fb95,2024-06-18,Larkana,Dokri Road,1876.9,6,2,3,No,16,No,No,No,28.7,8.6,Yes,Yes,No,House,19343000
+LAR-0040,Zameen.com,https://zameen.com/larkana/f1b4427c,2024-06-02,Larkana,Chandka,895.0,1,3,3,Yes,6,Yes,No,No,21.2,15.8,Yes,Yes,No,Penthouse,29485000
+LAR-0041,Zameen.com,https://zameen.com/larkana/b9e3c7cf,2024-12-19,Larkana,Rani Bagh,4682.7,3,3,2,No,11,No,No,Yes,20,4.2,Yes,No,Yes,Upper Portion,29674000
+LAR-0042,Zameen.com,https://zameen.com/larkana/b8d7142c,2025-06-18,Larkana,Naudero Road,3437.3,4,3,3,No,30,No,Yes,Yes,15.2,6.2,Yes,Yes,Yes,Flat,12922000
+LAR-0043,Zameen.com,https://zameen.com/larkana/31159fd3,2024-11-27,Larkana,Rani Bagh,4542.2,1,2,3,No,13,No,No,No,47.5,3.4,No,No,No,Penthouse,25928000
+LAR-0044,OLX.com.pk,https://zameen.com/larkana/17cf1d76,2025-06-18,Larkana,New Larkana,2935.0,5,2,1,No,22,Yes,No,No,46.9,19.8,Yes,No,No,Flat,7062000
+LAR-0045,OLX.com.pk,https://zameen.com/larkana/f03a4380,2025-04-22,Larkana,New Larkana,3805.4,2,5,3,Yes,12,No,Yes,Yes,27.7,9.3,Yes,Yes,No,Upper Portion,9953000
+LAR-0046,OLX.com.pk,https://zameen.com/larkana/73e8b9b6,2024-09-16,Larkana,Naudero Road,4654.9,5,3,1,No,20,No,No,Yes,79.7,17.8,No,Yes,Yes,Penthouse,44958000
+LAR-0047,Graana.com,https://zameen.com/larkana/ba955ab5,2025-04-10,Larkana,Chandka,1364.6,6,5,1,Yes,11,Yes,Yes,Yes,71.6,3.7,No,Yes,Yes,Lower Portion,32774000
+LAR-0048,Zameen.com,https://zameen.com/larkana/343380b5,2024-11-17,Larkana,Rani Bagh,4374.7,3,2,3,Yes,10,No,Yes,No,48.6,23.5,No,No,Yes,House,14103000
+LAR-0049,Graana.com,https://zameen.com/larkana/8c381488,2024-05-31,Larkana,New Larkana,969.5,4,1,2,Yes,22,No,Yes,Yes,35.2,14.2,Yes,No,No,Farm House,41116000
+LAR-0050,Zameen.com,https://zameen.com/larkana/f88ea20f,2025-04-19,Larkana,Rani Bagh,1111.6,1,2,3,Yes,5,No,Yes,Yes,66.3,5.8,No,No,Yes,Penthouse,45616000
+LAR-0051,OLX.com.pk,https://zameen.com/larkana/679fb058,2024-07-14,Larkana,Dokri Road,1966.1,4,3,1,No,4,No,No,Yes,69.3,7.2,Yes,Yes,No,Upper Portion,35297000
+LAR-0052,OLX.com.pk,https://zameen.com/larkana/beb07e85,2024-04-04,Larkana,Chandka,2162.7,3,3,3,No,26,Yes,Yes,No,25.1,14.4,No,No,No,Flat,20372000
+LAR-0053,Graana.com,https://zameen.com/larkana/d6e69443,2024-10-02,Larkana,Rani Bagh,2858.4,2,3,1,No,8,Yes,Yes,Yes,45.9,11.9,No,No,No,Penthouse,30712000
+LAR-0054,Zameen.com,https://zameen.com/larkana/c9bde019,2024-11-26,Larkana,Rani Bagh,3369.7,1,2,2,No,10,No,Yes,Yes,74.4,8,No,Yes,Yes,Lower Portion,39987000
+LAR-0055,OLX.com.pk,https://zameen.com/larkana/5d00786f,2025-03-21,Larkana,Chandka,2683.7,2,3,3,No,19,No,No,No,34.5,24.3,Yes,Yes,No,Lower Portion,38511000
+LAR-0056,Graana.com,https://zameen.com/larkana/8cbf3ff9,2025-02-14,Larkana,Naudero Road,725.6,5,2,2,Yes,30,Yes,Yes,No,66.3,1.8,Yes,No,Yes,Upper Portion,25266000
+LAR-0057,Zameen.com,https://zameen.com/larkana/38990c12,2025-04-16,Larkana,Rani Bagh,3497.9,2,2,2,No,2,Yes,Yes,Yes,43.4,18.2,Yes,No,Yes,Lower Portion,12692000
+LAR-0058,Zameen.com,https://zameen.com/larkana/1beeda0e,2025-04-27,Larkana,Naudero Road,3621.9,6,2,2,No,26,No,Yes,Yes,40.2,8.3,Yes,No,No,Upper Portion,40431000
+LAR-0059,Graana.com,https://zameen.com/larkana/dca07d7b,2025-03-10,Larkana,Naudero Road,2332.9,1,3,2,Yes,7,Yes,Yes,No,38.5,12.8,Yes,No,Yes,Penthouse,15663000
+LAR-0060,OLX.com.pk,https://zameen.com/larkana/c508ae33,2024-07-11,Larkana,Rani Bagh,1529.4,4,1,2,No,20,Yes,No,Yes,33.5,10,No,Yes,No,Lower Portion,13540000
+LAR-0061,OLX.com.pk,https://zameen.com/larkana/45e067ac,2025-06-13,Larkana,Rani Bagh,2645.7,1,3,3,Yes,20,No,Yes,Yes,35.7,14.6,No,No,Yes,Lower Portion,33460000
+LAR-0062,Graana.com,https://zameen.com/larkana/c3732c8c,2025-02-15,Larkana,Chandka,3994.0,3,4,2,Yes,19,No,No,No,61.3,21.2,No,Yes,Yes,Lower Portion,28332000
+LAR-0063,OLX.com.pk,https://zameen.com/larkana/01614938,2024-03-22,Larkana,Dokri Road,630.6,6,5,2,Yes,16,No,No,Yes,45.2,1.5,No,No,No,House,43345000
+LAR-0064,Graana.com,https://zameen.com/larkana/b74baf42,2025-01-13,Larkana,New Larkana,2473.1,6,3,1,No,5,No,No,No,16.1,8.5,Yes,Yes,No,Penthouse,7538000
+LAR-0065,Graana.com,https://zameen.com/larkana/66492229,2025-02-09,Larkana,Dokri Road,1371.0,5,1,1,Yes,20,No,No,No,37.5,11.7,Yes,No,Yes,House,19717000
+LAR-0066,Zameen.com,https://zameen.com/larkana/a0e5c70b,2024-05-30,Larkana,Naudero Road,4898.1,6,1,2,Yes,10,No,No,No,16.5,23.8,No,Yes,No,House,39333000
+LAR-0067,Graana.com,https://zameen.com/larkana/3edc99f2,2024-09-24,Larkana,New Larkana,3308.6,5,2,3,Yes,11,No,Yes,No,32.9,17.4,Yes,No,Yes,Farm House,22744000
+LAR-0068,Zameen.com,https://zameen.com/larkana/30a92451,2024-10-18,Larkana,New Larkana,622.2,2,1,2,Yes,8,No,No,No,21.3,6,No,Yes,Yes,Farm House,18089000
+LAR-0069,Graana.com,https://zameen.com/larkana/45a3bc67,2025-04-16,Larkana,Naudero Road,2451.4,5,3,3,No,15,Yes,No,No,35.8,20.7,Yes,No,No,Flat,28354000
+LAR-0070,Zameen.com,https://zameen.com/larkana/8bddf41f,2025-02-03,Larkana,New Larkana,2372.9,6,5,1,No,17,No,Yes,Yes,63.6,13.5,No,No,No,Lower Portion,34329000
+LAR-0071,Zameen.com,https://zameen.com/larkana/60ccfcec,2024-06-08,Larkana,Naudero Road,3173.7,5,3,3,No,13,Yes,No,No,79.3,9.7,Yes,No,Yes,House,22621000
+LAR-0072,Zameen.com,https://zameen.com/larkana/fe75d65c,2024-04-23,Larkana,Naudero Road,1873.1,2,4,3,No,11,Yes,No,No,35.8,9.4,Yes,No,No,Flat,42080000
+LAR-0073,OLX.com.pk,https://zameen.com/larkana/f560f1ed,2025-04-20,Larkana,New Larkana,4235.0,4,2,1,No,9,Yes,No,No,57.7,17.2,Yes,No,No,Lower Portion,23232000
+LAR-0074,Graana.com,https://zameen.com/larkana/709a88a3,2024-01-30,Larkana,Naudero Road,1586.4,5,5,3,Yes,19,No,Yes,No,54.6,4.6,No,Yes,No,House,37205000
+LAR-0075,Graana.com,https://zameen.com/larkana/8fc1665d,2025-02-02,Larkana,Naudero Road,2849.9,2,2,2,No,23,Yes,Yes,No,75.9,23.1,No,Yes,No,House,43567000
+LAR-0076,Zameen.com,https://zameen.com/larkana/4dc95237,2025-04-17,Larkana,Chandka,1678.2,5,4,1,Yes,14,Yes,No,Yes,30.9,18.2,Yes,Yes,Yes,Penthouse,34429000
+LAR-0077,Graana.com,https://zameen.com/larkana/0ecf3c1b,2025-04-26,Larkana,Chandka,909.6,4,3,3,Yes,22,Yes,No,No,68.8,2,No,Yes,No,Lower Portion,36098000
+LAR-0078,Graana.com,https://zameen.com/larkana/1d05e90a,2025-03-26,Larkana,Chandka,4064.7,1,2,2,Yes,23,Yes,No,No,57.7,4,Yes,No,Yes,Upper Portion,10079000
+LAR-0079,Graana.com,https://zameen.com/larkana/8075475a,2024-03-16,Larkana,Chandka,4556.5,4,2,2,No,9,No,No,No,60.5,14.4,Yes,Yes,Yes,Farm House,18114000
+LAR-0080,Zameen.com,https://zameen.com/larkana/43b5a697,2025-01-14,Larkana,Naudero Road,2196.0,3,3,3,Yes,18,No,No,No,58.8,4.3,Yes,Yes,No,Lower Portion,16807000
+LAR-0081,Zameen.com,https://zameen.com/larkana/c82825dc,2024-01-29,Larkana,Dokri Road,3166.2,2,5,1,No,11,No,No,Yes,78.2,16.3,No,No,No,Lower Portion,33232000
+LAR-0082,Graana.com,https://zameen.com/larkana/7974d054,2025-05-08,Larkana,Dokri Road,2729.6,4,1,3,Yes,10,Yes,No,Yes,29.6,7.3,Yes,Yes,No,Lower Portion,25292000
+LAR-0083,Graana.com,https://zameen.com/larkana/0a25497a,2024-01-13,Larkana,Naudero Road,4551.8,6,2,2,Yes,12,Yes,No,Yes,32.6,24.1,Yes,Yes,No,Farm House,27964000
+LAR-0084,Zameen.com,https://zameen.com/larkana/3f309283,2024-09-19,Larkana,Dokri Road,3634.7,6,2,1,No,5,Yes,No,No,20.9,5.2,Yes,Yes,No,House,14725000
+LAR-0085,Zameen.com,https://zameen.com/larkana/ca162089,2025-05-03,Larkana,Chandka,1032.4,1,3,3,Yes,6,No,Yes,No,20.4,5.3,Yes,No,No,Farm House,6403000
+LAR-0086,OLX.com.pk,https://zameen.com/larkana/377d798b,2024-04-24,Larkana,Chandka,4020.5,2,5,3,No,0,No,No,No,47,4.8,No,No,No,Upper Portion,42425000
+LAR-0087,Zameen.com,https://zameen.com/larkana/16db6655,2024-12-15,Larkana,New Larkana,3582.5,5,3,3,No,3,Yes,No,Yes,35.7,24.4,No,No,Yes,Flat,8753000
+LAR-0088,OLX.com.pk,https://zameen.com/larkana/08bc92a7,2024-11-07,Larkana,Rani Bagh,4671.3,4,3,3,Yes,6,Yes,Yes,Yes,35,8,No,Yes,No,Farm House,14832000
+LAR-0089,Graana.com,https://zameen.com/larkana/60328165,2024-06-07,Larkana,New Larkana,1288.1,4,2,1,Yes,10,No,No,No,29.9,6.9,No,No,Yes,Upper Portion,20016000
+LAR-0090,OLX.com.pk,https://zameen.com/larkana/cf96a7ca,2024-11-18,Larkana,Chandka,1955.3,5,4,2,Yes,24,No,Yes,No,38,20.2,No,No,Yes,Penthouse,14493000
+LAR-0091,Graana.com,https://zameen.com/larkana/fb6d07eb,2024-09-19,Larkana,New Larkana,4263.2,1,3,2,No,10,Yes,Yes,No,70.7,3.1,Yes,Yes,No,Penthouse,26147000
+LAR-0092,Graana.com,https://zameen.com/larkana/8ae02d62,2025-04-26,Larkana,Rani Bagh,4037.4,4,4,1,No,19,No,Yes,Yes,18.6,8.9,No,No,No,House,25817000
+LAR-0093,Graana.com,https://zameen.com/larkana/edcd4e39,2024-03-16,Larkana,New Larkana,4899.6,6,4,1,Yes,18,No,Yes,Yes,43.5,8.5,No,No,Yes,Flat,38428000
+LAR-0094,Zameen.com,https://zameen.com/larkana/b0548161,2024-11-17,Larkana,New Larkana,4582.5,4,2,1,No,14,Yes,No,No,36.6,17.1,No,No,Yes,Flat,11006000
+LAR-0095,OLX.com.pk,https://zameen.com/larkana/de3485f8,2025-03-13,Larkana,Chandka,4146.7,1,5,1,No,0,No,Yes,No,66.4,12.6,No,Yes,Yes,Farm House,9870000
+LAR-0096,Graana.com,https://zameen.com/larkana/1099b77c,2024-04-25,Larkana,Naudero Road,1296.2,5,1,3,No,19,Yes,Yes,No,68.2,11.9,Yes,No,Yes,Flat,33209000
+LAR-0097,OLX.com.pk,https://zameen.com/larkana/eb431477,2025-04-09,Larkana,Naudero Road,4036.9,6,4,1,No,18,No,Yes,No,16.2,6,No,Yes,No,Flat,30544000
+LAR-0098,OLX.com.pk,https://zameen.com/larkana/aa40b1a5,2025-04-13,Larkana,Dokri Road,3987.7,5,3,3,Yes,6,Yes,Yes,No,26.8,1.1,Yes,Yes,No,House,19753000
+LAR-0099,OLX.com.pk,https://zameen.com/larkana/bfc12857,2024-08-23,Larkana,Dokri Road,1487.5,2,4,2,Yes,29,Yes,No,Yes,23.9,22.5,No,Yes,No,House,24646000
+LAR-0100,Graana.com,https://zameen.com/larkana/253611f4,2024-08-01,Larkana,Chandka,816.5,4,4,1,Yes,24,No,Yes,Yes,78,12.9,Yes,Yes,Yes,House,45509000
+LAR-0101,Graana.com,https://zameen.com/larkana/5ec17763,2025-01-01,Larkana,New Larkana,2426.6,2,1,3,No,15,No,Yes,No,16,9.8,No,No,Yes,Upper Portion,21136000
+LAR-0102,OLX.com.pk,https://zameen.com/larkana/d847516f,2024-03-07,Larkana,Chandka,4762.1,6,3,1,Yes,20,No,No,Yes,76.8,7.2,No,Yes,Yes,Flat,13449000
+LAR-0103,Zameen.com,https://zameen.com/larkana/2eee63cc,2024-05-11,Larkana,Naudero Road,1285.3,6,4,1,Yes,19,Yes,No,No,55.1,20.7,No,Yes,Yes,Farm House,46543000
+LAR-0104,Graana.com,https://zameen.com/larkana/1f52bd5c,2024-07-04,Larkana,New Larkana,4467.9,1,2,1,No,6,No,No,No,74.1,7,No,Yes,Yes,Upper Portion,7197000
+LAR-0105,OLX.com.pk,https://zameen.com/larkana/d90535f3,2024-02-05,Larkana,Dokri Road,4619.7,1,5,2,Yes,5,Yes,Yes,No,73.3,2.8,Yes,Yes,No,Lower Portion,47301000
+LAR-0106,Graana.com,https://zameen.com/larkana/da392c0b,2025-03-26,Larkana,Dokri Road,4370.4,6,1,2,No,15,No,Yes,No,57.7,9.5,Yes,No,No,Penthouse,40906000
+LAR-0107,Graana.com,https://zameen.com/larkana/a2497444,2024-07-19,Larkana,Dokri Road,1565.0,2,2,1,Yes,23,Yes,No,No,72.6,3.1,Yes,No,Yes,Penthouse,33694000
+LAR-0108,OLX.com.pk,https://zameen.com/larkana/0a8231d7,2025-04-18,Larkana,Naudero Road,2887.6,5,3,1,No,13,No,Yes,Yes,63.6,20.1,Yes,Yes,Yes,House,12004000
+LAR-0109,Zameen.com,https://zameen.com/larkana/e009717a,2024-08-31,Larkana,Dokri Road,2345.8,1,5,2,No,27,No,Yes,No,44.4,5.8,No,No,Yes,Penthouse,17731000
+LAR-0110,Graana.com,https://zameen.com/larkana/0e869ab2,2024-12-11,Larkana,New Larkana,4985.4,2,3,2,No,24,No,Yes,No,64.6,6.9,No,No,Yes,Farm House,11302000
+LAR-0111,Zameen.com,https://zameen.com/larkana/4af2c063,2025-04-13,Larkana,Rani Bagh,1129.2,6,3,1,No,9,No,No,Yes,77.8,24.3,Yes,No,Yes,Flat,41281000
+LAR-0112,Zameen.com,https://zameen.com/larkana/f39aefb5,2024-01-18,Larkana,Dokri Road,3827.0,3,5,3,Yes,18,Yes,No,Yes,60.1,24.9,Yes,No,Yes,House,34577000
+LAR-0113,Graana.com,https://zameen.com/larkana/7b80bde9,2024-08-19,Larkana,Dokri Road,2979.6,5,4,1,No,1,No,No,No,73.6,24.3,No,No,No,Flat,36305000
+LAR-0114,OLX.com.pk,https://zameen.com/larkana/e67c0f3a,2024-01-01,Larkana,Rani Bagh,1705.8,5,3,1,Yes,1,No,Yes,Yes,46.3,4.4,Yes,No,Yes,Penthouse,23598000
+LAR-0115,Graana.com,https://zameen.com/larkana/f4ddf6fb,2024-07-17,Larkana,Dokri Road,4271.0,1,2,2,Yes,28,No,Yes,Yes,28.4,4,No,No,Yes,Penthouse,10926000
+LAR-0116,OLX.com.pk,https://zameen.com/larkana/28b91500,2025-06-20,Larkana,Rani Bagh,3995.3,5,4,1,No,9,Yes,No,Yes,19.6,24.5,No,No,Yes,Lower Portion,41195000
+LAR-0117,OLX.com.pk,https://zameen.com/larkana/35a58426,2024-04-25,Larkana,Chandka,2474.0,2,4,2,Yes,16,Yes,Yes,No,30.7,21.3,No,No,No,House,32799000
+LAR-0118,OLX.com.pk,https://zameen.com/larkana/c6c4a1e3,2024-10-09,Larkana,New Larkana,3417.2,3,4,3,No,11,Yes,Yes,Yes,61.4,12.4,No,Yes,No,Penthouse,17162000
+LAR-0119,Graana.com,https://zameen.com/larkana/f9cfa9d0,2025-05-14,Larkana,Naudero Road,3269.2,5,4,3,No,1,Yes,Yes,Yes,22.6,19.2,No,No,No,Penthouse,37261000
+LAR-0120,OLX.com.pk,https://zameen.com/larkana/e2cede5d,2025-03-26,Larkana,Chandka,3122.7,5,1,2,No,21,Yes,Yes,Yes,16.6,23.7,Yes,No,No,House,36620000
+LAR-0121,OLX.com.pk,https://zameen.com/larkana/589bb987,2025-01-02,Larkana,New Larkana,2150.5,2,3,2,Yes,10,No,No,Yes,28.6,19.4,No,No,No,Flat,41478000
+LAR-0122,Zameen.com,https://zameen.com/larkana/516f3282,2024-12-07,Larkana,New Larkana,3312.2,6,2,2,No,3,Yes,No,No,55.4,16.2,No,Yes,No,Penthouse,26389000
+LAR-0123,OLX.com.pk,https://zameen.com/larkana/9eeab338,2025-03-24,Larkana,New Larkana,3921.0,2,3,1,Yes,6,No,No,Yes,40.9,17.5,Yes,Yes,Yes,Penthouse,31115000
+LAR-0124,Graana.com,https://zameen.com/larkana/100689ef,2025-02-18,Larkana,New Larkana,1241.4,3,5,2,No,4,No,Yes,No,54.9,24.3,No,Yes,No,House,16328000
+LAR-0125,Zameen.com,https://zameen.com/larkana/b5cc277e,2024-10-07,Larkana,Rani Bagh,2775.8,6,2,1,Yes,14,Yes,Yes,Yes,34.3,24.1,No,No,No,Farm House,29151000
+LAR-0126,Graana.com,https://zameen.com/larkana/4ff3f59e,2024-07-15,Larkana,Chandka,1418.7,5,5,2,No,23,No,No,No,43,9.4,Yes,No,No,House,46240000
+LAR-0127,Zameen.com,https://zameen.com/larkana/9ec8578e,2024-11-25,Larkana,Dokri Road,4100.5,5,2,1,No,17,No,Yes,Yes,61.8,18.1,Yes,No,No,Farm House,41138000
+LAR-0128,OLX.com.pk,https://zameen.com/larkana/2ee309f1,2025-03-24,Larkana,Chandka,3200.7,1,2,1,No,17,Yes,No,No,71.4,4.1,No,Yes,No,Farm House,16585000
+LAR-0129,Graana.com,https://zameen.com/larkana/a2136e8d,2024-01-29,Larkana,Naudero Road,2759.6,6,2,2,Yes,21,No,No,No,36.5,14.5,No,Yes,No,House,46777000
+LAR-0130,Zameen.com,https://zameen.com/larkana/2771841e,2025-01-01,Larkana,Naudero Road,1126.6,1,5,1,No,23,Yes,Yes,Yes,78.7,19.5,Yes,Yes,Yes,Penthouse,45011000
+LAR-0131,Graana.com,https://zameen.com/larkana/4b4f1746,2024-05-02,Larkana,New Larkana,992.1,4,5,3,No,25,No,No,No,24,8.9,Yes,No,No,Flat,35705000
+LAR-0132,OLX.com.pk,https://zameen.com/larkana/6d6a4e71,2025-05-26,Larkana,Rani Bagh,1412.1,4,2,1,No,20,Yes,No,No,63.9,13.3,Yes,Yes,Yes,Penthouse,21672000
+LAR-0133,Zameen.com,https://zameen.com/larkana/193e8d42,2024-01-02,Larkana,Naudero Road,655.3,3,4,2,Yes,25,No,Yes,Yes,27.3,15.7,Yes,Yes,No,House,42628000
+LAR-0134,Zameen.com,https://zameen.com/larkana/a3b4f81d,2025-01-18,Larkana,Naudero Road,1378.5,4,2,3,Yes,26,No,Yes,Yes,75.8,22.3,Yes,No,No,House,20660000
+LAR-0135,Zameen.com,https://zameen.com/larkana/21d2a836,2025-06-14,Larkana,Dokri Road,4561.0,4,2,3,Yes,19,No,No,No,66,23.6,Yes,No,Yes,Upper Portion,11938000
+LAR-0136,OLX.com.pk,https://zameen.com/larkana/5cea2ffb,2024-07-11,Larkana,Chandka,783.0,1,4,3,Yes,27,Yes,No,No,64.2,16.3,No,No,Yes,Lower Portion,38068000
+LAR-0137,OLX.com.pk,https://zameen.com/larkana/14e35bc7,2025-03-12,Larkana,Chandka,2514.6,1,4,1,No,3,No,No,No,34.9,24.8,No,Yes,Yes,Flat,45765000
+LAR-0138,OLX.com.pk,https://zameen.com/larkana/7eff92e7,2024-06-26,Larkana,New Larkana,3852.7,5,1,1,No,12,Yes,No,Yes,68.5,17.3,No,Yes,No,Penthouse,35366000
+LAR-0139,Zameen.com,https://zameen.com/larkana/094b7237,2024-04-11,Larkana,Chandka,4779.8,2,3,1,Yes,15,Yes,Yes,Yes,74.9,5.5,Yes,No,Yes,Flat,33703000
+LAR-0140,OLX.com.pk,https://zameen.com/larkana/c9b69805,2024-06-30,Larkana,Chandka,4236.9,3,4,1,Yes,4,Yes,No,No,59.2,17.9,No,Yes,No,Lower Portion,34992000
+LAR-0141,OLX.com.pk,https://zameen.com/larkana/453b6314,2025-02-27,Larkana,Chandka,1823.6,2,4,2,Yes,20,No,Yes,No,23.4,17.4,Yes,Yes,Yes,Flat,43893000
+LAR-0142,OLX.com.pk,https://zameen.com/larkana/157eb722,2024-03-09,Larkana,Dokri Road,2962.5,2,3,3,No,9,No,No,No,22.1,3.4,Yes,Yes,No,Flat,11339000
+LAR-0143,Zameen.com,https://zameen.com/larkana/d92d28f2,2025-04-25,Larkana,Chandka,1081.1,2,1,2,Yes,2,Yes,Yes,No,55,11.2,Yes,No,Yes,Penthouse,45212000
+LAR-0144,Zameen.com,https://zameen.com/larkana/8d09b169,2024-08-03,Larkana,New Larkana,792.5,1,2,2,No,29,Yes,No,No,28,16.3,No,No,Yes,Upper Portion,27235000
+LAR-0145,Zameen.com,https://zameen.com/larkana/3329d7ca,2024-07-07,Larkana,Dokri Road,2077.9,6,4,1,No,2,Yes,No,Yes,24.3,24.1,Yes,Yes,Yes,Lower Portion,27758000
+LAR-0146,Zameen.com,https://zameen.com/larkana/aefdd5cf,2024-06-22,Larkana,New Larkana,2229.6,2,1,3,Yes,0,No,Yes,Yes,67.9,19.3,Yes,Yes,Yes,Farm House,28914000
+LAR-0147,Zameen.com,https://zameen.com/larkana/ef8c25d0,2025-05-02,Larkana,Naudero Road,3437.1,3,5,2,No,29,Yes,No,No,37.4,24.7,No,No,Yes,Lower Portion,28531000
+LAR-0148,OLX.com.pk,https://zameen.com/larkana/df8e6445,2024-08-17,Larkana,Dokri Road,1862.2,6,2,2,No,28,Yes,No,Yes,43.1,7.8,Yes,No,No,Penthouse,42952000
+LAR-0149,Zameen.com,https://zameen.com/larkana/073cc114,2025-02-15,Larkana,Dokri Road,4296.6,3,2,2,No,28,No,No,No,43.9,10,No,No,No,Penthouse,22753000
+LAR-0150,Graana.com,https://zameen.com/larkana/33f29f61,2024-07-29,Larkana,Dokri Road,1554.6,2,5,1,No,28,No,No,No,56.9,5.7,Yes,No,Yes,Farm House,33394000
+MIR-0001,OLX.com.pk,https://zameen.com/mirpurkhas/99bf04b6,2025-02-26,Mirpurkhas,Tando Allahyar Road,1477.4,3,5,1,No,29,No,Yes,No,16.5,5.6,Yes,No,Yes,Penthouse,22879000
+MIR-0002,Zameen.com,https://zameen.com/mirpurkhas/37b276ac,2024-06-03,Mirpurkhas,Kot Ghulam,1992.6,2,2,2,No,19,Yes,Yes,Yes,20.6,0.7,Yes,No,Yes,Upper Portion,45126000
+MIR-0003,OLX.com.pk,https://zameen.com/mirpurkhas/f51b0291,2024-07-26,Mirpurkhas,New Mirpurkhas,4815.0,3,1,2,No,18,No,No,No,60.7,7.6,Yes,Yes,Yes,Flat,23438000
+MIR-0004,Graana.com,https://zameen.com/mirpurkhas/ff2d1549,2025-02-23,Mirpurkhas,New Mirpurkhas,3071.3,6,4,3,No,22,Yes,Yes,Yes,74.1,2.9,Yes,Yes,No,Lower Portion,21934000
+MIR-0005,Zameen.com,https://zameen.com/mirpurkhas/473ef248,2024-01-21,Mirpurkhas,Islamabad Colony,3627.7,3,4,3,Yes,14,Yes,No,No,72.6,24.7,No,Yes,Yes,Flat,32209000
+MIR-0006,Graana.com,https://zameen.com/mirpurkhas/5aa60a7f,2025-02-07,Mirpurkhas,New Mirpurkhas,1088.3,6,2,3,No,9,Yes,No,No,16,22.3,No,Yes,No,Upper Portion,14065000
+MIR-0007,OLX.com.pk,https://zameen.com/mirpurkhas/fefea9d4,2025-06-16,Mirpurkhas,Tando Allahyar Road,2754.3,2,1,3,Yes,22,No,No,No,79.8,8.8,No,No,Yes,Upper Portion,29154000
+MIR-0008,Zameen.com,https://zameen.com/mirpurkhas/544bb881,2024-01-11,Mirpurkhas,Islamabad Colony,684.5,4,2,2,No,12,Yes,No,No,36.8,20.2,No,No,No,Flat,45602000
+MIR-0009,Graana.com,https://zameen.com/mirpurkhas/295b1a6e,2024-09-24,Mirpurkhas,Islamabad Colony,1448.8,3,3,1,No,29,Yes,No,Yes,16.5,3.6,Yes,Yes,Yes,Flat,21682000
+MIR-0010,Zameen.com,https://zameen.com/mirpurkhas/d47c8654,2024-08-30,Mirpurkhas,Tando Allahyar Road,4400.2,1,1,3,No,27,Yes,Yes,No,56,8.6,Yes,Yes,Yes,Penthouse,11826000
+MIR-0011,Graana.com,https://zameen.com/mirpurkhas/3d4a9df4,2024-03-24,Mirpurkhas,New Mirpurkhas,1003.5,1,1,2,Yes,6,Yes,Yes,No,35.8,13.5,No,Yes,No,Farm House,35664000
+MIR-0012,OLX.com.pk,https://zameen.com/mirpurkhas/ebc93d7d,2024-10-21,Mirpurkhas,Islamabad Colony,4406.0,1,4,1,Yes,2,Yes,Yes,No,24.4,13.8,Yes,Yes,Yes,Flat,13856000
+MIR-0013,OLX.com.pk,https://zameen.com/mirpurkhas/4c492ad7,2024-08-21,Mirpurkhas,New Mirpurkhas,2336.5,5,3,3,No,16,No,Yes,No,31.3,8.9,Yes,Yes,No,Upper Portion,37680000
+MIR-0014,Zameen.com,https://zameen.com/mirpurkhas/fffc2b0f,2024-03-04,Mirpurkhas,Tando Allahyar Road,2773.3,6,1,3,No,2,No,Yes,Yes,35.7,19.4,No,Yes,No,Penthouse,41268000
+MIR-0015,OLX.com.pk,https://zameen.com/mirpurkhas/b1520a1a,2025-01-01,Mirpurkhas,Kot Ghulam,2230.0,3,4,2,Yes,7,Yes,Yes,No,41.6,22.1,No,No,No,Lower Portion,24991000
+MIR-0016,Zameen.com,https://zameen.com/mirpurkhas/4b3cc037,2025-01-29,Mirpurkhas,Kot Ghulam,4778.4,2,3,2,Yes,12,No,Yes,No,66.4,16.7,Yes,Yes,Yes,Flat,9984000
+MIR-0017,OLX.com.pk,https://zameen.com/mirpurkhas/83b4d0fd,2025-04-28,Mirpurkhas,New Mirpurkhas,1791.9,2,1,2,No,5,No,No,Yes,27.3,15.4,No,No,No,Flat,26468000
+MIR-0018,Graana.com,https://zameen.com/mirpurkhas/6c110b78,2024-03-02,Mirpurkhas,Digri Road,4830.3,1,3,3,No,19,No,Yes,Yes,48.7,12.6,Yes,No,No,House,46188000
+MIR-0019,Graana.com,https://zameen.com/mirpurkhas/a7ccaa56,2024-06-11,Mirpurkhas,Digri Road,3374.0,6,5,2,Yes,19,Yes,No,No,62.1,20.3,Yes,No,No,House,6744000
+MIR-0020,OLX.com.pk,https://zameen.com/mirpurkhas/6b62f0e2,2025-03-03,Mirpurkhas,New Mirpurkhas,1521.6,3,2,2,No,25,No,No,No,60.4,22.6,No,Yes,Yes,Flat,26521000
+MIR-0021,OLX.com.pk,https://zameen.com/mirpurkhas/2080b9fd,2024-01-20,Mirpurkhas,Digri Road,2848.2,1,4,1,No,2,No,No,No,19.4,10,Yes,No,Yes,Upper Portion,41606000
+MIR-0022,Zameen.com,https://zameen.com/mirpurkhas/39b970b9,2025-04-30,Mirpurkhas,New Mirpurkhas,1582.7,1,3,2,No,17,Yes,No,No,46.5,8.2,Yes,Yes,Yes,Upper Portion,36804000
+MIR-0023,Graana.com,https://zameen.com/mirpurkhas/c0935c13,2024-07-18,Mirpurkhas,Islamabad Colony,4114.9,3,2,2,No,22,Yes,No,No,28.3,7.8,Yes,No,Yes,Upper Portion,25527000
+MIR-0024,Zameen.com,https://zameen.com/mirpurkhas/0c8c7463,2025-04-02,Mirpurkhas,Kot Ghulam,3043.2,5,4,2,Yes,29,No,No,No,27.9,15.4,No,Yes,Yes,Upper Portion,46156000
+MIR-0025,Zameen.com,https://zameen.com/mirpurkhas/bf35c8f1,2024-02-23,Mirpurkhas,Digri Road,3031.3,3,2,2,No,17,Yes,No,No,40.7,8.5,Yes,No,No,Farm House,37773000
+MIR-0026,Zameen.com,https://zameen.com/mirpurkhas/cd306d70,2025-06-07,Mirpurkhas,Tando Allahyar Road,3780.2,6,2,2,Yes,29,Yes,Yes,Yes,21.6,4.5,Yes,Yes,No,Upper Portion,20203000
+MIR-0027,OLX.com.pk,https://zameen.com/mirpurkhas/a62e026a,2024-12-17,Mirpurkhas,Tando Allahyar Road,2766.8,5,1,3,No,20,No,Yes,Yes,67.9,11.5,Yes,No,Yes,Flat,8374000
+MIR-0028,Graana.com,https://zameen.com/mirpurkhas/2f79608e,2024-01-25,Mirpurkhas,Tando Allahyar Road,3428.8,6,2,2,Yes,1,Yes,Yes,Yes,77,3.9,No,No,No,Penthouse,34151000
+MIR-0029,Zameen.com,https://zameen.com/mirpurkhas/69ef6196,2025-06-06,Mirpurkhas,Digri Road,2765.8,6,4,3,Yes,1,Yes,Yes,Yes,29.9,12.5,No,Yes,No,Farm House,43740000
+MIR-0030,Zameen.com,https://zameen.com/mirpurkhas/0a91ecc1,2025-02-10,Mirpurkhas,New Mirpurkhas,1269.9,1,5,2,No,17,No,No,Yes,69.3,19,No,No,Yes,Upper Portion,43713000
+MIR-0031,OLX.com.pk,https://zameen.com/mirpurkhas/d33f7a64,2024-05-02,Mirpurkhas,Digri Road,2587.3,4,5,3,No,6,Yes,Yes,Yes,40.2,3.1,Yes,Yes,No,Penthouse,34317000
+MIR-0032,Graana.com,https://zameen.com/mirpurkhas/806e80e6,2024-11-06,Mirpurkhas,Digri Road,2640.6,6,2,3,No,6,Yes,No,Yes,29.1,4.9,No,Yes,No,Penthouse,22320000
+MIR-0033,OLX.com.pk,https://zameen.com/mirpurkhas/b34b814b,2025-04-13,Mirpurkhas,Kot Ghulam,3248.0,2,4,2,No,25,Yes,Yes,Yes,72.5,21.4,Yes,Yes,No,House,18745000
+MIR-0034,OLX.com.pk,https://zameen.com/mirpurkhas/eb11a7b0,2024-06-12,Mirpurkhas,Tando Allahyar Road,835.6,2,2,2,No,2,No,No,Yes,34.3,1.4,Yes,No,Yes,Upper Portion,25191000
+MIR-0035,Zameen.com,https://zameen.com/mirpurkhas/2aa70e07,2024-05-03,Mirpurkhas,Tando Allahyar Road,4473.3,4,2,1,Yes,2,Yes,No,No,32.6,17.7,No,Yes,Yes,Flat,8737000
+MIR-0036,Graana.com,https://zameen.com/mirpurkhas/9d97d1bf,2025-01-21,Mirpurkhas,Tando Allahyar Road,763.5,4,4,2,Yes,0,Yes,Yes,No,61.1,18.1,Yes,No,Yes,Penthouse,17422000
+MIR-0037,Zameen.com,https://zameen.com/mirpurkhas/a18c3763,2024-08-28,Mirpurkhas,Kot Ghulam,4165.6,6,1,3,No,17,No,Yes,Yes,33.6,2.7,No,No,No,Farm House,12884000
+MIR-0038,Graana.com,https://zameen.com/mirpurkhas/c41af6a6,2025-01-15,Mirpurkhas,Islamabad Colony,2979.4,3,3,2,Yes,18,No,No,No,78.9,19.3,Yes,No,No,Upper Portion,46378000
+MIR-0039,Zameen.com,https://zameen.com/mirpurkhas/071fa2ef,2024-09-16,Mirpurkhas,New Mirpurkhas,2064.3,3,4,2,Yes,28,Yes,No,Yes,53.9,13.7,Yes,Yes,Yes,Penthouse,22647000
+MIR-0040,OLX.com.pk,https://zameen.com/mirpurkhas/e6a41c12,2024-04-24,Mirpurkhas,Islamabad Colony,2993.6,5,1,3,Yes,8,Yes,Yes,No,46.8,8.5,No,No,No,Flat,30235000
+MIR-0041,Graana.com,https://zameen.com/mirpurkhas/2fafe429,2025-02-21,Mirpurkhas,Tando Allahyar Road,1593.6,6,4,1,Yes,22,Yes,Yes,No,24.4,2.3,No,Yes,No,Upper Portion,40660000
+MIR-0042,Graana.com,https://zameen.com/mirpurkhas/431957ff,2024-04-08,Mirpurkhas,New Mirpurkhas,703.4,1,3,1,Yes,5,Yes,Yes,No,44.4,3.4,No,No,Yes,Penthouse,31098000
+MIR-0043,OLX.com.pk,https://zameen.com/mirpurkhas/b0a58e91,2025-02-01,Mirpurkhas,Digri Road,1517.2,4,5,3,No,20,Yes,No,Yes,47.5,9.1,No,No,No,Farm House,38331000
+MIR-0044,OLX.com.pk,https://zameen.com/mirpurkhas/18ff9ddb,2024-12-25,Mirpurkhas,Kot Ghulam,4976.4,4,1,2,Yes,15,No,Yes,Yes,31,20.9,Yes,No,No,Penthouse,20170000
+MIR-0045,Graana.com,https://zameen.com/mirpurkhas/b4f5c89f,2025-04-25,Mirpurkhas,Tando Allahyar Road,2020.6,5,4,1,No,3,Yes,Yes,Yes,75.8,11.4,Yes,No,No,Penthouse,29732000
+MIR-0046,Graana.com,https://zameen.com/mirpurkhas/d2179725,2024-02-19,Mirpurkhas,Digri Road,3176.9,6,5,2,Yes,28,No,No,Yes,17.6,15.2,No,Yes,Yes,House,14363000
+MIR-0047,OLX.com.pk,https://zameen.com/mirpurkhas/32dc1152,2024-09-12,Mirpurkhas,Tando Allahyar Road,2304.1,6,2,2,Yes,9,Yes,Yes,No,71.3,14.8,No,Yes,No,Penthouse,45818000
+MIR-0048,Zameen.com,https://zameen.com/mirpurkhas/cd1d38d2,2024-04-13,Mirpurkhas,New Mirpurkhas,1212.5,6,5,3,Yes,14,No,No,No,16.3,13.4,No,Yes,No,Lower Portion,7409000
+MIR-0049,OLX.com.pk,https://zameen.com/mirpurkhas/1ad2ddc6,2025-03-08,Mirpurkhas,Tando Allahyar Road,886.8,3,3,2,No,16,Yes,Yes,Yes,16.6,2.6,Yes,Yes,No,Penthouse,47854000
+MIR-0050,OLX.com.pk,https://zameen.com/mirpurkhas/f34b57d6,2024-09-26,Mirpurkhas,Kot Ghulam,894.0,6,2,3,No,3,Yes,Yes,Yes,24.6,3.8,No,Yes,No,House,27428000
+MIR-0051,Zameen.com,https://zameen.com/mirpurkhas/c19a7705,2024-04-25,Mirpurkhas,Islamabad Colony,3530.0,5,5,1,No,28,Yes,No,Yes,70.9,20.1,Yes,No,No,Lower Portion,14993000
+MIR-0052,Zameen.com,https://zameen.com/mirpurkhas/15149d2e,2025-02-01,Mirpurkhas,Islamabad Colony,3386.9,5,1,1,Yes,27,Yes,Yes,No,48.4,24.7,Yes,Yes,No,Penthouse,21192000
+MIR-0053,Zameen.com,https://zameen.com/mirpurkhas/c9b43222,2024-09-25,Mirpurkhas,Kot Ghulam,862.6,4,1,2,No,0,Yes,No,No,44.2,21,Yes,Yes,No,Farm House,45874000
+MIR-0054,Graana.com,https://zameen.com/mirpurkhas/a3bd62f2,2025-02-20,Mirpurkhas,New Mirpurkhas,1661.9,5,3,2,Yes,13,Yes,No,Yes,51.5,17.8,Yes,Yes,No,Upper Portion,22517000
+MIR-0055,OLX.com.pk,https://zameen.com/mirpurkhas/e48329e8,2024-12-15,Mirpurkhas,Digri Road,4279.8,5,3,2,No,16,No,No,Yes,45.5,2.7,No,No,Yes,Upper Portion,32423000
+MIR-0056,OLX.com.pk,https://zameen.com/mirpurkhas/824bffff,2024-10-22,Mirpurkhas,Islamabad Colony,2859.5,3,3,1,Yes,11,No,Yes,No,48.6,10.6,No,No,Yes,Farm House,43403000
+MIR-0057,Zameen.com,https://zameen.com/mirpurkhas/3e639bd3,2024-10-29,Mirpurkhas,New Mirpurkhas,3623.3,3,5,3,No,6,No,Yes,Yes,62.1,22,Yes,Yes,No,Flat,43265000
+MIR-0058,OLX.com.pk,https://zameen.com/mirpurkhas/46469d5e,2025-01-18,Mirpurkhas,New Mirpurkhas,2323.2,6,3,3,No,17,No,Yes,No,54.4,6.7,No,No,Yes,House,13935000
+MIR-0059,OLX.com.pk,https://zameen.com/mirpurkhas/3b3bdef7,2025-05-21,Mirpurkhas,Kot Ghulam,4712.9,5,5,2,No,6,No,Yes,No,55.8,12.5,Yes,No,No,Lower Portion,19152000
+MIR-0060,Zameen.com,https://zameen.com/mirpurkhas/5095292a,2024-07-04,Mirpurkhas,Tando Allahyar Road,2189.9,1,1,1,No,3,No,Yes,Yes,75.2,17.3,Yes,Yes,Yes,House,10680000
+MIR-0061,Graana.com,https://zameen.com/mirpurkhas/59eebe20,2024-10-10,Mirpurkhas,Digri Road,2491.1,2,2,3,No,29,No,Yes,Yes,16.5,14.8,Yes,Yes,No,Flat,28752000
+MIR-0062,Zameen.com,https://zameen.com/mirpurkhas/da8b3eec,2024-06-13,Mirpurkhas,Tando Allahyar Road,3113.5,5,3,2,Yes,3,Yes,No,Yes,30.7,15.4,Yes,Yes,No,House,6133000
+MIR-0063,Graana.com,https://zameen.com/mirpurkhas/48866683,2024-11-11,Mirpurkhas,Kot Ghulam,3150.4,5,4,2,Yes,7,Yes,Yes,No,61.3,11.3,No,No,Yes,Farm House,38132000
+MIR-0064,Zameen.com,https://zameen.com/mirpurkhas/ee73c5bf,2025-05-18,Mirpurkhas,Kot Ghulam,4074.2,5,3,2,Yes,15,No,No,Yes,39.2,17.7,No,Yes,No,Flat,15153000
+MIR-0065,OLX.com.pk,https://zameen.com/mirpurkhas/5b0bd7dc,2025-02-18,Mirpurkhas,Digri Road,1694.6,3,2,2,No,30,Yes,Yes,Yes,44.4,20.1,No,No,No,Lower Portion,6861000
+MIR-0066,OLX.com.pk,https://zameen.com/mirpurkhas/d4b2a174,2025-04-01,Mirpurkhas,Kot Ghulam,993.6,3,3,1,No,11,No,No,Yes,26,21.4,Yes,Yes,No,Upper Portion,8015000
+MIR-0067,Zameen.com,https://zameen.com/mirpurkhas/8c94f39e,2024-04-02,Mirpurkhas,New Mirpurkhas,1006.5,6,5,1,No,2,No,No,Yes,34.1,21.5,No,Yes,Yes,Lower Portion,19087000
+MIR-0068,Graana.com,https://zameen.com/mirpurkhas/6efb20fd,2024-03-09,Mirpurkhas,New Mirpurkhas,4436.0,5,1,3,Yes,9,No,No,Yes,30.4,20.3,Yes,Yes,Yes,House,17300000
+MIR-0069,Zameen.com,https://zameen.com/mirpurkhas/6536c73b,2024-05-07,Mirpurkhas,Kot Ghulam,3035.1,3,2,1,Yes,7,Yes,No,Yes,64.8,13.1,Yes,Yes,No,Flat,13014000
+MIR-0070,OLX.com.pk,https://zameen.com/mirpurkhas/af1b0e74,2024-06-08,Mirpurkhas,New Mirpurkhas,1664.5,5,3,3,No,14,Yes,No,Yes,61.2,18,Yes,Yes,Yes,Lower Portion,11708000
+MIR-0071,OLX.com.pk,https://zameen.com/mirpurkhas/465004a1,2025-04-16,Mirpurkhas,Islamabad Colony,4114.9,6,4,3,No,28,No,No,No,63.9,13.3,No,Yes,No,Flat,39803000
+MIR-0072,Zameen.com,https://zameen.com/mirpurkhas/85de2eea,2024-03-16,Mirpurkhas,Islamabad Colony,4976.7,3,1,3,No,12,No,No,No,16.6,12.4,Yes,Yes,No,Penthouse,37515000
+MIR-0073,OLX.com.pk,https://zameen.com/mirpurkhas/92206b14,2024-05-23,Mirpurkhas,Digri Road,2344.0,2,1,1,No,8,No,No,No,61.3,9.6,Yes,No,Yes,Lower Portion,46304000
+MIR-0074,Zameen.com,https://zameen.com/mirpurkhas/1163eb0d,2024-05-29,Mirpurkhas,Tando Allahyar Road,1899.8,1,3,2,No,28,No,Yes,No,38.1,13.1,No,Yes,No,House,20804000
+MIR-0075,Zameen.com,https://zameen.com/mirpurkhas/0a3cc03d,2024-11-13,Mirpurkhas,Islamabad Colony,1330.2,1,2,3,No,1,Yes,Yes,No,16.6,10.4,No,No,No,Upper Portion,21455000
+MIR-0076,Graana.com,https://zameen.com/mirpurkhas/5182c9c4,2024-05-06,Mirpurkhas,Kot Ghulam,3937.4,4,5,1,Yes,30,Yes,No,No,57.9,11.3,No,Yes,Yes,Flat,9914000
+MIR-0077,OLX.com.pk,https://zameen.com/mirpurkhas/93f52e08,2024-10-09,Mirpurkhas,Kot Ghulam,1569.0,1,3,1,Yes,6,No,Yes,No,67,22.1,No,No,Yes,House,47623000
+MIR-0078,Zameen.com,https://zameen.com/mirpurkhas/0c2871cd,2024-02-08,Mirpurkhas,Digri Road,3799.8,1,2,2,Yes,29,No,Yes,Yes,58.5,20.4,No,No,No,Upper Portion,30236000
+MIR-0079,Graana.com,https://zameen.com/mirpurkhas/8a22429d,2024-12-04,Mirpurkhas,Digri Road,2917.5,6,5,3,No,25,Yes,Yes,Yes,43.2,7.2,No,No,No,House,45988000
+MIR-0080,OLX.com.pk,https://zameen.com/mirpurkhas/de7ef013,2024-09-20,Mirpurkhas,Tando Allahyar Road,4225.9,5,2,1,Yes,14,Yes,Yes,No,41.8,10.3,No,No,Yes,Flat,12823000
+MIR-0081,OLX.com.pk,https://zameen.com/mirpurkhas/92c0fcd2,2024-03-08,Mirpurkhas,Digri Road,4674.9,1,4,2,No,4,No,No,Yes,36.7,9.6,No,Yes,No,Lower Portion,44969000
+MIR-0082,OLX.com.pk,https://zameen.com/mirpurkhas/e05feb14,2024-08-07,Mirpurkhas,Kot Ghulam,2492.5,2,3,1,Yes,10,Yes,No,No,70.5,3,Yes,Yes,Yes,Farm House,23999000
+MIR-0083,Zameen.com,https://zameen.com/mirpurkhas/cc461534,2024-06-04,Mirpurkhas,Tando Allahyar Road,609.2,2,1,1,No,26,No,No,Yes,17.6,22.4,No,Yes,Yes,Farm House,9459000
+MIR-0084,Zameen.com,https://zameen.com/mirpurkhas/bbc96c04,2024-01-01,Mirpurkhas,New Mirpurkhas,4074.0,4,4,1,No,18,No,Yes,No,24,11.8,No,Yes,Yes,Lower Portion,31472000
+MIR-0085,Graana.com,https://zameen.com/mirpurkhas/bbef47d9,2024-10-17,Mirpurkhas,Tando Allahyar Road,2330.9,3,2,3,No,25,No,No,No,34.1,17.8,No,No,Yes,Upper Portion,33983000
+MIR-0086,Zameen.com,https://zameen.com/mirpurkhas/bc620f43,2024-09-03,Mirpurkhas,Kot Ghulam,1254.4,2,1,1,Yes,18,Yes,Yes,Yes,79.9,3.6,Yes,No,No,Penthouse,19438000
+MIR-0087,Zameen.com,https://zameen.com/mirpurkhas/34a5d944,2025-05-08,Mirpurkhas,Kot Ghulam,2403.5,6,5,3,No,29,Yes,No,Yes,38.7,10.1,No,Yes,Yes,House,41327000
+MIR-0088,OLX.com.pk,https://zameen.com/mirpurkhas/8f205110,2025-02-02,Mirpurkhas,New Mirpurkhas,4175.1,4,4,3,No,14,Yes,No,No,57.8,24,Yes,Yes,Yes,Upper Portion,23464000
+MIR-0089,OLX.com.pk,https://zameen.com/mirpurkhas/f3674eda,2024-12-08,Mirpurkhas,New Mirpurkhas,784.9,2,2,3,No,30,No,Yes,Yes,42.2,19.4,No,No,No,Upper Portion,6115000
+MIR-0090,OLX.com.pk,https://zameen.com/mirpurkhas/c4433391,2025-05-28,Mirpurkhas,New Mirpurkhas,1528.7,3,5,2,No,28,Yes,No,Yes,44.6,18.1,No,No,Yes,Upper Portion,19969000
+MIR-0091,OLX.com.pk,https://zameen.com/mirpurkhas/5d58c48d,2024-03-05,Mirpurkhas,Kot Ghulam,4250.0,4,4,3,Yes,29,No,Yes,No,32.2,22.3,Yes,Yes,No,Lower Portion,17145000
+MIR-0092,Graana.com,https://zameen.com/mirpurkhas/4cf54ff0,2024-08-22,Mirpurkhas,Tando Allahyar Road,1575.9,4,2,2,Yes,13,Yes,Yes,No,49.8,22.5,No,Yes,No,Farm House,33859000
+MIR-0093,OLX.com.pk,https://zameen.com/mirpurkhas/e850e2d2,2024-08-06,Mirpurkhas,Islamabad Colony,3509.7,3,1,1,No,17,No,Yes,Yes,15.9,11,No,Yes,No,House,10177000
+MIR-0094,Graana.com,https://zameen.com/mirpurkhas/28f9e9b7,2024-09-21,Mirpurkhas,New Mirpurkhas,3492.8,6,3,2,Yes,28,No,Yes,Yes,38.5,19.2,No,No,Yes,House,47278000
+MIR-0095,Zameen.com,https://zameen.com/mirpurkhas/9bcde97c,2024-01-04,Mirpurkhas,New Mirpurkhas,890.3,3,2,1,No,10,Yes,No,Yes,46.3,15.6,Yes,No,Yes,Upper Portion,13409000
+MIR-0096,Zameen.com,https://zameen.com/mirpurkhas/61dfa4f4,2024-09-13,Mirpurkhas,Tando Allahyar Road,4608.0,5,1,1,Yes,4,No,Yes,Yes,46.1,23.2,No,Yes,No,Lower Portion,39292000
+MIR-0097,OLX.com.pk,https://zameen.com/mirpurkhas/ad1c29ae,2024-04-16,Mirpurkhas,Islamabad Colony,4013.8,4,2,1,Yes,19,No,Yes,Yes,69.2,23.4,No,No,No,Upper Portion,32986000
+MIR-0098,Zameen.com,https://zameen.com/mirpurkhas/bacb3f1c,2024-02-12,Mirpurkhas,Tando Allahyar Road,2592.8,1,5,2,Yes,21,No,No,No,63.7,0.7,No,No,Yes,Flat,41407000
+MIR-0099,Graana.com,https://zameen.com/mirpurkhas/9aaa6469,2025-06-17,Mirpurkhas,Islamabad Colony,3971.0,5,2,2,No,17,No,Yes,Yes,66.1,16.1,Yes,No,No,Upper Portion,7635000
+MIR-0100,Zameen.com,https://zameen.com/mirpurkhas/3c39b930,2024-02-26,Mirpurkhas,Digri Road,3525.2,2,3,2,Yes,8,No,No,Yes,78.4,9.4,No,No,No,Lower Portion,6955000
+MIR-0101,OLX.com.pk,https://zameen.com/mirpurkhas/39975ff7,2024-12-01,Mirpurkhas,New Mirpurkhas,3731.9,2,5,3,Yes,11,Yes,Yes,No,64.9,8.3,Yes,Yes,Yes,Farm House,39616000
+MIR-0102,Zameen.com,https://zameen.com/mirpurkhas/6b154690,2024-02-20,Mirpurkhas,Digri Road,1970.5,5,5,1,No,29,No,Yes,No,63.9,1.5,No,Yes,No,Upper Portion,37126000
+MIR-0103,Zameen.com,https://zameen.com/mirpurkhas/64b06cb6,2024-03-11,Mirpurkhas,Tando Allahyar Road,4775.5,5,1,1,No,1,No,No,No,50.2,7,Yes,Yes,No,Flat,13775000
+MIR-0104,Graana.com,https://zameen.com/mirpurkhas/e2e25ee6,2024-04-16,Mirpurkhas,Tando Allahyar Road,2669.4,6,2,1,Yes,13,Yes,No,Yes,47,6.3,No,Yes,No,Flat,40651000
+MIR-0105,OLX.com.pk,https://zameen.com/mirpurkhas/46174e50,2024-12-18,Mirpurkhas,New Mirpurkhas,2379.9,5,4,3,No,8,Yes,Yes,No,31.6,15.3,Yes,Yes,No,Farm House,14029000
+MIR-0106,OLX.com.pk,https://zameen.com/mirpurkhas/83128941,2024-05-11,Mirpurkhas,Islamabad Colony,1411.2,6,5,1,Yes,4,Yes,Yes,Yes,63.4,18.4,No,Yes,Yes,Upper Portion,46295000
+MIR-0107,Graana.com,https://zameen.com/mirpurkhas/c0562585,2024-01-03,Mirpurkhas,New Mirpurkhas,3755.8,6,1,2,Yes,10,Yes,No,Yes,24.6,16.4,Yes,No,No,Lower Portion,21906000
+MIR-0108,Graana.com,https://zameen.com/mirpurkhas/bef0e474,2024-10-08,Mirpurkhas,Kot Ghulam,3517.7,6,2,1,No,11,Yes,Yes,No,46.8,7.2,Yes,No,Yes,Lower Portion,25470000
+MIR-0109,Zameen.com,https://zameen.com/mirpurkhas/1a922191,2024-03-02,Mirpurkhas,Kot Ghulam,2906.8,2,4,1,No,4,No,No,Yes,42.7,0.8,Yes,No,No,Upper Portion,33059000
+MIR-0110,OLX.com.pk,https://zameen.com/mirpurkhas/5b1a4ed2,2024-07-24,Mirpurkhas,Digri Road,4293.7,4,3,1,No,7,No,Yes,Yes,65.8,16.3,No,Yes,Yes,House,17242000
+MIR-0111,OLX.com.pk,https://zameen.com/mirpurkhas/55fd0825,2025-06-18,Mirpurkhas,Digri Road,3635.6,3,5,2,No,0,Yes,Yes,Yes,73.4,6.7,Yes,Yes,No,Farm House,6142000
+MIR-0112,Zameen.com,https://zameen.com/mirpurkhas/c84b58f5,2024-12-01,Mirpurkhas,Islamabad Colony,2446.8,3,1,2,Yes,5,Yes,No,No,31.3,20.2,Yes,No,No,House,21957000
+MIR-0113,Graana.com,https://zameen.com/mirpurkhas/ecdaf017,2024-07-19,Mirpurkhas,New Mirpurkhas,2028.7,3,3,2,Yes,17,No,No,Yes,43,14.3,Yes,Yes,Yes,Flat,23251000
+MIR-0114,Zameen.com,https://zameen.com/mirpurkhas/5258eb36,2024-07-28,Mirpurkhas,Kot Ghulam,2414.4,6,1,1,No,22,Yes,Yes,Yes,29.2,2.9,No,Yes,No,House,47635000
+MIR-0115,Graana.com,https://zameen.com/mirpurkhas/da7c50b9,2025-04-05,Mirpurkhas,New Mirpurkhas,1011.3,2,5,1,Yes,25,No,Yes,Yes,45.9,7.3,Yes,Yes,No,Flat,39420000
+MIR-0116,OLX.com.pk,https://zameen.com/mirpurkhas/5a6b3f60,2024-04-12,Mirpurkhas,Tando Allahyar Road,2816.3,2,5,2,Yes,13,No,No,No,51.2,4.5,Yes,Yes,No,Flat,13227000
+MIR-0117,Zameen.com,https://zameen.com/mirpurkhas/f0e7a34c,2024-08-27,Mirpurkhas,Tando Allahyar Road,3822.7,2,2,1,Yes,9,No,Yes,No,29.7,3.8,Yes,Yes,No,Penthouse,37777000
+MIR-0118,OLX.com.pk,https://zameen.com/mirpurkhas/b0237e75,2025-03-18,Mirpurkhas,New Mirpurkhas,3626.8,2,4,2,Yes,5,No,Yes,Yes,59.5,22.4,Yes,Yes,Yes,Flat,9075000
+MIR-0119,OLX.com.pk,https://zameen.com/mirpurkhas/d46d4f40,2024-04-21,Mirpurkhas,Kot Ghulam,1608.7,2,3,3,No,28,No,Yes,Yes,77,10.9,No,No,No,Upper Portion,31464000
+MIR-0120,Graana.com,https://zameen.com/mirpurkhas/073b0211,2024-01-21,Mirpurkhas,New Mirpurkhas,2385.6,4,5,2,Yes,27,Yes,Yes,Yes,29.9,17.7,Yes,No,No,Penthouse,30388000
+MIR-0121,Graana.com,https://zameen.com/mirpurkhas/4dc6e91c,2024-05-18,Mirpurkhas,Tando Allahyar Road,2879.0,5,2,1,Yes,29,Yes,Yes,Yes,50,2.5,Yes,No,No,Upper Portion,29054000
+MIR-0122,Zameen.com,https://zameen.com/mirpurkhas/e00d7d21,2024-02-15,Mirpurkhas,Kot Ghulam,2758.2,2,2,1,Yes,16,Yes,No,Yes,42.4,16,Yes,No,No,Flat,34616000
+MIR-0123,OLX.com.pk,https://zameen.com/mirpurkhas/4e8fb884,2024-01-31,Mirpurkhas,Tando Allahyar Road,3968.1,1,1,3,Yes,2,No,Yes,Yes,20.4,5.2,Yes,No,No,House,39074000
+MIR-0124,Graana.com,https://zameen.com/mirpurkhas/29fdc42c,2024-01-27,Mirpurkhas,New Mirpurkhas,4949.0,3,4,3,Yes,25,No,No,No,25.4,13.9,Yes,No,No,Lower Portion,27933000
+MIR-0125,Zameen.com,https://zameen.com/mirpurkhas/446ce113,2024-06-03,Mirpurkhas,New Mirpurkhas,4227.2,3,5,3,Yes,10,No,No,Yes,48,11.9,Yes,Yes,Yes,Penthouse,16974000
+MIR-0126,Zameen.com,https://zameen.com/mirpurkhas/d0346c1b,2025-01-21,Mirpurkhas,Digri Road,3401.3,1,3,3,No,16,Yes,No,No,51.6,6.3,Yes,No,Yes,Upper Portion,21522000
+MIR-0127,Zameen.com,https://zameen.com/mirpurkhas/17bf22ac,2025-01-09,Mirpurkhas,Digri Road,4214.9,5,4,3,Yes,17,Yes,No,Yes,41.4,6.4,No,No,Yes,Farm House,38702000
+MIR-0128,Graana.com,https://zameen.com/mirpurkhas/e551f0cb,2024-07-08,Mirpurkhas,New Mirpurkhas,883.9,3,1,1,No,8,Yes,Yes,No,55.7,6.8,Yes,No,No,Flat,27658000
+MIR-0129,OLX.com.pk,https://zameen.com/mirpurkhas/98f8e722,2024-07-11,Mirpurkhas,Islamabad Colony,3450.1,4,3,1,Yes,21,Yes,Yes,No,55.2,7.7,Yes,No,No,Upper Portion,12661000
+MIR-0130,Zameen.com,https://zameen.com/mirpurkhas/4258045e,2025-03-05,Mirpurkhas,New Mirpurkhas,2220.3,6,5,2,Yes,3,No,No,Yes,45,1.5,No,No,No,Flat,20896000
+MIR-0131,OLX.com.pk,https://zameen.com/mirpurkhas/445ed571,2024-10-24,Mirpurkhas,Tando Allahyar Road,1421.0,2,3,2,Yes,9,Yes,Yes,Yes,45.5,8,No,No,Yes,Flat,36693000
+MIR-0132,OLX.com.pk,https://zameen.com/mirpurkhas/5b4f3201,2024-09-04,Mirpurkhas,Islamabad Colony,3668.6,5,2,2,No,23,Yes,No,Yes,58.8,8.8,No,Yes,No,Flat,14595000
+MIR-0133,Zameen.com,https://zameen.com/mirpurkhas/f7a6e444,2024-08-01,Mirpurkhas,Digri Road,1455.0,5,3,3,No,28,Yes,No,Yes,67.4,20.2,Yes,Yes,No,Farm House,25591000
+MIR-0134,Zameen.com,https://zameen.com/mirpurkhas/87cbdb29,2024-02-19,Mirpurkhas,Islamabad Colony,4892.6,2,5,1,Yes,15,Yes,Yes,No,56.9,25,Yes,No,Yes,Penthouse,9227000
+MIR-0135,Zameen.com,https://zameen.com/mirpurkhas/e72ae192,2025-06-01,Mirpurkhas,Kot Ghulam,3937.0,3,4,1,No,30,No,Yes,Yes,74.2,5.6,Yes,Yes,Yes,Upper Portion,38703000
+MIR-0136,Zameen.com,https://zameen.com/mirpurkhas/7067daf4,2024-05-10,Mirpurkhas,Islamabad Colony,2905.0,1,2,3,No,10,No,No,No,62.4,20.7,Yes,No,Yes,Farm House,34565000
+MIR-0137,OLX.com.pk,https://zameen.com/mirpurkhas/64ee8513,2025-01-11,Mirpurkhas,Islamabad Colony,4085.2,2,1,1,No,19,Yes,Yes,No,22.1,7.7,Yes,No,No,Upper Portion,41199000
+MIR-0138,Graana.com,https://zameen.com/mirpurkhas/c8c85043,2024-05-22,Mirpurkhas,Kot Ghulam,1456.7,6,2,1,Yes,2,Yes,No,No,36.8,10.7,Yes,No,Yes,Penthouse,37333000
+MIR-0139,Graana.com,https://zameen.com/mirpurkhas/2ae6344b,2024-10-28,Mirpurkhas,New Mirpurkhas,2886.6,4,1,2,Yes,24,No,Yes,No,75.8,11,Yes,Yes,Yes,Penthouse,11409000
+MIR-0140,Zameen.com,https://zameen.com/mirpurkhas/923beb17,2024-02-13,Mirpurkhas,New Mirpurkhas,4449.2,1,5,1,No,12,No,Yes,Yes,40.1,17.3,Yes,No,Yes,House,46017000
+MIR-0141,Zameen.com,https://zameen.com/mirpurkhas/dc5191f8,2024-09-17,Mirpurkhas,Digri Road,2165.5,4,5,3,Yes,13,Yes,No,No,42.6,14.3,Yes,Yes,No,Upper Portion,37486000
+MIR-0142,Zameen.com,https://zameen.com/mirpurkhas/104eb934,2024-04-28,Mirpurkhas,New Mirpurkhas,1937.6,5,1,3,No,24,Yes,No,No,30.4,21.6,Yes,No,Yes,Flat,15817000
+MIR-0143,OLX.com.pk,https://zameen.com/mirpurkhas/98fe2f7d,2024-05-07,Mirpurkhas,Tando Allahyar Road,1050.9,3,4,3,Yes,19,Yes,No,Yes,67.2,7.5,Yes,Yes,No,Upper Portion,30482000
+MIR-0144,Zameen.com,https://zameen.com/mirpurkhas/ab13f2b9,2025-02-16,Mirpurkhas,Islamabad Colony,3707.1,5,4,3,No,27,No,No,Yes,72.8,7.7,No,No,Yes,Flat,19875000
+MIR-0145,Zameen.com,https://zameen.com/mirpurkhas/68bf468c,2024-10-28,Mirpurkhas,Tando Allahyar Road,3998.1,3,5,3,Yes,30,Yes,Yes,Yes,27,19.6,Yes,No,Yes,Lower Portion,22977000
+MIR-0146,Graana.com,https://zameen.com/mirpurkhas/44bb1571,2024-02-26,Mirpurkhas,Kot Ghulam,3337.8,1,5,2,Yes,12,Yes,No,No,78.2,1.2,No,Yes,Yes,Upper Portion,29590000
+MIR-0147,Graana.com,https://zameen.com/mirpurkhas/2705bab7,2024-08-21,Mirpurkhas,Islamabad Colony,3269.6,3,5,2,Yes,28,Yes,Yes,No,68.8,22.5,No,Yes,Yes,Penthouse,29783000
+MIR-0148,OLX.com.pk,https://zameen.com/mirpurkhas/7da00a61,2024-12-15,Mirpurkhas,Tando Allahyar Road,3016.7,2,4,3,No,17,Yes,No,No,21.1,14,No,No,No,Penthouse,9058000
+MIR-0149,Zameen.com,https://zameen.com/mirpurkhas/9634329d,2024-01-16,Mirpurkhas,Islamabad Colony,2720.5,4,1,3,Yes,24,Yes,No,No,78.7,18.9,No,Yes,No,Lower Portion,28742000
+MIR-0150,Zameen.com,https://zameen.com/mirpurkhas/c3193903,2024-11-14,Mirpurkhas,Islamabad Colony,1796.4,1,1,1,No,24,Yes,Yes,Yes,58.4,13.1,No,No,Yes,House,10905000
+KHA-0001,OLX.com.pk,https://zameen.com/khairpur/ba339382,2025-05-30,Khairpur,Kot Diji,930.2,6,2,3,No,26,Yes,Yes,Yes,39.4,1.9,No,Yes,No,Penthouse,15737000
+KHA-0002,Graana.com,https://zameen.com/khairpur/915de34c,2024-11-25,Khairpur,Gambat,2593.8,2,5,1,No,20,No,Yes,Yes,62.4,5.9,No,No,Yes,Lower Portion,12254000
+KHA-0003,Graana.com,https://zameen.com/khairpur/3237940c,2024-10-15,Khairpur,Faiz Ganj,1314.2,6,4,1,No,24,No,Yes,Yes,37.4,14.1,Yes,No,No,Lower Portion,22385000
+KHA-0004,Zameen.com,https://zameen.com/khairpur/4e40fc34,2024-03-09,Khairpur,New Khairpur,700.0,5,5,2,Yes,6,Yes,Yes,No,30.1,23.5,No,No,Yes,Flat,10240000
+KHA-0005,OLX.com.pk,https://zameen.com/khairpur/978949cf,2024-04-21,Khairpur,Faiz Ganj,2996.6,1,4,1,Yes,27,Yes,Yes,Yes,54.2,0.5,Yes,Yes,No,Flat,20329000
+KHA-0006,Graana.com,https://zameen.com/khairpur/63461a62,2024-11-21,Khairpur,Kot Diji,2658.0,5,5,2,No,3,Yes,Yes,No,19.8,16.9,No,No,No,Farm House,4033000
+KHA-0007,Zameen.com,https://zameen.com/khairpur/1e3b583b,2024-11-26,Khairpur,Gambat,1219.7,4,3,3,Yes,26,Yes,No,No,33.5,1.8,No,Yes,No,House,11366000
+KHA-0008,Graana.com,https://zameen.com/khairpur/89423382,2024-04-20,Khairpur,Kot Diji,4582.2,6,4,3,Yes,29,Yes,Yes,Yes,69.2,16.2,No,Yes,Yes,Penthouse,7061000
+KHA-0009,Graana.com,https://zameen.com/khairpur/60bbc3f2,2025-03-05,Khairpur,Kot Diji,3119.1,3,4,3,No,7,No,Yes,Yes,72,21.3,Yes,No,No,House,10108000
+KHA-0010,Graana.com,https://zameen.com/khairpur/58a93129,2025-04-05,Khairpur,Gambat,2768.4,6,5,3,No,12,Yes,No,No,60.5,10.4,No,Yes,No,Farm House,19378000
+KHA-0011,Zameen.com,https://zameen.com/khairpur/bd9b918a,2024-01-16,Khairpur,New Khairpur,3964.0,4,5,1,Yes,21,Yes,Yes,Yes,55.9,8.5,Yes,Yes,No,Penthouse,21342000
+KHA-0012,OLX.com.pk,https://zameen.com/khairpur/0c281aed,2024-01-16,Khairpur,New Khairpur,2971.9,4,1,3,No,12,Yes,Yes,Yes,19.7,14.5,No,No,No,Farm House,23053000
+KHA-0013,Graana.com,https://zameen.com/khairpur/707e0070,2024-10-01,Khairpur,Kot Diji,2491.8,5,5,2,Yes,30,Yes,Yes,Yes,70.3,20.1,Yes,No,No,Farm House,23350000
+KHA-0014,Graana.com,https://zameen.com/khairpur/065e2ccc,2024-05-13,Khairpur,New Khairpur,4483.0,3,5,3,Yes,20,Yes,No,No,44.4,13.9,No,Yes,No,House,10496000
+KHA-0015,Zameen.com,https://zameen.com/khairpur/72a50d4f,2024-08-28,Khairpur,Ranipur,2367.3,4,4,1,Yes,0,No,No,No,65.7,24.1,Yes,No,No,Farm House,14176000
+KHA-0016,OLX.com.pk,https://zameen.com/khairpur/ab60ee1e,2024-06-02,Khairpur,Ranipur,3128.2,4,5,2,Yes,26,Yes,No,Yes,47.1,18.9,No,Yes,No,Penthouse,6911000
+KHA-0017,Graana.com,https://zameen.com/khairpur/14d61789,2024-08-31,Khairpur,New Khairpur,828.2,3,1,3,No,24,No,No,No,59.6,14.4,Yes,Yes,Yes,Upper Portion,21895000
+KHA-0018,Zameen.com,https://zameen.com/khairpur/882f5f3e,2024-12-16,Khairpur,New Khairpur,1780.6,2,5,2,No,18,No,Yes,Yes,37.9,20.5,No,Yes,Yes,Penthouse,22984000
+KHA-0019,Graana.com,https://zameen.com/khairpur/04997009,2024-10-02,Khairpur,Faiz Ganj,4253.4,2,2,3,Yes,10,No,Yes,No,20.2,17.2,No,Yes,No,Penthouse,23777000
+KHA-0020,OLX.com.pk,https://zameen.com/khairpur/8fb46d4b,2024-07-01,Khairpur,New Khairpur,2311.9,5,2,2,Yes,27,Yes,No,No,21.6,21.6,Yes,No,No,Upper Portion,3539000
+KHA-0021,Graana.com,https://zameen.com/khairpur/c2beab71,2025-05-16,Khairpur,Ranipur,1756.5,4,5,2,Yes,19,No,No,No,68.6,6,Yes,No,Yes,Penthouse,21771000
+KHA-0022,Graana.com,https://zameen.com/khairpur/37626023,2024-03-17,Khairpur,Gambat,4621.1,5,4,1,Yes,6,No,Yes,No,66.6,2.6,No,Yes,No,Upper Portion,4852000
+KHA-0023,OLX.com.pk,https://zameen.com/khairpur/57136632,2025-04-09,Khairpur,Gambat,2037.8,3,2,1,Yes,23,Yes,No,Yes,68.1,12.2,Yes,Yes,No,Lower Portion,20883000
+KHA-0024,Zameen.com,https://zameen.com/khairpur/2e36cc15,2024-01-17,Khairpur,Ranipur,1769.3,2,1,2,Yes,1,No,Yes,No,39.9,13.5,Yes,No,Yes,Farm House,18383000
+KHA-0025,Zameen.com,https://zameen.com/khairpur/a25f29df,2025-05-04,Khairpur,Gambat,1795.4,2,2,3,No,12,Yes,Yes,No,51.2,22.9,No,No,Yes,Upper Portion,21145000
+KHA-0026,Graana.com,https://zameen.com/khairpur/bbb2df74,2025-06-02,Khairpur,Faiz Ganj,4086.1,4,5,2,No,9,Yes,Yes,No,60.9,13,No,No,No,Upper Portion,19729000
+KHA-0027,OLX.com.pk,https://zameen.com/khairpur/a97894cb,2024-10-21,Khairpur,Kot Diji,2808.9,3,5,1,Yes,25,No,No,Yes,23.8,21.3,Yes,Yes,Yes,Upper Portion,10823000
+KHA-0028,Zameen.com,https://zameen.com/khairpur/20228f6e,2024-08-25,Khairpur,Gambat,4817.2,2,1,2,No,2,Yes,Yes,No,37.1,1.3,Yes,No,Yes,Penthouse,5108000
+KHA-0029,OLX.com.pk,https://zameen.com/khairpur/66919994,2024-10-18,Khairpur,Ranipur,2909.1,4,4,3,No,4,No,Yes,No,44.2,16.1,No,No,No,Flat,18685000
+KHA-0030,Zameen.com,https://zameen.com/khairpur/4266ecd8,2025-01-10,Khairpur,Ranipur,4933.1,6,2,2,No,6,Yes,Yes,Yes,61,20.3,Yes,Yes,Yes,House,5652000
+KHA-0031,Graana.com,https://zameen.com/khairpur/e901d09a,2024-05-26,Khairpur,Gambat,3358.4,5,1,1,No,23,Yes,Yes,Yes,42,12.5,Yes,No,No,House,14183000
+KHA-0032,OLX.com.pk,https://zameen.com/khairpur/3fb37646,2025-02-17,Khairpur,Ranipur,3707.1,6,4,1,Yes,28,No,No,No,35.9,18.8,No,No,No,Flat,10957000
+KHA-0033,Graana.com,https://zameen.com/khairpur/eb0895b8,2024-02-03,Khairpur,New Khairpur,1226.8,1,5,3,No,12,Yes,Yes,No,18.5,21.8,No,Yes,No,Flat,4330000
+KHA-0034,Graana.com,https://zameen.com/khairpur/c8402a0c,2024-08-08,Khairpur,Kot Diji,2548.8,6,2,3,Yes,30,Yes,No,Yes,26.2,14.6,Yes,No,Yes,House,18389000
+KHA-0035,OLX.com.pk,https://zameen.com/khairpur/c7f35d6a,2024-03-18,Khairpur,New Khairpur,1639.6,5,2,1,Yes,10,No,Yes,Yes,35.8,23.5,No,No,Yes,Lower Portion,18221000
+KHA-0036,OLX.com.pk,https://zameen.com/khairpur/ca64bb89,2025-05-19,Khairpur,Kot Diji,1310.9,4,3,1,Yes,18,No,No,No,52.5,23.9,No,Yes,Yes,Lower Portion,15676000
+KHA-0037,Graana.com,https://zameen.com/khairpur/be3db128,2025-03-25,Khairpur,Gambat,1421.9,2,4,1,Yes,1,No,Yes,No,64.4,22.8,Yes,Yes,No,Penthouse,21803000
+KHA-0038,OLX.com.pk,https://zameen.com/khairpur/21f4a75c,2024-05-21,Khairpur,Ranipur,4785.4,5,2,1,Yes,0,Yes,Yes,No,40.8,19.9,Yes,Yes,Yes,House,21551000
+KHA-0039,OLX.com.pk,https://zameen.com/khairpur/3cd416bc,2025-05-15,Khairpur,Ranipur,4167.7,6,4,3,No,11,Yes,No,No,27,16.1,No,Yes,Yes,Flat,3364000
+KHA-0040,OLX.com.pk,https://zameen.com/khairpur/6312c191,2024-08-29,Khairpur,Faiz Ganj,3439.8,5,5,2,Yes,14,Yes,No,Yes,77,21.9,Yes,Yes,Yes,Penthouse,15121000
+KHA-0041,Graana.com,https://zameen.com/khairpur/18b6dcb7,2024-12-22,Khairpur,Gambat,1006.9,2,4,2,Yes,1,Yes,Yes,No,79.5,2.5,No,Yes,Yes,Flat,11354000
+KHA-0042,Graana.com,https://zameen.com/khairpur/4f67dbe0,2024-06-03,Khairpur,Kot Diji,1108.5,2,1,3,No,13,No,Yes,Yes,22.5,19.4,Yes,Yes,Yes,Lower Portion,11457000
+KHA-0043,Zameen.com,https://zameen.com/khairpur/067195f5,2024-07-04,Khairpur,Gambat,1132.2,6,1,2,Yes,23,No,No,Yes,27.9,15.8,Yes,Yes,No,Farm House,7041000
+KHA-0044,OLX.com.pk,https://zameen.com/khairpur/41ac804d,2024-12-11,Khairpur,Kot Diji,2959.1,6,2,2,No,24,Yes,Yes,No,26.4,2.7,Yes,No,Yes,Upper Portion,21057000
+KHA-0045,Graana.com,https://zameen.com/khairpur/fa387381,2024-11-30,Khairpur,Kot Diji,1260.6,3,4,1,Yes,26,Yes,No,No,61.9,21.1,Yes,Yes,Yes,Penthouse,17006000
+KHA-0046,Graana.com,https://zameen.com/khairpur/05459dd3,2024-12-19,Khairpur,Kot Diji,4028.6,5,4,1,Yes,7,No,Yes,Yes,32.9,10.9,No,No,No,Lower Portion,9446000
+KHA-0047,Zameen.com,https://zameen.com/khairpur/d02b1f0a,2024-08-05,Khairpur,Gambat,1741.2,1,2,1,Yes,15,Yes,No,Yes,38.5,4.5,Yes,No,No,House,6493000
+KHA-0048,Graana.com,https://zameen.com/khairpur/330cbaa3,2024-03-03,Khairpur,Faiz Ganj,3762.9,1,4,2,Yes,13,Yes,Yes,Yes,70.9,13.5,Yes,No,No,Upper Portion,23011000
+KHA-0049,Zameen.com,https://zameen.com/khairpur/651611e9,2024-01-08,Khairpur,Kot Diji,3685.3,3,1,1,Yes,3,Yes,No,No,77.2,14.3,No,No,No,Upper Portion,16081000
+KHA-0050,OLX.com.pk,https://zameen.com/khairpur/9f489af7,2025-03-29,Khairpur,Ranipur,3579.1,3,3,2,No,26,Yes,Yes,No,46.2,3.1,No,No,No,House,5322000
+KHA-0051,Graana.com,https://zameen.com/khairpur/3b7449aa,2024-03-01,Khairpur,Gambat,4107.9,5,1,1,Yes,0,No,Yes,Yes,44.2,7.3,Yes,No,Yes,Lower Portion,13842000
+KHA-0052,Graana.com,https://zameen.com/khairpur/98548413,2024-01-14,Khairpur,Ranipur,1028.7,6,3,2,Yes,4,Yes,Yes,No,60.8,11.9,Yes,Yes,No,Lower Portion,5135000
+KHA-0053,Zameen.com,https://zameen.com/khairpur/a3d09a0c,2025-04-18,Khairpur,Kot Diji,2061.4,1,3,2,No,15,No,Yes,No,26.4,17.7,Yes,Yes,No,Flat,10328000
+KHA-0054,Graana.com,https://zameen.com/khairpur/0dcb90ac,2024-12-29,Khairpur,Faiz Ganj,2474.0,4,5,2,No,0,Yes,Yes,Yes,36.7,25,Yes,No,Yes,Lower Portion,22361000
+KHA-0055,OLX.com.pk,https://zameen.com/khairpur/620b914e,2025-02-07,Khairpur,Faiz Ganj,4222.0,1,3,3,Yes,16,Yes,Yes,No,16.2,1.9,No,No,No,Lower Portion,5104000
+KHA-0056,OLX.com.pk,https://zameen.com/khairpur/2eb6eef3,2024-01-26,Khairpur,Gambat,4098.5,1,4,3,No,21,No,Yes,No,17.4,18.9,No,Yes,Yes,Penthouse,14821000
+KHA-0057,Graana.com,https://zameen.com/khairpur/a967eded,2024-10-03,Khairpur,Ranipur,613.3,2,1,2,Yes,1,No,Yes,No,57,15.1,No,No,No,Penthouse,7697000
+KHA-0058,Zameen.com,https://zameen.com/khairpur/39542d8c,2024-07-22,Khairpur,Faiz Ganj,3197.4,6,1,2,No,19,No,Yes,No,74,23.9,Yes,Yes,No,Upper Portion,23003000
+KHA-0059,OLX.com.pk,https://zameen.com/khairpur/8402efa3,2025-05-06,Khairpur,Ranipur,1771.2,2,2,2,No,5,Yes,No,Yes,79.7,11.4,Yes,Yes,No,Flat,21552000
+KHA-0060,Graana.com,https://zameen.com/khairpur/f6b829cc,2024-05-22,Khairpur,Gambat,1543.1,1,5,2,Yes,3,Yes,No,Yes,69.7,16.7,Yes,No,Yes,Farm House,22818000
+KHA-0061,Zameen.com,https://zameen.com/khairpur/ebce9f39,2024-08-28,Khairpur,New Khairpur,3611.1,5,5,3,No,28,Yes,Yes,Yes,78.4,24.1,No,Yes,Yes,Farm House,22490000
+KHA-0062,OLX.com.pk,https://zameen.com/khairpur/89c28119,2024-11-07,Khairpur,Ranipur,1208.3,1,4,2,Yes,18,No,No,No,75.6,13.7,Yes,Yes,No,Farm House,3983000
+KHA-0063,OLX.com.pk,https://zameen.com/khairpur/4f521bbb,2024-11-23,Khairpur,Faiz Ganj,3533.0,2,2,2,Yes,9,No,Yes,Yes,75.7,13,No,No,Yes,Farm House,17079000
+KHA-0064,Graana.com,https://zameen.com/khairpur/80e3e61f,2025-05-31,Khairpur,Kot Diji,2638.8,4,5,3,No,21,Yes,No,Yes,53.3,6.1,Yes,No,Yes,Farm House,11894000
+KHA-0065,OLX.com.pk,https://zameen.com/khairpur/154a4ab5,2025-03-13,Khairpur,Gambat,2775.2,5,2,1,No,9,Yes,No,No,38,19.6,No,No,Yes,Upper Portion,16440000
+KHA-0066,Graana.com,https://zameen.com/khairpur/c09e1299,2025-03-07,Khairpur,New Khairpur,4274.4,4,4,3,Yes,23,No,No,Yes,32.3,13,Yes,Yes,No,House,6212000
+KHA-0067,OLX.com.pk,https://zameen.com/khairpur/977fd017,2024-04-14,Khairpur,Faiz Ganj,1226.3,3,5,1,No,8,Yes,Yes,Yes,32.3,10.3,Yes,Yes,No,Flat,23685000
+KHA-0068,OLX.com.pk,https://zameen.com/khairpur/2bc86ffa,2025-05-06,Khairpur,Kot Diji,4958.6,5,4,3,Yes,13,Yes,Yes,Yes,34.5,5.8,Yes,Yes,No,Penthouse,18865000
+KHA-0069,Graana.com,https://zameen.com/khairpur/7813ff15,2024-06-16,Khairpur,Kot Diji,3744.8,1,2,1,No,23,No,Yes,No,27.1,6.6,No,No,Yes,Lower Portion,9981000
+KHA-0070,Graana.com,https://zameen.com/khairpur/4c7bdc96,2024-01-23,Khairpur,Kot Diji,2185.4,3,3,2,Yes,8,Yes,Yes,No,35.7,1.3,Yes,No,No,House,19542000
+KHA-0071,OLX.com.pk,https://zameen.com/khairpur/a2be36c7,2025-02-15,Khairpur,Gambat,2668.2,6,4,3,Yes,24,Yes,No,Yes,50.5,23.9,Yes,No,No,Farm House,6055000
+KHA-0072,OLX.com.pk,https://zameen.com/khairpur/11fc27f9,2024-03-22,Khairpur,Faiz Ganj,1791.8,5,1,1,No,19,Yes,No,No,76.6,13.9,Yes,No,No,Upper Portion,22537000
+KHA-0073,OLX.com.pk,https://zameen.com/khairpur/bc169e9c,2024-11-15,Khairpur,Gambat,2040.2,5,3,2,Yes,3,Yes,Yes,Yes,18.8,17.3,No,No,Yes,Penthouse,22504000
+KHA-0074,Graana.com,https://zameen.com/khairpur/d04bd7c7,2024-02-15,Khairpur,New Khairpur,1098.9,4,1,2,Yes,7,No,Yes,No,35.4,10.6,Yes,Yes,No,Upper Portion,10820000
+KHA-0075,Zameen.com,https://zameen.com/khairpur/99d11f37,2025-01-23,Khairpur,Faiz Ganj,633.8,1,5,3,No,25,Yes,No,No,26.6,7.7,No,No,No,Penthouse,21093000
+KHA-0076,Graana.com,https://zameen.com/khairpur/2a5cd42f,2025-03-21,Khairpur,Faiz Ganj,2789.0,1,3,2,No,5,Yes,No,No,42.5,9.4,No,No,Yes,Farm House,12463000
+KHA-0077,OLX.com.pk,https://zameen.com/khairpur/0862ee2c,2024-11-22,Khairpur,Kot Diji,1446.1,5,5,1,No,4,Yes,No,No,66.9,22,Yes,Yes,No,Upper Portion,17713000
+KHA-0078,Zameen.com,https://zameen.com/khairpur/26419b65,2024-04-21,Khairpur,Faiz Ganj,3383.5,5,5,2,Yes,29,Yes,Yes,No,25.4,5.1,Yes,Yes,No,Flat,23229000
+KHA-0079,OLX.com.pk,https://zameen.com/khairpur/50722c12,2025-03-14,Khairpur,Faiz Ganj,3653.4,4,3,2,Yes,24,No,Yes,No,16.8,2.4,No,Yes,Yes,Upper Portion,22125000
+KHA-0080,Graana.com,https://zameen.com/khairpur/c0e2b705,2024-09-14,Khairpur,Ranipur,4106.3,6,4,1,Yes,24,Yes,Yes,No,53.3,24.6,No,No,Yes,Flat,21367000
+KHA-0081,Zameen.com,https://zameen.com/khairpur/a6fa1d84,2025-01-01,Khairpur,Faiz Ganj,4695.2,1,3,2,Yes,22,No,No,Yes,56.5,10.9,Yes,Yes,Yes,House,7282000
+KHA-0082,OLX.com.pk,https://zameen.com/khairpur/5344e6b2,2024-08-22,Khairpur,Faiz Ganj,2105.5,4,3,3,No,27,Yes,No,No,78.3,16.1,No,No,Yes,Upper Portion,5686000
+KHA-0083,Graana.com,https://zameen.com/khairpur/7c44598a,2024-08-26,Khairpur,Ranipur,2026.9,3,3,2,Yes,1,No,No,No,57.4,7.5,No,No,Yes,Flat,20756000
+KHA-0084,Zameen.com,https://zameen.com/khairpur/6e71dc4e,2024-04-24,Khairpur,Kot Diji,4755.6,2,4,2,No,21,Yes,No,No,73.6,10.3,Yes,Yes,No,Penthouse,16472000
+KHA-0085,Graana.com,https://zameen.com/khairpur/6606a8cc,2024-06-19,Khairpur,Faiz Ganj,1346.8,2,5,3,No,21,Yes,Yes,No,38,0.8,Yes,Yes,No,Flat,20361000
+KHA-0086,OLX.com.pk,https://zameen.com/khairpur/efc93366,2024-12-02,Khairpur,Kot Diji,746.1,5,2,2,Yes,8,Yes,No,Yes,72.3,0.8,Yes,Yes,No,Lower Portion,12958000
+KHA-0087,OLX.com.pk,https://zameen.com/khairpur/4e8b05f1,2025-06-10,Khairpur,Gambat,4307.3,3,2,2,No,8,No,No,No,42.8,20.7,Yes,No,Yes,Lower Portion,15658000
+KHA-0088,Zameen.com,https://zameen.com/khairpur/9b18b6f6,2025-04-06,Khairpur,Ranipur,1071.5,6,3,1,Yes,4,No,No,No,67.3,14.4,No,Yes,Yes,Upper Portion,23857000
+KHA-0089,OLX.com.pk,https://zameen.com/khairpur/0ff4f7a3,2025-05-07,Khairpur,Ranipur,3693.5,4,1,2,No,21,Yes,No,No,30.1,20.4,No,No,Yes,Upper Portion,5776000
+KHA-0090,Zameen.com,https://zameen.com/khairpur/da31129b,2024-08-19,Khairpur,Ranipur,2577.9,5,2,1,Yes,4,Yes,No,Yes,40.5,20.5,Yes,Yes,Yes,Penthouse,15140000
+KHA-0091,Zameen.com,https://zameen.com/khairpur/4556ce3f,2024-06-20,Khairpur,Kot Diji,1133.0,1,1,1,Yes,5,Yes,Yes,Yes,60,10,No,No,Yes,House,22111000
+KHA-0092,Graana.com,https://zameen.com/khairpur/27c8e819,2025-05-07,Khairpur,Faiz Ganj,1135.5,5,1,2,Yes,11,No,Yes,No,19,18.3,No,No,Yes,Penthouse,22812000
+KHA-0093,Graana.com,https://zameen.com/khairpur/3bd266c9,2025-06-06,Khairpur,Gambat,4059.1,3,4,3,Yes,6,No,No,No,71.3,14.9,Yes,Yes,Yes,Flat,18400000
+KHA-0094,Zameen.com,https://zameen.com/khairpur/cf7ba7b1,2025-04-13,Khairpur,Faiz Ganj,4630.4,1,3,2,No,30,No,No,Yes,36.5,22.6,Yes,No,No,Penthouse,11189000
+KHA-0095,OLX.com.pk,https://zameen.com/khairpur/18c3c427,2024-04-04,Khairpur,Gambat,657.4,6,4,2,No,27,Yes,Yes,Yes,79.1,0.5,No,No,Yes,Lower Portion,15896000
+KHA-0096,Graana.com,https://zameen.com/khairpur/ded9b70d,2024-10-02,Khairpur,Ranipur,2665.5,5,5,1,No,24,Yes,No,No,50.6,7.7,Yes,No,No,Flat,11157000
+KHA-0097,OLX.com.pk,https://zameen.com/khairpur/e8699a01,2024-01-16,Khairpur,Ranipur,1630.0,4,5,3,Yes,15,No,Yes,No,17,20.2,No,Yes,No,Lower Portion,20722000
+KHA-0098,Graana.com,https://zameen.com/khairpur/510615e2,2025-04-10,Khairpur,Faiz Ganj,702.8,5,2,1,Yes,30,Yes,Yes,No,72.3,19.2,No,No,Yes,Lower Portion,3309000
+KHA-0099,Zameen.com,https://zameen.com/khairpur/a7cbb28a,2024-01-06,Khairpur,Ranipur,2221.6,2,1,2,No,10,No,Yes,No,46.6,7.6,Yes,Yes,No,Upper Portion,11087000
+KHA-0100,Zameen.com,https://zameen.com/khairpur/873bda54,2024-03-17,Khairpur,Gambat,2984.0,6,5,1,No,2,No,Yes,No,32.3,4.5,No,No,Yes,Lower Portion,4121000
+KHA-0101,Graana.com,https://zameen.com/khairpur/2c9449db,2024-09-27,Khairpur,New Khairpur,1772.2,2,1,3,No,21,No,No,No,69.2,1.6,No,Yes,Yes,Farm House,5972000
+KHA-0102,OLX.com.pk,https://zameen.com/khairpur/6679c37a,2025-05-23,Khairpur,Gambat,3725.3,1,1,1,No,7,No,No,No,76.8,11.8,Yes,Yes,No,Lower Portion,23829000
+KHA-0103,Graana.com,https://zameen.com/khairpur/107eee86,2024-06-15,Khairpur,Ranipur,3288.5,6,3,1,Yes,2,No,Yes,Yes,59.8,18.1,Yes,Yes,Yes,Lower Portion,4522000
+KHA-0104,Graana.com,https://zameen.com/khairpur/80ac647f,2025-01-17,Khairpur,Gambat,2718.5,1,3,3,Yes,2,Yes,No,Yes,54.7,21.2,Yes,Yes,No,Flat,11975000
+KHA-0105,Graana.com,https://zameen.com/khairpur/cc6783f3,2024-02-14,Khairpur,New Khairpur,1600.6,4,1,3,Yes,6,Yes,Yes,No,19.6,11,No,Yes,Yes,Lower Portion,8385000
+KHA-0106,Graana.com,https://zameen.com/khairpur/e3d3aa70,2024-03-29,Khairpur,Ranipur,3125.6,3,5,3,No,22,No,Yes,Yes,66.8,13.3,No,Yes,No,Upper Portion,5762000
+KHA-0107,OLX.com.pk,https://zameen.com/khairpur/adb5a59a,2024-10-12,Khairpur,Faiz Ganj,3970.4,4,1,3,Yes,15,Yes,No,Yes,28.9,19.4,Yes,Yes,No,Upper Portion,3953000
+KHA-0108,OLX.com.pk,https://zameen.com/khairpur/a4e3adab,2025-02-16,Khairpur,Kot Diji,3612.3,1,4,2,Yes,28,No,No,No,49.1,22.1,Yes,No,Yes,Lower Portion,14129000
+KHA-0109,OLX.com.pk,https://zameen.com/khairpur/ebcc4f31,2024-10-06,Khairpur,Ranipur,2515.9,6,4,2,Yes,18,Yes,No,No,75.5,12.8,No,Yes,No,Flat,11035000
+KHA-0110,Graana.com,https://zameen.com/khairpur/b498d5a0,2024-11-01,Khairpur,Faiz Ganj,4626.0,5,1,2,No,1,No,No,No,60.8,10.1,No,No,No,House,10649000
+KHA-0111,OLX.com.pk,https://zameen.com/khairpur/72de8160,2024-06-12,Khairpur,Kot Diji,3084.1,6,1,3,Yes,17,No,No,Yes,17.8,15.9,No,Yes,Yes,Flat,5094000
+KHA-0112,Zameen.com,https://zameen.com/khairpur/033b08b6,2024-04-12,Khairpur,Faiz Ganj,4027.2,4,1,3,Yes,4,No,No,No,59.3,1.8,Yes,Yes,Yes,Lower Portion,18059000
+KHA-0113,OLX.com.pk,https://zameen.com/khairpur/37473631,2024-08-27,Khairpur,New Khairpur,4197.3,3,1,3,Yes,0,Yes,Yes,Yes,43.5,8.2,No,Yes,Yes,Flat,21059000
+KHA-0114,Graana.com,https://zameen.com/khairpur/a6c1f463,2024-02-21,Khairpur,Gambat,2005.8,3,2,3,Yes,29,No,No,No,56.2,15.6,Yes,No,No,House,23073000
+KHA-0115,OLX.com.pk,https://zameen.com/khairpur/1dc4e9d2,2024-04-12,Khairpur,Faiz Ganj,3698.4,2,4,3,Yes,29,No,No,Yes,74.4,16.8,Yes,Yes,Yes,Lower Portion,9045000
+KHA-0116,Graana.com,https://zameen.com/khairpur/08fb81ca,2024-08-09,Khairpur,New Khairpur,4000.6,1,2,3,Yes,0,No,No,Yes,75.9,22,No,Yes,No,House,4512000
+KHA-0117,OLX.com.pk,https://zameen.com/khairpur/ffc9eef3,2024-04-06,Khairpur,Kot Diji,4958.1,3,5,3,Yes,30,No,No,Yes,74.1,17.3,No,Yes,Yes,Upper Portion,11146000
+KHA-0118,Zameen.com,https://zameen.com/khairpur/2fb3c51b,2024-03-01,Khairpur,Faiz Ganj,4840.5,5,5,1,Yes,12,No,Yes,Yes,50.5,18.1,No,No,Yes,Penthouse,21804000
+KHA-0119,OLX.com.pk,https://zameen.com/khairpur/ef6aafb4,2025-05-27,Khairpur,New Khairpur,3655.3,2,2,3,Yes,18,No,No,No,71,1,No,No,No,Lower Portion,18934000
+KHA-0120,Zameen.com,https://zameen.com/khairpur/0ebd5377,2024-12-08,Khairpur,New Khairpur,635.4,2,3,1,Yes,15,Yes,No,No,31.6,22.5,Yes,No,Yes,Lower Portion,14282000
+KHA-0121,Zameen.com,https://zameen.com/khairpur/de20d46e,2024-03-03,Khairpur,Kot Diji,3510.6,5,2,1,Yes,9,No,Yes,Yes,16,19.8,Yes,No,Yes,Upper Portion,8130000
+KHA-0122,Graana.com,https://zameen.com/khairpur/57ebfdbc,2025-02-27,Khairpur,Ranipur,1714.4,1,2,1,Yes,12,No,No,Yes,66.6,15.6,Yes,No,No,Lower Portion,10016000
+KHA-0123,Graana.com,https://zameen.com/khairpur/4e4d6605,2025-04-06,Khairpur,New Khairpur,4371.7,2,1,1,No,9,Yes,No,Yes,30,21.2,No,Yes,Yes,Penthouse,5971000
+KHA-0124,OLX.com.pk,https://zameen.com/khairpur/2473a75b,2024-12-28,Khairpur,Ranipur,1420.8,3,4,2,Yes,22,Yes,Yes,No,22.4,20.1,Yes,Yes,Yes,Flat,6970000
+KHA-0125,Graana.com,https://zameen.com/khairpur/4f6d741a,2024-06-21,Khairpur,Gambat,3447.0,5,2,1,No,29,Yes,No,Yes,59.6,14.4,No,Yes,Yes,Farm House,12167000
+KHA-0126,Graana.com,https://zameen.com/khairpur/5840a2f2,2025-01-15,Khairpur,New Khairpur,3021.0,1,5,2,No,22,No,Yes,Yes,39.8,13.2,Yes,No,Yes,Lower Portion,14235000
+KHA-0127,Graana.com,https://zameen.com/khairpur/742ac959,2024-08-09,Khairpur,Gambat,3009.0,4,5,1,No,28,Yes,No,No,77.5,8.1,Yes,Yes,Yes,Flat,18170000
+KHA-0128,OLX.com.pk,https://zameen.com/khairpur/67bdf825,2024-06-15,Khairpur,Gambat,837.5,5,2,3,No,17,Yes,Yes,Yes,58.1,4.3,No,Yes,No,Upper Portion,13233000
+KHA-0129,OLX.com.pk,https://zameen.com/khairpur/d83fcf7a,2024-08-04,Khairpur,Kot Diji,4668.0,5,1,1,No,30,No,Yes,Yes,58.8,18.5,Yes,Yes,Yes,Penthouse,7365000
+KHA-0130,Zameen.com,https://zameen.com/khairpur/723e75ed,2024-10-10,Khairpur,Kot Diji,1563.7,2,2,3,No,15,No,Yes,Yes,30.8,18.1,Yes,Yes,Yes,Lower Portion,10045000
+KHA-0131,Zameen.com,https://zameen.com/khairpur/17c66ed0,2025-02-20,Khairpur,New Khairpur,2341.8,1,1,2,Yes,29,No,No,No,38.1,22.6,Yes,Yes,Yes,House,17360000
+KHA-0132,Graana.com,https://zameen.com/khairpur/a8ad976f,2024-06-14,Khairpur,Ranipur,994.5,6,1,2,No,12,Yes,Yes,Yes,22.8,19.7,No,Yes,No,House,16022000
+KHA-0133,OLX.com.pk,https://zameen.com/khairpur/977bf2e1,2024-06-15,Khairpur,Kot Diji,3097.0,2,1,2,No,0,Yes,No,No,51.2,9.5,No,No,No,House,11046000
+KHA-0134,Graana.com,https://zameen.com/khairpur/d41a1cec,2025-02-07,Khairpur,Kot Diji,970.1,5,4,2,No,1,No,No,No,34.5,1.4,No,No,Yes,Penthouse,9430000
+KHA-0135,Zameen.com,https://zameen.com/khairpur/af282c22,2024-08-18,Khairpur,Ranipur,2434.1,1,3,3,No,5,No,Yes,Yes,70,9.9,No,Yes,Yes,Upper Portion,23342000
+KHA-0136,OLX.com.pk,https://zameen.com/khairpur/14a3f796,2024-08-09,Khairpur,Faiz Ganj,3528.0,6,3,3,No,8,Yes,Yes,Yes,49.7,12.6,Yes,No,Yes,Penthouse,8042000
+KHA-0137,OLX.com.pk,https://zameen.com/khairpur/363b96af,2024-03-27,Khairpur,Ranipur,3111.9,4,3,1,Yes,17,No,Yes,Yes,61.8,24.1,No,No,Yes,Upper Portion,17001000
+KHA-0138,OLX.com.pk,https://zameen.com/khairpur/0f4cba8e,2024-08-29,Khairpur,Kot Diji,1680.3,2,1,3,Yes,2,Yes,No,No,41.4,9.7,No,No,No,Penthouse,11198000
+KHA-0139,Graana.com,https://zameen.com/khairpur/6024af3c,2024-10-02,Khairpur,Faiz Ganj,2055.6,4,4,3,No,23,No,Yes,No,77.9,11.2,No,No,No,Lower Portion,22555000
+KHA-0140,Graana.com,https://zameen.com/khairpur/8c7b85bb,2025-05-29,Khairpur,Faiz Ganj,4834.0,1,4,1,No,4,Yes,Yes,No,33.6,1,Yes,No,No,Farm House,4838000
+KHA-0141,OLX.com.pk,https://zameen.com/khairpur/6ee71aea,2024-07-08,Khairpur,Faiz Ganj,3222.2,3,3,3,No,12,No,No,Yes,22.3,23.1,Yes,No,No,Flat,8032000
+KHA-0142,Graana.com,https://zameen.com/khairpur/e1a8c172,2024-05-01,Khairpur,New Khairpur,1399.0,1,3,1,No,20,Yes,Yes,Yes,76.2,20.5,No,No,No,Flat,18086000
+KHA-0143,Zameen.com,https://zameen.com/khairpur/945ecb65,2025-04-08,Khairpur,Ranipur,2415.7,6,4,1,Yes,30,Yes,Yes,Yes,47.2,13.5,No,Yes,Yes,House,4667000
+KHA-0144,Graana.com,https://zameen.com/khairpur/6f5c5f9c,2025-04-02,Khairpur,Gambat,4631.1,5,3,2,Yes,6,No,No,Yes,43.1,22.7,No,No,No,Penthouse,16660000
+KHA-0145,Graana.com,https://zameen.com/khairpur/d040194d,2025-05-25,Khairpur,Gambat,1094.7,2,2,3,Yes,22,No,No,Yes,29.5,11.4,No,Yes,No,Lower Portion,17321000
+KHA-0146,OLX.com.pk,https://zameen.com/khairpur/98e79b74,2024-07-11,Khairpur,Kot Diji,2659.3,1,3,1,Yes,29,No,Yes,No,75.6,2,No,No,Yes,House,3532000
+KHA-0147,Zameen.com,https://zameen.com/khairpur/3b95a282,2025-05-10,Khairpur,Kot Diji,3809.7,1,3,1,No,14,Yes,Yes,No,16.7,7.9,Yes,Yes,No,Farm House,19929000
+KHA-0148,Graana.com,https://zameen.com/khairpur/b2a64fa1,2024-03-29,Khairpur,Faiz Ganj,4971.2,1,2,1,Yes,12,No,No,Yes,48.7,10.1,Yes,Yes,No,Flat,10223000
+KHA-0149,Graana.com,https://zameen.com/khairpur/0956e630,2025-01-17,Khairpur,Ranipur,2149.9,6,2,1,Yes,5,Yes,No,Yes,60.5,5.2,Yes,Yes,No,Upper Portion,20910000
+KHA-0150,Graana.com,https://zameen.com/khairpur/9b16066c,2024-08-15,Khairpur,New Khairpur,1592.2,2,4,2,Yes,16,No,Yes,No,40.8,22.7,No,Yes,Yes,Lower Portion,15750000
+JAC-0001,Zameen.com,https://zameen.com/jacobabad/6b460032,2025-06-01,Jacobabad,New Jacobabad,4251.0,2,4,1,Yes,0,No,Yes,Yes,40.8,9.2,Yes,Yes,Yes,Lower Portion,16991000
+JAC-0002,Graana.com,https://zameen.com/jacobabad/8393cd09,2025-03-21,Jacobabad,Garhi Khairo,2950.2,3,4,2,Yes,10,No,No,Yes,24.4,24.5,Yes,Yes,Yes,Flat,22312000
+JAC-0003,Graana.com,https://zameen.com/jacobabad/78444950,2024-01-18,Jacobabad,Thull Road,3919.3,3,3,1,No,17,Yes,Yes,Yes,62.7,9.2,Yes,No,Yes,Farm House,23851000
+JAC-0004,OLX.com.pk,https://zameen.com/jacobabad/e82f8b31,2024-08-04,Jacobabad,Garhi Khairo,3486.8,4,2,3,No,27,Yes,Yes,Yes,49.6,7.2,No,No,Yes,Flat,3133000
+JAC-0005,Graana.com,https://zameen.com/jacobabad/c24d7cc0,2024-11-18,Jacobabad,New Jacobabad,4369.8,3,1,3,No,4,Yes,Yes,Yes,65.4,4.8,Yes,No,No,Flat,14989000
+JAC-0006,Graana.com,https://zameen.com/jacobabad/f0db3f3b,2025-04-29,Jacobabad,Garhi Khairo,2298.9,3,3,2,Yes,11,No,No,Yes,67,23.5,Yes,No,Yes,Lower Portion,23524000
+JAC-0007,OLX.com.pk,https://zameen.com/jacobabad/8333475e,2024-03-14,Jacobabad,Thull Road,3091.4,6,3,2,No,8,Yes,Yes,No,53.5,5.7,No,No,No,Upper Portion,19902000
+JAC-0008,Zameen.com,https://zameen.com/jacobabad/dfaaf49c,2025-05-03,Jacobabad,Thull Road,4169.3,1,3,1,No,5,Yes,Yes,No,21.2,18.4,Yes,Yes,No,House,22757000
+JAC-0009,Graana.com,https://zameen.com/jacobabad/d1cb1b65,2024-09-06,Jacobabad,Thul,4586.1,5,4,2,No,12,Yes,No,Yes,19.8,10.9,No,Yes,Yes,Farm House,23687000
+JAC-0010,Zameen.com,https://zameen.com/jacobabad/14876f89,2024-05-15,Jacobabad,Thul,3469.0,6,1,2,No,22,No,No,No,30.4,16.1,Yes,No,Yes,House,15655000
+JAC-0011,Graana.com,https://zameen.com/jacobabad/da6d8f00,2025-01-26,Jacobabad,Garhi Khairo,1958.6,1,5,3,No,5,Yes,Yes,Yes,18,3.5,Yes,No,Yes,Upper Portion,13212000
+JAC-0012,OLX.com.pk,https://zameen.com/jacobabad/44af00a9,2024-10-05,Jacobabad,Garhi Khairo,3077.4,4,3,2,Yes,22,Yes,Yes,Yes,42.4,14.3,No,No,No,Farm House,16973000
+JAC-0013,OLX.com.pk,https://zameen.com/jacobabad/5945733a,2025-05-23,Jacobabad,Thul,1910.1,4,5,2,No,28,Yes,No,Yes,40.1,9,Yes,No,No,House,3484000
+JAC-0014,Zameen.com,https://zameen.com/jacobabad/815036d2,2024-12-27,Jacobabad,Garhi Khairo,3675.7,4,2,1,No,8,No,Yes,No,43.7,3.2,No,Yes,No,Flat,9743000
+JAC-0015,Zameen.com,https://zameen.com/jacobabad/750e5c6e,2025-01-14,Jacobabad,Kashmor Road,2650.2,1,2,2,No,3,Yes,Yes,No,41.9,5.6,No,Yes,Yes,Upper Portion,15896000
+JAC-0016,Graana.com,https://zameen.com/jacobabad/a72d4baf,2024-12-09,Jacobabad,Kashmor Road,2331.3,3,4,3,No,7,No,No,No,71.9,23.6,No,Yes,No,Penthouse,8405000
+JAC-0017,Zameen.com,https://zameen.com/jacobabad/9e9434e8,2024-11-08,Jacobabad,Kashmor Road,1133.8,5,5,3,Yes,24,Yes,No,No,52.6,7.5,No,No,No,House,14042000
+JAC-0018,Graana.com,https://zameen.com/jacobabad/410b077e,2024-06-24,Jacobabad,New Jacobabad,1587.9,5,3,3,No,4,No,Yes,No,21.5,4.4,Yes,No,Yes,House,17517000
+JAC-0019,Zameen.com,https://zameen.com/jacobabad/67bb3ed4,2025-05-05,Jacobabad,Thull Road,2707.3,3,5,2,Yes,9,No,No,No,45.7,14.8,Yes,Yes,Yes,House,3901000
+JAC-0020,OLX.com.pk,https://zameen.com/jacobabad/0e92e136,2025-03-19,Jacobabad,Garhi Khairo,2278.6,1,2,3,Yes,18,Yes,Yes,Yes,73.3,21.9,Yes,Yes,Yes,Flat,18411000
+JAC-0021,OLX.com.pk,https://zameen.com/jacobabad/887ace00,2024-12-07,Jacobabad,Thul,4403.0,5,5,2,Yes,10,No,No,Yes,51.1,11,Yes,Yes,Yes,Upper Portion,17822000
+JAC-0022,Graana.com,https://zameen.com/jacobabad/0ea0374d,2024-11-01,Jacobabad,New Jacobabad,1741.2,3,4,2,Yes,2,Yes,Yes,No,18.1,5.5,Yes,Yes,No,Flat,22589000
+JAC-0023,Graana.com,https://zameen.com/jacobabad/d597d210,2024-05-18,Jacobabad,Thull Road,4375.1,2,3,2,No,5,No,No,Yes,57.6,1,Yes,No,No,Farm House,18570000
+JAC-0024,Graana.com,https://zameen.com/jacobabad/1c82a324,2025-02-09,Jacobabad,Kashmor Road,4257.3,1,5,3,No,22,Yes,No,No,64,24,Yes,Yes,No,Lower Portion,21675000
+JAC-0025,Zameen.com,https://zameen.com/jacobabad/c2658d5e,2025-04-21,Jacobabad,Garhi Khairo,1428.6,1,3,1,No,1,Yes,Yes,No,76.6,4.5,No,No,No,Upper Portion,6805000
+JAC-0026,OLX.com.pk,https://zameen.com/jacobabad/d8c6453d,2024-06-12,Jacobabad,New Jacobabad,1484.6,5,2,3,Yes,0,Yes,Yes,Yes,36.5,14.6,Yes,Yes,Yes,House,7824000
+JAC-0027,Zameen.com,https://zameen.com/jacobabad/1d3c2edb,2024-07-21,Jacobabad,Garhi Khairo,2396.5,4,1,3,Yes,21,No,No,No,75.6,0.8,No,Yes,No,Farm House,15809000
+JAC-0028,OLX.com.pk,https://zameen.com/jacobabad/9efda01b,2024-09-12,Jacobabad,Thull Road,1363.7,6,3,1,Yes,2,Yes,Yes,No,68,4.7,Yes,Yes,No,Penthouse,22276000
+JAC-0029,Zameen.com,https://zameen.com/jacobabad/ffa167e0,2024-02-17,Jacobabad,New Jacobabad,2976.8,4,1,3,Yes,2,No,Yes,Yes,58,3.7,Yes,No,Yes,Lower Portion,20101000
+JAC-0030,Graana.com,https://zameen.com/jacobabad/b6edc4fd,2025-02-27,Jacobabad,Garhi Khairo,3506.4,5,4,3,Yes,26,No,No,No,68.6,10.6,Yes,No,Yes,Lower Portion,10555000
+JAC-0031,Graana.com,https://zameen.com/jacobabad/40da01a9,2024-08-20,Jacobabad,Kashmor Road,4438.5,4,2,3,No,20,Yes,No,Yes,26.7,8.3,Yes,No,No,Lower Portion,18923000
+JAC-0032,OLX.com.pk,https://zameen.com/jacobabad/652a1f39,2024-09-17,Jacobabad,Kashmor Road,3788.7,2,2,2,Yes,20,Yes,No,Yes,66.6,2.9,Yes,Yes,Yes,House,14149000
+JAC-0033,Graana.com,https://zameen.com/jacobabad/74327e14,2024-02-12,Jacobabad,New Jacobabad,3666.3,6,5,2,Yes,21,Yes,No,Yes,71.1,12.4,Yes,Yes,Yes,Upper Portion,5175000
+JAC-0034,Graana.com,https://zameen.com/jacobabad/f3a1c2a2,2024-09-14,Jacobabad,Garhi Khairo,1384.1,3,1,2,Yes,5,Yes,Yes,No,76.4,18.8,Yes,Yes,No,Flat,6435000
+JAC-0035,OLX.com.pk,https://zameen.com/jacobabad/1b2db7c6,2024-10-23,Jacobabad,New Jacobabad,1235.1,4,2,2,No,21,No,No,Yes,74.1,18.6,Yes,Yes,Yes,Upper Portion,9183000
+JAC-0036,OLX.com.pk,https://zameen.com/jacobabad/ebd7a8ba,2024-01-19,Jacobabad,Garhi Khairo,2809.7,5,4,3,No,0,No,No,Yes,67.3,0.8,No,No,No,House,15854000
+JAC-0037,OLX.com.pk,https://zameen.com/jacobabad/05593c3a,2024-07-13,Jacobabad,Thul,2786.1,5,2,2,No,20,Yes,Yes,No,41.9,7.1,No,No,No,Upper Portion,19691000
+JAC-0038,Zameen.com,https://zameen.com/jacobabad/c9a719a5,2025-01-02,Jacobabad,Kashmor Road,1275.9,4,1,2,No,17,Yes,Yes,Yes,16.8,9.5,Yes,Yes,No,House,4498000
+JAC-0039,OLX.com.pk,https://zameen.com/jacobabad/0a234476,2024-08-11,Jacobabad,Thull Road,1267.2,3,3,3,No,7,No,Yes,No,58.4,20.4,No,Yes,No,Penthouse,19043000
+JAC-0040,Zameen.com,https://zameen.com/jacobabad/603a32ca,2024-02-13,Jacobabad,Thul,2258.7,3,3,3,Yes,20,No,Yes,Yes,28.3,3.1,Yes,Yes,No,Farm House,14223000
+JAC-0041,Zameen.com,https://zameen.com/jacobabad/2c77a573,2024-06-09,Jacobabad,Thull Road,4203.3,1,2,1,Yes,30,Yes,Yes,No,63.7,13,Yes,No,Yes,Lower Portion,14412000
+JAC-0042,Graana.com,https://zameen.com/jacobabad/d72b65ad,2025-05-26,Jacobabad,Thul,1911.0,1,1,3,Yes,16,No,No,Yes,40.3,24.7,Yes,Yes,Yes,Lower Portion,6731000
+JAC-0043,Graana.com,https://zameen.com/jacobabad/db79ffba,2025-05-24,Jacobabad,Thul,3408.4,4,2,2,No,24,No,No,No,76.5,10.3,No,Yes,No,Penthouse,5715000
+JAC-0044,OLX.com.pk,https://zameen.com/jacobabad/5b946244,2024-07-03,Jacobabad,Thull Road,3286.3,6,4,1,Yes,2,Yes,Yes,Yes,34.9,2.1,No,Yes,No,Farm House,7556000
+JAC-0045,Zameen.com,https://zameen.com/jacobabad/0e8f434f,2024-10-15,Jacobabad,Thul,4725.7,5,1,1,No,27,No,Yes,No,53.2,15.1,No,Yes,Yes,Farm House,17664000
+JAC-0046,Zameen.com,https://zameen.com/jacobabad/0d9b8dba,2024-01-21,Jacobabad,Thull Road,1565.1,4,4,2,Yes,23,Yes,Yes,Yes,15.3,23.4,Yes,No,Yes,Farm House,11317000
+JAC-0047,Zameen.com,https://zameen.com/jacobabad/621e4d5d,2024-01-04,Jacobabad,Garhi Khairo,3380.0,3,2,2,Yes,28,Yes,Yes,No,51,4.5,No,Yes,Yes,House,12473000
+JAC-0048,Graana.com,https://zameen.com/jacobabad/69b4db89,2025-03-18,Jacobabad,New Jacobabad,4219.6,4,2,1,Yes,27,Yes,No,Yes,28.9,12.3,Yes,No,Yes,Penthouse,23233000
+JAC-0049,OLX.com.pk,https://zameen.com/jacobabad/85639301,2024-06-30,Jacobabad,Thul,2601.5,2,4,3,No,30,Yes,Yes,Yes,27.3,16.8,Yes,Yes,Yes,Penthouse,15784000
+JAC-0050,Zameen.com,https://zameen.com/jacobabad/71d1d434,2025-06-04,Jacobabad,New Jacobabad,2137.0,2,4,3,Yes,16,No,No,Yes,41.4,22.4,No,No,Yes,Penthouse,3912000
+JAC-0051,Graana.com,https://zameen.com/jacobabad/e32bbcb2,2025-01-14,Jacobabad,Kashmor Road,1335.0,6,5,3,Yes,27,No,Yes,Yes,55.4,11.9,No,No,Yes,Lower Portion,22283000
+JAC-0052,Graana.com,https://zameen.com/jacobabad/101831b2,2024-04-23,Jacobabad,Garhi Khairo,4867.7,4,5,3,Yes,17,No,No,No,26.6,17.1,Yes,No,No,Upper Portion,17615000
+JAC-0053,OLX.com.pk,https://zameen.com/jacobabad/88934024,2025-01-28,Jacobabad,New Jacobabad,3291.2,3,5,1,Yes,10,No,Yes,No,55.1,15,Yes,No,No,Flat,15649000
+JAC-0054,Graana.com,https://zameen.com/jacobabad/d514b94b,2025-03-21,Jacobabad,Thull Road,3961.6,6,3,1,Yes,14,No,No,Yes,64.7,10.6,No,Yes,No,Farm House,15993000
+JAC-0055,OLX.com.pk,https://zameen.com/jacobabad/d0061aed,2024-01-23,Jacobabad,Kashmor Road,616.9,5,4,2,No,8,No,No,No,32.9,23.9,Yes,No,Yes,Lower Portion,12703000
+JAC-0056,OLX.com.pk,https://zameen.com/jacobabad/89e859c2,2025-04-14,Jacobabad,Kashmor Road,4752.4,3,2,2,Yes,12,No,Yes,No,33.9,0.7,Yes,No,Yes,Upper Portion,23262000
+JAC-0057,Zameen.com,https://zameen.com/jacobabad/04d31c9f,2024-02-02,Jacobabad,New Jacobabad,2353.3,4,1,2,No,9,Yes,Yes,Yes,32.6,20.9,No,Yes,Yes,House,14682000
+JAC-0058,Graana.com,https://zameen.com/jacobabad/672a5c64,2024-07-13,Jacobabad,Thull Road,2051.5,3,5,3,Yes,19,No,No,Yes,51,10.7,Yes,Yes,Yes,Lower Portion,19554000
+JAC-0059,Zameen.com,https://zameen.com/jacobabad/b1ced18a,2024-02-18,Jacobabad,Thull Road,1536.6,6,3,3,No,24,No,Yes,No,56.9,0.9,No,No,No,House,14717000
+JAC-0060,Graana.com,https://zameen.com/jacobabad/d9042afe,2024-07-15,Jacobabad,Thul,4906.5,6,3,2,No,18,Yes,No,Yes,57.5,13.5,Yes,No,Yes,House,5373000
+JAC-0061,Zameen.com,https://zameen.com/jacobabad/d06a738d,2025-03-13,Jacobabad,Garhi Khairo,4509.6,1,1,1,No,29,No,No,No,23.5,15.1,Yes,No,No,Upper Portion,16971000
+JAC-0062,OLX.com.pk,https://zameen.com/jacobabad/c951a681,2025-02-14,Jacobabad,Garhi Khairo,1325.3,1,4,1,Yes,3,No,No,No,71.7,3.9,No,Yes,Yes,Flat,5623000
+JAC-0063,Zameen.com,https://zameen.com/jacobabad/1a3b3415,2024-12-05,Jacobabad,New Jacobabad,1548.0,6,3,2,Yes,8,No,No,No,73.5,7.9,No,No,No,Farm House,7680000
+JAC-0064,OLX.com.pk,https://zameen.com/jacobabad/3e2aa081,2024-11-30,Jacobabad,New Jacobabad,1024.1,2,5,1,No,0,No,Yes,Yes,33.7,18.4,Yes,Yes,Yes,Penthouse,20407000
+JAC-0065,Graana.com,https://zameen.com/jacobabad/df330699,2024-02-27,Jacobabad,Thull Road,3860.5,4,2,3,Yes,30,Yes,Yes,No,30.4,19.6,Yes,No,No,Flat,11938000
+JAC-0066,OLX.com.pk,https://zameen.com/jacobabad/2afd425b,2024-09-09,Jacobabad,Kashmor Road,2124.6,3,3,3,No,5,Yes,No,Yes,59.3,9,No,Yes,No,House,23527000
+JAC-0067,OLX.com.pk,https://zameen.com/jacobabad/23c2bf1f,2025-05-15,Jacobabad,Garhi Khairo,3305.8,4,1,1,No,29,Yes,Yes,No,35.1,2.8,No,No,No,Upper Portion,12904000
+JAC-0068,OLX.com.pk,https://zameen.com/jacobabad/20873400,2024-08-07,Jacobabad,Garhi Khairo,3998.5,3,4,3,No,3,No,Yes,No,52.7,17.7,No,Yes,No,Upper Portion,20796000
+JAC-0069,Graana.com,https://zameen.com/jacobabad/251c2b52,2024-07-27,Jacobabad,Thull Road,2066.8,4,5,3,Yes,7,Yes,Yes,Yes,42.4,21.9,Yes,Yes,Yes,Penthouse,13944000
+JAC-0070,Graana.com,https://zameen.com/jacobabad/cbd83b7a,2024-07-05,Jacobabad,Thul,4719.9,5,4,3,Yes,25,Yes,No,Yes,46.2,12.1,Yes,No,No,Flat,9635000
+JAC-0071,Zameen.com,https://zameen.com/jacobabad/afa848d1,2024-11-16,Jacobabad,New Jacobabad,1137.8,6,3,2,No,26,Yes,No,Yes,46.4,20.2,Yes,Yes,Yes,Upper Portion,11922000
+JAC-0072,OLX.com.pk,https://zameen.com/jacobabad/bba4b66e,2024-07-11,Jacobabad,Garhi Khairo,1828.6,4,4,1,No,14,No,Yes,No,53.3,2.1,No,Yes,Yes,Lower Portion,5868000
+JAC-0073,Graana.com,https://zameen.com/jacobabad/49320c67,2024-09-20,Jacobabad,Thul,3368.1,4,3,2,Yes,19,Yes,Yes,Yes,18.1,15.1,No,No,Yes,Farm House,3356000
+JAC-0074,Zameen.com,https://zameen.com/jacobabad/abb9b13e,2024-12-14,Jacobabad,New Jacobabad,1018.9,1,5,3,No,21,No,No,Yes,57.3,10.1,No,No,No,Lower Portion,6585000
+JAC-0075,OLX.com.pk,https://zameen.com/jacobabad/6c631984,2025-05-17,Jacobabad,Garhi Khairo,3394.5,5,3,3,Yes,30,Yes,Yes,Yes,24.3,11.3,No,Yes,Yes,Upper Portion,14105000
+JAC-0076,Zameen.com,https://zameen.com/jacobabad/71e8379a,2025-04-07,Jacobabad,Thull Road,2633.3,3,5,3,No,29,No,No,Yes,66.3,20,Yes,No,No,Flat,13985000
+JAC-0077,OLX.com.pk,https://zameen.com/jacobabad/72e24b4c,2025-06-19,Jacobabad,Thull Road,965.2,6,2,3,Yes,6,No,No,Yes,65.4,14.7,No,Yes,No,Upper Portion,15105000
+JAC-0078,Zameen.com,https://zameen.com/jacobabad/22dbc7e8,2024-06-19,Jacobabad,Thull Road,2559.3,5,1,2,No,4,No,No,Yes,29.4,19.8,Yes,No,Yes,Penthouse,12758000
+JAC-0079,Graana.com,https://zameen.com/jacobabad/e4196139,2024-01-13,Jacobabad,Garhi Khairo,1458.7,6,4,1,Yes,3,Yes,Yes,Yes,31.2,21.5,Yes,No,No,Flat,16573000
+JAC-0080,OLX.com.pk,https://zameen.com/jacobabad/ae8300f7,2024-12-23,Jacobabad,Thull Road,1670.7,4,1,3,Yes,22,No,Yes,Yes,17.8,8.5,Yes,No,Yes,Penthouse,12682000
+JAC-0081,OLX.com.pk,https://zameen.com/jacobabad/8c78615d,2024-03-12,Jacobabad,Garhi Khairo,4703.7,5,4,1,No,24,No,Yes,No,20.1,17.4,No,Yes,Yes,Upper Portion,8082000
+JAC-0082,Graana.com,https://zameen.com/jacobabad/a09e8a95,2024-03-02,Jacobabad,Thull Road,3357.2,5,3,2,Yes,11,No,No,Yes,20.6,8.7,No,No,Yes,Farm House,13234000
+JAC-0083,Zameen.com,https://zameen.com/jacobabad/5433f67b,2024-12-31,Jacobabad,Garhi Khairo,4075.4,1,1,2,No,7,No,Yes,Yes,69.5,22.8,No,No,Yes,Lower Portion,3592000
+JAC-0084,Zameen.com,https://zameen.com/jacobabad/fffb9d32,2025-03-07,Jacobabad,Thul,2403.4,3,2,2,Yes,16,Yes,No,No,31.7,20.5,No,Yes,Yes,House,16092000
+JAC-0085,Graana.com,https://zameen.com/jacobabad/9eb372c5,2025-04-17,Jacobabad,Garhi Khairo,3392.3,2,3,3,No,13,No,Yes,No,77.6,1.4,Yes,Yes,No,Flat,3174000
+JAC-0086,Zameen.com,https://zameen.com/jacobabad/e6b59b00,2025-05-13,Jacobabad,Thul,1517.5,2,5,1,No,20,No,No,No,22.5,19,Yes,No,Yes,House,15082000
+JAC-0087,Graana.com,https://zameen.com/jacobabad/eae34d75,2024-02-15,Jacobabad,Thul,2779.3,3,5,3,Yes,18,Yes,Yes,No,76,13,No,No,No,House,20969000
+JAC-0088,Zameen.com,https://zameen.com/jacobabad/78f45629,2024-12-02,Jacobabad,Kashmor Road,3893.9,4,2,2,Yes,14,No,Yes,Yes,56.7,10.9,Yes,Yes,No,Upper Portion,19289000
+JAC-0089,Zameen.com,https://zameen.com/jacobabad/ef8fef48,2024-07-26,Jacobabad,Garhi Khairo,4767.3,5,5,3,Yes,16,No,Yes,No,43.8,18.8,Yes,Yes,Yes,Lower Portion,8963000
+JAC-0090,OLX.com.pk,https://zameen.com/jacobabad/8648e222,2025-04-05,Jacobabad,Thull Road,4249.4,1,2,3,Yes,19,Yes,Yes,No,27.5,20.7,No,Yes,Yes,Farm House,5682000
+JAC-0091,Zameen.com,https://zameen.com/jacobabad/2402304e,2024-12-23,Jacobabad,Garhi Khairo,4065.1,1,3,1,Yes,27,Yes,Yes,Yes,62.1,9.2,No,Yes,Yes,Upper Portion,18917000
+JAC-0092,Zameen.com,https://zameen.com/jacobabad/6e20ea49,2024-01-21,Jacobabad,Thull Road,3712.0,4,5,3,No,3,Yes,Yes,No,39.1,19.6,Yes,Yes,No,Penthouse,15939000
+JAC-0093,Zameen.com,https://zameen.com/jacobabad/0cf259c5,2024-05-27,Jacobabad,New Jacobabad,3902.9,5,4,1,No,4,No,No,No,28.3,4.8,Yes,No,No,Flat,6896000
+JAC-0094,Zameen.com,https://zameen.com/jacobabad/73c339ab,2024-09-28,Jacobabad,New Jacobabad,1358.5,1,1,3,Yes,1,Yes,No,No,49.2,2.9,No,Yes,Yes,Lower Portion,3252000
+JAC-0095,Graana.com,https://zameen.com/jacobabad/a3bb33b3,2025-02-12,Jacobabad,Thul,3655.6,2,1,1,Yes,1,No,Yes,No,73.1,10.6,Yes,Yes,No,Flat,11595000
+JAC-0096,Graana.com,https://zameen.com/jacobabad/15ac5761,2024-02-01,Jacobabad,Thull Road,2091.4,4,5,2,Yes,1,Yes,No,Yes,23.9,23.9,Yes,Yes,No,Flat,15922000
+JAC-0097,Zameen.com,https://zameen.com/jacobabad/fd2952be,2024-07-13,Jacobabad,Thull Road,3479.1,2,2,1,Yes,6,No,Yes,No,72.5,16.5,No,Yes,Yes,House,3524000
+JAC-0098,OLX.com.pk,https://zameen.com/jacobabad/d8937a56,2024-11-19,Jacobabad,Garhi Khairo,3871.3,1,4,1,Yes,17,Yes,No,Yes,44.6,8,No,Yes,Yes,Flat,18951000
+JAC-0099,OLX.com.pk,https://zameen.com/jacobabad/ef74039c,2024-05-14,Jacobabad,New Jacobabad,2186.4,1,4,1,Yes,10,Yes,Yes,No,64.1,4,Yes,No,No,Penthouse,20289000
+JAC-0100,OLX.com.pk,https://zameen.com/jacobabad/55919f03,2024-07-03,Jacobabad,Thul,3314.9,2,2,2,No,10,Yes,Yes,Yes,45.6,2.4,No,No,Yes,Penthouse,5813000
+JAC-0101,OLX.com.pk,https://zameen.com/jacobabad/c71e25f7,2025-01-02,Jacobabad,Kashmor Road,2976.2,1,4,1,Yes,3,Yes,Yes,No,77.1,13.7,Yes,Yes,No,Farm House,21498000
+JAC-0102,Graana.com,https://zameen.com/jacobabad/1bce97d5,2024-10-19,Jacobabad,Kashmor Road,4130.3,4,3,2,No,25,No,Yes,Yes,45.1,25,Yes,No,No,Lower Portion,8435000
+JAC-0103,Graana.com,https://zameen.com/jacobabad/e9605cdb,2024-08-24,Jacobabad,Thul,4211.8,5,1,3,Yes,18,Yes,No,No,55.3,14.4,Yes,No,No,House,4057000
+JAC-0104,Graana.com,https://zameen.com/jacobabad/bef021db,2024-07-25,Jacobabad,Thul,3274.9,6,2,1,No,7,No,No,No,32.6,23.6,Yes,Yes,Yes,Flat,15056000
+JAC-0105,Graana.com,https://zameen.com/jacobabad/c17241a5,2025-02-24,Jacobabad,Garhi Khairo,1807.0,2,2,3,Yes,5,Yes,Yes,Yes,63.3,12.5,Yes,Yes,No,Upper Portion,3031000
+JAC-0106,Zameen.com,https://zameen.com/jacobabad/c6502bed,2024-08-11,Jacobabad,Thull Road,868.2,1,5,3,No,7,No,No,No,30.6,3.2,Yes,Yes,Yes,House,8295000
+JAC-0107,OLX.com.pk,https://zameen.com/jacobabad/0dbb0a8f,2024-01-03,Jacobabad,Thull Road,3150.4,1,4,3,Yes,26,Yes,Yes,No,28.1,11.7,No,Yes,No,House,14377000
+JAC-0108,Graana.com,https://zameen.com/jacobabad/14578f7b,2024-12-10,Jacobabad,Garhi Khairo,2990.6,1,5,2,No,8,No,Yes,Yes,18.3,23.1,No,Yes,Yes,Lower Portion,5494000
+JAC-0109,Zameen.com,https://zameen.com/jacobabad/f91b1adc,2024-09-07,Jacobabad,Thul,962.9,1,5,1,No,2,No,No,No,47.6,19.1,No,Yes,Yes,Flat,16354000
+JAC-0110,Graana.com,https://zameen.com/jacobabad/3d567df1,2024-01-13,Jacobabad,Thull Road,2197.3,3,2,2,No,13,Yes,No,No,39.4,14.6,No,No,No,Lower Portion,12071000
+JAC-0111,Zameen.com,https://zameen.com/jacobabad/ca342440,2024-02-24,Jacobabad,Thull Road,857.7,2,3,3,Yes,25,Yes,Yes,Yes,74.8,16.5,No,No,Yes,Flat,23180000
+JAC-0112,OLX.com.pk,https://zameen.com/jacobabad/b5626512,2024-05-24,Jacobabad,Thull Road,2935.9,5,1,2,No,22,No,Yes,No,29.8,22.9,Yes,No,No,Flat,22972000
+JAC-0113,Zameen.com,https://zameen.com/jacobabad/35128dec,2024-12-18,Jacobabad,Thul,676.5,3,1,1,Yes,24,Yes,No,Yes,50.7,17.3,Yes,Yes,No,Upper Portion,14854000
+JAC-0114,OLX.com.pk,https://zameen.com/jacobabad/e07c4a39,2025-02-11,Jacobabad,Thull Road,4486.8,1,4,3,Yes,7,Yes,No,No,41.5,1.8,Yes,Yes,Yes,Lower Portion,4820000
+JAC-0115,Zameen.com,https://zameen.com/jacobabad/b78f9714,2024-06-28,Jacobabad,New Jacobabad,4927.9,2,5,3,No,2,No,Yes,Yes,16.9,22.7,No,Yes,No,Penthouse,12017000
+JAC-0116,OLX.com.pk,https://zameen.com/jacobabad/15848cd1,2024-08-17,Jacobabad,Garhi Khairo,1973.0,6,1,2,Yes,28,Yes,No,No,79.2,21.4,No,No,Yes,House,16063000
+JAC-0117,OLX.com.pk,https://zameen.com/jacobabad/25e54aa0,2024-08-30,Jacobabad,Thull Road,2210.2,6,2,3,No,15,Yes,No,Yes,37.7,24,Yes,No,No,Farm House,6551000
+JAC-0118,OLX.com.pk,https://zameen.com/jacobabad/da547c95,2024-04-13,Jacobabad,New Jacobabad,4234.6,6,2,2,No,0,No,No,No,75.8,23.3,No,Yes,Yes,Upper Portion,23655000
+JAC-0119,Graana.com,https://zameen.com/jacobabad/58d78d37,2025-03-28,Jacobabad,Thul,4350.1,4,5,2,No,15,No,Yes,Yes,52.6,16.2,No,Yes,Yes,Lower Portion,23474000
+JAC-0120,Zameen.com,https://zameen.com/jacobabad/67894b41,2025-06-06,Jacobabad,Garhi Khairo,2802.6,4,3,1,Yes,7,No,No,Yes,35,8,No,No,Yes,House,6167000
+JAC-0121,OLX.com.pk,https://zameen.com/jacobabad/25288392,2025-03-19,Jacobabad,Garhi Khairo,3260.2,3,2,2,No,18,Yes,Yes,No,57.9,7.3,No,Yes,Yes,House,17082000
+JAC-0122,Graana.com,https://zameen.com/jacobabad/9a771f2b,2025-05-19,Jacobabad,New Jacobabad,3005.5,1,5,1,No,7,Yes,No,Yes,34.9,8.8,No,Yes,Yes,Farm House,13853000
+JAC-0123,Graana.com,https://zameen.com/jacobabad/8e9b79da,2025-03-05,Jacobabad,Kashmor Road,702.1,4,4,2,Yes,11,Yes,Yes,Yes,26.8,4.4,No,No,Yes,Penthouse,18745000
+JAC-0124,Zameen.com,https://zameen.com/jacobabad/2cc7398b,2024-07-09,Jacobabad,New Jacobabad,4398.0,1,4,1,No,19,No,Yes,Yes,47.3,3,No,Yes,Yes,Flat,6426000
+JAC-0125,Graana.com,https://zameen.com/jacobabad/c52ab53a,2024-07-25,Jacobabad,Thull Road,3216.6,5,5,3,Yes,2,Yes,No,Yes,76,5.6,No,Yes,Yes,House,18754000
+JAC-0126,OLX.com.pk,https://zameen.com/jacobabad/871b2b43,2024-04-11,Jacobabad,Kashmor Road,4219.6,6,5,2,Yes,24,Yes,No,Yes,64.4,23.5,Yes,No,Yes,Farm House,16608000
+JAC-0127,Graana.com,https://zameen.com/jacobabad/e730aa32,2025-04-22,Jacobabad,Kashmor Road,2046.1,3,1,3,Yes,2,Yes,No,No,29.5,13.5,Yes,Yes,No,Flat,14720000
+JAC-0128,Graana.com,https://zameen.com/jacobabad/17579f17,2025-03-30,Jacobabad,Kashmor Road,3876.6,4,2,2,Yes,22,Yes,No,Yes,76.5,3.1,Yes,Yes,No,Flat,5725000
+JAC-0129,Zameen.com,https://zameen.com/jacobabad/695e012d,2025-01-28,Jacobabad,Garhi Khairo,2716.9,1,5,1,No,10,Yes,Yes,No,72.1,14.2,Yes,Yes,Yes,Upper Portion,14488000
+JAC-0130,Graana.com,https://zameen.com/jacobabad/e3132fda,2025-01-10,Jacobabad,Garhi Khairo,2648.3,5,1,1,Yes,20,No,No,Yes,66.9,3.8,No,Yes,Yes,House,11205000
+JAC-0131,Zameen.com,https://zameen.com/jacobabad/187a0099,2025-01-28,Jacobabad,Kashmor Road,3543.1,4,5,2,No,8,No,No,Yes,40.3,11.3,No,Yes,No,Farm House,17492000
+JAC-0132,Zameen.com,https://zameen.com/jacobabad/19c47738,2025-01-08,Jacobabad,New Jacobabad,993.5,1,1,2,No,26,Yes,No,Yes,15.3,23.2,Yes,Yes,No,House,23564000
+JAC-0133,Graana.com,https://zameen.com/jacobabad/18efbe04,2025-06-19,Jacobabad,Garhi Khairo,4528.3,2,3,1,Yes,19,Yes,Yes,No,50.2,7.7,Yes,Yes,Yes,House,9330000
+JAC-0134,Zameen.com,https://zameen.com/jacobabad/c279692e,2025-03-11,Jacobabad,Kashmor Road,4161.2,1,1,2,Yes,1,Yes,Yes,No,74.3,9.7,No,No,No,Lower Portion,17971000
+JAC-0135,Zameen.com,https://zameen.com/jacobabad/b576f221,2024-08-24,Jacobabad,Kashmor Road,4395.0,2,3,3,Yes,2,Yes,No,Yes,68.3,22.1,No,No,No,Upper Portion,19143000
+JAC-0136,Zameen.com,https://zameen.com/jacobabad/2547a08a,2025-05-17,Jacobabad,Kashmor Road,4209.2,5,4,1,No,15,Yes,No,No,63.4,22.9,Yes,Yes,Yes,Lower Portion,22060000
+JAC-0137,OLX.com.pk,https://zameen.com/jacobabad/2a99209e,2024-04-10,Jacobabad,New Jacobabad,1630.5,3,5,2,Yes,10,No,No,Yes,39.5,23.5,Yes,No,Yes,Flat,18421000
+JAC-0138,Zameen.com,https://zameen.com/jacobabad/dc375d83,2024-06-06,Jacobabad,Garhi Khairo,4061.8,4,3,2,No,24,No,No,Yes,17.4,2.1,Yes,Yes,No,Flat,4284000
+JAC-0139,Graana.com,https://zameen.com/jacobabad/2611f6f3,2025-04-19,Jacobabad,Thull Road,2191.3,3,4,3,Yes,15,Yes,Yes,Yes,46.6,8,Yes,Yes,Yes,Lower Portion,9227000
+JAC-0140,Zameen.com,https://zameen.com/jacobabad/d067a7e1,2024-11-04,Jacobabad,Kashmor Road,4325.4,6,4,3,Yes,12,Yes,Yes,Yes,36.6,19.4,No,No,Yes,Lower Portion,6905000
+JAC-0141,Graana.com,https://zameen.com/jacobabad/8f94548b,2024-11-03,Jacobabad,Thull Road,2574.3,4,3,1,Yes,14,No,Yes,Yes,46.1,2.2,Yes,No,Yes,Penthouse,14518000
+JAC-0142,OLX.com.pk,https://zameen.com/jacobabad/e7a3fc5c,2025-05-02,Jacobabad,Thul,3643.2,3,5,1,Yes,28,No,No,Yes,41.4,17,Yes,No,No,Farm House,17268000
+JAC-0143,Zameen.com,https://zameen.com/jacobabad/02fcde6d,2024-02-28,Jacobabad,Garhi Khairo,4032.8,2,3,1,No,25,Yes,Yes,No,28,10.7,Yes,No,No,Lower Portion,22982000
+JAC-0144,Zameen.com,https://zameen.com/jacobabad/8045a85d,2024-11-17,Jacobabad,New Jacobabad,3600.0,6,3,2,No,1,No,No,No,61.2,8.9,Yes,No,Yes,Farm House,17794000
+JAC-0145,Zameen.com,https://zameen.com/jacobabad/bc3f5b07,2024-09-04,Jacobabad,Kashmor Road,1742.6,2,4,1,No,23,Yes,No,Yes,26.7,17.8,Yes,Yes,No,House,5235000
+JAC-0146,Zameen.com,https://zameen.com/jacobabad/361b5c29,2025-04-20,Jacobabad,Garhi Khairo,3465.5,4,4,3,Yes,30,No,Yes,No,25.7,19.6,Yes,No,Yes,Upper Portion,8632000
+JAC-0147,Graana.com,https://zameen.com/jacobabad/899a4063,2025-02-17,Jacobabad,Kashmor Road,3035.2,1,3,1,Yes,26,No,Yes,Yes,53,20.3,Yes,Yes,Yes,Penthouse,11677000
+JAC-0148,Graana.com,https://zameen.com/jacobabad/8cd82919,2024-01-15,Jacobabad,Thull Road,4986.3,3,2,3,No,8,No,Yes,Yes,42.4,1.1,Yes,No,No,House,22353000
+JAC-0149,Zameen.com,https://zameen.com/jacobabad/aff9a6ee,2025-02-13,Jacobabad,New Jacobabad,2560.9,1,3,3,Yes,30,Yes,No,Yes,28.6,10.6,No,Yes,No,Upper Portion,10911000
+JAC-0150,Zameen.com,https://zameen.com/jacobabad/790096ff,2024-04-25,Jacobabad,Thul,1303.6,3,4,2,Yes,29,Yes,Yes,Yes,63.2,19,No,No,Yes,Flat,21501000

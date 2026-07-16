@@ -1,377 +1,217 @@
+"""
+collector/validator.py
+PropertyValidator for the House Price Prediction Pipeline.
+Validates Property objects before database insertion.
+"""
 from __future__ import annotations
 
 import sys
 from pathlib import Path
-from typing import Any
+from typing import Dict, List, Tuple
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from collector.logger import get_logger
 from collector.models import Property
 
-
 logger = get_logger("validator")
+
+_REQUIRED_FIELDS = [
+    "house_id", "city", "area", "property_type",
+    "house_price", "area_sqft",
+]
+
+_YES_NO_FIELDS = [
+    "garage", "furnished", "solar_system",
+    "electricity_backup", "nearby_school",
+    "nearby_hospital", "nearby_market",
+]
+
+_YES_VALUES = {"yes", "y", "true", "1"}
+_NO_VALUES  = {"no",  "n", "false", "0"}
+_VALID_YES_NO = _YES_VALUES | _NO_VALUES
+
+
+class ValidationResult:
+    """Holds the outcome of a single property validation."""
+
+    __slots__ = ("is_valid", "errors", "warnings")
+
+    def __init__(self) -> None:
+        self.is_valid: bool = True
+        self.errors:   List[str] = []
+        self.warnings: List[str] = []
+
+    def add_error(self, msg: str) -> None:
+        self.errors.append(msg)
+        self.is_valid = False
+
+    def add_warning(self, msg: str) -> None:
+        self.warnings.append(msg)
 
 
 class PropertyValidator:
-    """Validate Property objects for completeness and data quality."""
+    """Validates Property objects for the data pipeline."""
 
-    def validate(
-        self,
-        property: Property
-    ) -> dict[str, Any]:
-        """
-        Validate a complete property object.
+    def __init__(self) -> None:
+        self._seen_urls: set[str] = set()
+        self._seen_ids:  set[str] = set()
 
-        Returns:
-            Dictionary containing:
-            - valid status
-            - errors list
-            - warnings list
-        """
-
-        try:
-            errors: list[str] = []
-            warnings: list[str] = []
-
-            errors.extend(
-                self.validate_required_fields(property)
-            )
-
-            errors.extend(
-                self.validate_numeric_fields(property)
-            )
-
-            errors.extend(
-                self.validate_text_fields(property)
-            )
-
-            errors.extend(
-                self.validate_location(property)
-            )
-
-            errors.extend(
-                self.validate_url(property)
-            )
-
-            warnings.extend(
-                self.validate_duplicates(property)
-            )
-
-            valid = not errors
-
-            logger.info(
-                "Validation completed for property %s with status %s",
-                property.house_id or "unknown",
-                "VALID" if valid else "INVALID",
-            )
-
-            return {
-                "valid": valid,
-                "errors": errors,
-                "warnings": warnings,
-            }
-
-        except Exception as exc:
-            logger.exception(
-                "Unexpected validation error: %s",
-                exc
-            )
-
-            return {
-                "valid": False,
-                "errors": [
-                    "Validation failed due to unexpected error"
-                ],
-                "warnings": [],
-            }
-
+    # ------------------------------------------------------------------
+    # Individual validators
+    # ------------------------------------------------------------------
     def validate_required_fields(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Validate mandatory property fields."""
-
-        errors: list[str] = []
-
-        required_fields = {
-            "house_id": property.house_id,
-            "city": property.city,
-            "area": property.area,
-            "property_type": property.property_type,
-            "house_price": property.house_price,
-        }
-
-        for field, value in required_fields.items():
-
-            if value in (None, ""):
-                errors.append(
-                    f"{field} is required"
-                )
-
-        return errors
+        self, prop: Property, result: ValidationResult
+    ) -> None:
+        """Ensure all required fields are non-empty."""
+        for field in _REQUIRED_FIELDS:
+            value = getattr(prop, field, None)
+            if value is None or str(value).strip() == "" or value == 0 and field == "house_price":
+                result.add_error(f"Required field missing or empty: '{field}'")
 
     def validate_numeric_fields(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Validate numeric property attributes."""
+        self, prop: Property, result: ValidationResult
+    ) -> None:
+        """Validate numeric constraints."""
+        if prop.house_price <= 0:
+            result.add_error(f"house_price must be positive, got {prop.house_price}")
+        if prop.area_sqft <= 0:
+            result.add_error(f"area_sqft must be positive, got {prop.area_sqft}")
+        if prop.bedrooms < 0:
+            result.add_error(f"bedrooms must be >= 0, got {prop.bedrooms}")
+        if prop.bathrooms < 0:
+            result.add_error(f"bathrooms must be >= 0, got {prop.bathrooms}")
+        if prop.floors < 0:
+            result.add_error(f"floors must be >= 0, got {prop.floors}")
+        if prop.road_width < 0:
+            result.add_error(f"road_width must be >= 0, got {prop.road_width}")
+        if prop.age < 0:
+            result.add_warning(f"age is negative ({prop.age}), expected >= 0")
 
-        errors: list[str] = []
+    def validate_coordinates(
+        self, prop: Property, result: ValidationResult
+    ) -> None:
+        """Validate latitude and longitude when provided."""
+        if prop.latitude is not None:
+            if not (-90.0 <= prop.latitude <= 90.0):
+                result.add_error(f"latitude out of range: {prop.latitude}")
+        if prop.longitude is not None:
+            if not (-180.0 <= prop.longitude <= 180.0):
+                result.add_error(f"longitude out of range: {prop.longitude}")
 
-        numeric_rules = {
-            "area_sqft": (
-                property.area_sqft,
-                lambda x: x > 0,
-                "area_sqft must be greater than 0",
-            ),
-
-            "bedrooms": (
-                property.bedrooms,
-                lambda x: x >= 0,
-                "bedrooms cannot be negative",
-            ),
-
-            "bathrooms": (
-                property.bathrooms,
-                lambda x: x >= 0,
-                "bathrooms cannot be negative",
-            ),
-
-            "floors": (
-                property.floors,
-                lambda x: x >= 0,
-                "floors cannot be negative",
-            ),
-
-            "age": (
-                property.age,
-                lambda x: x >= 0,
-                "age cannot be negative",
-            ),
-
-            "road_width": (
-                property.road_width,
-                lambda x: x >= 0,
-                "road_width cannot be negative",
-            ),
-
-            "distance_city": (
-                property.distance_city,
-                lambda x: x >= 0,
-                "distance_city cannot be negative",
-            ),
-
-            "house_price": (
-                property.house_price,
-                lambda x: x > 0,
-                "house_price must be greater than 0",
-            ),
-        }
-
-        for _, (value, rule, message) in numeric_rules.items():
-
-            if value is not None and not rule(value):
-                errors.append(message)
-
-        return errors
-
-    def validate_text_fields(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Validate text based fields."""
-
-        errors: list[str] = []
-
-        text_fields = {
-            "city": property.city,
-            "area": property.area,
-            "property_type": property.property_type,
-            "garage": property.garage,
-            "furnished": property.furnished,
-        }
-
-        for field, value in text_fields.items():
-
-            if value is None:
-                continue
-
-            if not isinstance(value, str):
-
-                errors.append(
-                    f"{field} must be text"
+    def validate_yes_no_fields(
+        self, prop: Property, result: ValidationResult
+    ) -> None:
+        """Ensure yes/no fields contain normalizable values."""
+        for field in _YES_NO_FIELDS:
+            value = str(getattr(prop, field, "") or "").strip().lower()
+            if value and value not in _VALID_YES_NO:
+                result.add_warning(
+                    f"Field '{field}' has unexpected value '{value}'; "
+                    "expected Yes/No."
                 )
 
-                continue
+    def _check_duplicates(
+        self, prop: Property, result: ValidationResult
+    ) -> None:
+        """Flag duplicate listing_url or house_id within this session."""
+        if prop.listing_url and prop.listing_url in self._seen_urls:
+            result.add_error(f"Duplicate listing_url: '{prop.listing_url}'")
+        if prop.house_id and prop.house_id in self._seen_ids:
+            result.add_error(f"Duplicate house_id: '{prop.house_id}'")
 
-            if not value.strip():
+    def _register(self, prop: Property) -> None:
+        """Register identifiers after a successful validation."""
+        if prop.listing_url:
+            self._seen_urls.add(prop.listing_url)
+        if prop.house_id:
+            self._seen_ids.add(prop.house_id)
 
-                errors.append(
-                    f"{field} cannot be empty"
-                )
+    # ------------------------------------------------------------------
+    # Main entry point
+    # ------------------------------------------------------------------
+    def validate_property(
+        self, prop: Property
+    ) -> Tuple[bool, List[str], List[str]]:
+        """
+        Run all validations on a Property object.
 
-        return errors
+        Returns:
+            Tuple of (is_valid, errors, warnings).
+        """
+        result = ValidationResult()
+        self.validate_required_fields(prop, result)
+        self.validate_numeric_fields(prop, result)
+        self.validate_coordinates(prop, result)
+        self.validate_yes_no_fields(prop, result)
+        self._check_duplicates(prop, result)
 
-    def validate_location(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Validate latitude and longitude."""
+        if result.is_valid:
+            self._register(prop)
 
-        errors: list[str] = []
-
-        if property.latitude is not None:
-
-            if not -90 <= property.latitude <= 90:
-                errors.append(
-                    "latitude must be between -90 and 90"
-                )
-
-        if property.longitude is not None:
-
-            if not -180 <= property.longitude <= 180:
-                errors.append(
-                    "longitude must be between -180 and 180"
-                )
-
-        return errors
-
-    def validate_url(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Validate property listing URL."""
-
-        errors: list[str] = []
-
-        if property.listing_url:
-
-            url = property.listing_url.strip()
-
-            if not url.startswith(
-                ("http://", "https://")
-            ):
-                errors.append(
-                    "listing_url must start with http:// or https://"
-                )
-
-        return errors
-
-    def validate_duplicates(
-        self,
-        property: Property
-    ) -> list[str]:
-        """Return possible duplicate warnings."""
-
-        warnings: list[str] = []
-
-        if (
-            property.house_id
-            and property.listing_url
-        ):
-            warnings.append(
-                "Possible duplicate property record"
+        if not result.is_valid:
+            logger.warning(
+                "Validation failed for %s: %s", prop.house_id, result.errors
             )
+        return result.is_valid, result.errors, result.warnings
 
-        return warnings
-
-    def is_valid(
-        self,
-        property: Property
-    ) -> bool:
-        """Return validation status only."""
-
-        return self.validate(property)["valid"]
-
-    def get_validation_summary(
-        self,
-        property: Property
-    ) -> str:
-        """Return readable validation report."""
-
-        result = self.validate(property)
-
-        output = [
-            "Property Validation Result",
-            "--------------------------",
-            (
-                "Status: VALID"
-                if result["valid"]
-                else "Status: INVALID"
-            ),
-        ]
-
-        if result["errors"]:
-
-            output.append("")
-            output.append("Errors:")
-
-            output.extend(
-                f"- {error}"
-                for error in result["errors"]
-            )
-
-        if result["warnings"]:
-
-            output.append("")
-            output.append("Warnings:")
-
-            output.extend(
-                f"- {warning}"
-                for warning in result["warnings"]
-            )
-
-        return "\n".join(output)
+    # ------------------------------------------------------------------
+    # Normalizer (utility)
+    # ------------------------------------------------------------------
+    @staticmethod
+    def normalize_yes_no(value: str) -> str:
+        """Normalize a yes/no-like string to 'Yes' or 'No'."""
+        normalized = str(value).strip().lower()
+        if normalized in _YES_VALUES:
+            return "Yes"
+        if normalized in _NO_VALUES:
+            return "No"
+        return value  # return as-is if unrecognized
 
 
+# ======================================================================
+# Self-test
+# ======================================================================
 if __name__ == "__main__":
+    from collector.models import Property
 
     validator = PropertyValidator()
 
-    sample_property = Property(
-        house_id="H1001",
+    good = Property(
+        house_id="H001",
+        source="Zameen",
+        listing_url="https://zameen.com/1",
+        collection_date="2026-07-13",
         city="Nawabshah",
         area="Model Town",
-        property_type="House",
-        house_price=15000000,
-        area_sqft=2400,
-        bedrooms=3,
-        bathrooms=2,
+        area_sqft=2400.0,
+        bedrooms=4,
+        bathrooms=3,
         floors=2,
-        age=5,
-        road_width=30,
-        distance_city=5,
         garage="Yes",
+        age=5,
         furnished="Yes",
-        listing_url="https://example.com/property/1001",
+        solar_system="No",
+        electricity_backup="Yes",
+        road_width=40.0,
+        distance_city=2.5,
+        nearby_school="Yes",
+        nearby_hospital="No",
+        nearby_market="Yes",
+        property_type="House",
+        house_price=15_000_000.0,
         latitude=26.24,
-        longitude=68.35,
+        longitude=68.41,
     )
 
-    result = validator.validate(
-        sample_property
-    )
-
-    print("==============================================")
-    print("Validator Module Loaded Successfully")
-    print("==============================================")
-
-    print("Validation Status:")
-
-    print(
-        "VALID"
-        if result["valid"]
-        else "INVALID"
-    )
-
-    print("Errors:")
-    print(result["errors"])
-
-    print("Warnings:")
-    print(result["warnings"])
-
-    print("==============================================")
+    is_valid, errors, warnings = validator.validate_property(good)
+    print("=" * 50)
+    print("PropertyValidator Self-Test")
+    print("=" * 50)
+    print(f"Valid   : {is_valid}")
+    print(f"Errors  : {errors}")
+    print(f"Warnings: {warnings}")
+    print("=" * 50)
+    print("Validator module loaded successfully.")

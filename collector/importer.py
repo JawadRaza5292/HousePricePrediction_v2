@@ -1,575 +1,149 @@
+"""
+collector/importer.py
+DataImporter for the House Price Prediction Pipeline.
+Reads cleaned CSV/XLSX files and inserts records into SQLite.
+"""
 from __future__ import annotations
 
-import csv
 import sys
 from pathlib import Path
-from typing import Any
-
-from openpyxl import load_workbook
+from typing import Optional
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
-
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+import pandas as pd
 
-from collector.cleaner import PropertyCleaner
+from collector.config import CONFIG
 from collector.database import DatabaseManager
 from collector.logger import get_logger
 from collector.models import Property
 from collector.validator import PropertyValidator
 
-
 logger = get_logger("importer")
 
 
-class PropertyImporter:
-    """Import property data from CSV and Excel files into database."""
+class DataImporter:
+    """Imports cleaned property records from CSV/XLSX into SQLite."""
 
     def __init__(self) -> None:
-        """Initialize importer components."""
+        self._cleaned_dir = CONFIG.cleaned_data_dir
+        self._db           = DatabaseManager()
+        self._validator    = PropertyValidator()
 
-        self.database_manager = DatabaseManager()
-        self.cleaner = PropertyCleaner()
-        self.validator = PropertyValidator()
-
-
-    def import_file(
-        self,
-        file_path: str
-    ) -> dict[str, int]:
-        """
-        Import CSV/XLSX file into database.
-        """
-
-        logger.info(
-            "Import started: %s",
-            file_path
-        )
-
+    # ------------------------------------------------------------------
+    # Internal helpers
+    # ------------------------------------------------------------------
+    def _read_file(self, path: Path) -> Optional[pd.DataFrame]:
         try:
-
-            path = Path(file_path)
-
-            if not path.exists():
-                raise FileNotFoundError(file_path)
-
-
             if path.suffix.lower() == ".csv":
-
-                records = self.read_csv(
-                    str(path)
-                )
-
-
-            elif path.suffix.lower() == ".xlsx":
-
-                records = self.read_excel(
-                    str(path)
-                )
-
-
-            else:
-
-                raise ValueError(
-                    "Unsupported file format"
-                )
-
-
-            return self.import_records(
-                records
-            )
-
-
+                return pd.read_csv(path, dtype=str)
+            if path.suffix.lower() in {".xlsx", ".xls"}:
+                return pd.read_excel(path, dtype=str)
+            logger.warning("Unsupported file type: %s", path.name)
+            return None
         except Exception as exc:
+            logger.error("Failed to read %s: %s", path.name, exc)
+            return None
 
-            logger.exception(
-                "Import failed: %s",
-                exc
-            )
+    def _row_to_property(self, row: dict) -> Property:
+        """Convert a DataFrame row (dict) to a Property object."""
+        return Property.from_dict(row)
 
-            return {
-
-                "total_records": 0,
-                "imported": 0,
-                "failed": 0,
-                "duplicates": 0,
-
-            }
-
-
-        finally:
-
-            self.database_manager.close()
-
-
-
-    def read_csv(
-        self,
-        file_path: str
-    ) -> list[dict[str, Any]]:
+    # ------------------------------------------------------------------
+    # Import a single file
+    # ------------------------------------------------------------------
+    def import_file(self, path: Path) -> dict:
         """
-        Read CSV records.
+        Import all records from a single cleaned file.
+
+        Returns:
+            dict with keys: imported, skipped, errors, total
         """
-
-        records = []
-
-
-        try:
-
-            with open(
-                file_path,
-                "r",
-                encoding="utf-8-sig",
-                newline=""
-            ) as file:
-
-
-                reader = csv.DictReader(
-                    file
-                )
-
-
-                for row in reader:
-
-                    records.append(
-                        dict(row)
-                    )
-
-
-            logger.info(
-                "CSV records loaded: %s",
-                len(records)
-            )
-
-
-        except Exception as exc:
-
-            logger.exception(
-                "CSV reading failed: %s",
-                exc
-            )
-
-
-        return records
-
-
-
-    def read_excel(
-        self,
-        file_path: str
-    ) -> list[dict[str, Any]]:
-        """
-        Read Excel records.
-        """
-
-        records = []
-
-
-        try:
-
-            workbook = load_workbook(
-                file_path,
-                read_only=True,
-                data_only=True
-            )
-
-
-            sheet = workbook.active
-
-
-            rows = sheet.iter_rows(
-                values_only=True
-            )
-
-
-            headers = next(rows)
-
-
-            headers = [
-
-                str(header).strip()
-
-                if header
-
-                else ""
-
-                for header in headers
-
-            ]
-
-
-            for row in rows:
-
-
-                record = {}
-
-
-                for index, header in enumerate(headers):
-
-                    record[header] = (
-
-                        row[index]
-
-                        if index < len(row)
-
-                        else None
-
-                    )
-
-
-                records.append(
-                    record
-                )
-
-
-            workbook.close()
-
-
-            logger.info(
-                "Excel records loaded: %s",
-                len(records)
-            )
-
-
-        except Exception as exc:
-
-            logger.exception(
-                "Excel reading failed: %s",
-                exc
-            )
-
-
-        return records
-
-
-
-    def row_to_property(
-        self,
-        row: dict[str, Any]
-    ) -> Property:
-        """
-        Convert dictionary row into Property object.
-        """
-
-        return Property(
-
-            house_id=str(
-                row.get("house_id") or ""
-            ),
-
-            source=str(
-                row.get("source") or ""
-            ),
-
-            listing_url=str(
-                row.get("listing_url") or ""
-            ),
-
-            collection_date=str(
-                row.get("collection_date") or ""
-            ),
-
-            city=str(
-                row.get("city") or ""
-            ),
-
-            area=str(
-                row.get("area") or ""
-            ),
-
-            area_sqft=self._safe_float(
-                row.get("area_sqft")
-            ),
-
-            bedrooms=self._safe_int(
-                row.get("bedrooms")
-            ),
-
-            bathrooms=self._safe_int(
-                row.get("bathrooms")
-            ),
-
-            floors=self._safe_int(
-                row.get("floors")
-            ),
-
-            garage=str(
-                row.get("garage") or ""
-            ),
-
-            age=self._safe_int(
-                row.get("age")
-            ),
-
-            furnished=str(
-                row.get("furnished") or ""
-            ),
-
-            solar_system=str(
-                row.get("solar_system") or ""
-            ),
-
-            electricity_backup=str(
-                row.get("electricity_backup") or ""
-            ),
-
-            road_width=self._safe_float(
-                row.get("road_width")
-            ),
-
-            distance_city=self._safe_float(
-                row.get("distance_city")
-            ),
-
-            nearby_school=str(
-                row.get("nearby_school") or ""
-            ),
-
-            nearby_hospital=str(
-                row.get("nearby_hospital") or ""
-            ),
-
-            nearby_market=str(
-                row.get("nearby_market") or ""
-            ),
-
-            property_type=str(
-                row.get("property_type") or ""
-            ),
-
-            house_price=self._safe_float(
-                row.get("house_price")
-            ),
-
-            latitude=self._safe_float(
-                row.get("latitude")
-            ),
-
-            longitude=self._safe_float(
-                row.get("longitude")
-            ),
-
-            description=str(
-                row.get("description") or ""
-            ),
-
-        )
-
-
-
-    def import_records(
-        self,
-        records: list[dict[str, Any]]
-    ) -> dict[str, int]:
-        """
-        Clean, validate and insert records.
-        """
-
-        self.database_manager.create_tables()
-
-
-        result = {
-
-            "total_records": len(records),
-
-            "imported": 0,
-
-            "failed": 0,
-
-            "duplicates": 0,
-
+        df = self._read_file(path)
+        if df is None:
+            return {"imported": 0, "skipped": 0, "errors": 0, "total": 0}
+
+        # Normalize column names to lowercase
+        df.columns = [c.strip().lower() for c in df.columns]
+
+        imported = skipped = errors = 0
+
+        self._db.create_connection()
+        self._db.create_tables()
+
+        for _, row in df.iterrows():
+            row_dict = {k: (None if pd.isna(v) else v) for k, v in row.items()}
+            try:
+                prop = self._row_to_property(row_dict)
+                is_valid, errs, _ = self._validator.validate_property(prop)
+                if not is_valid:
+                    logger.warning("Skipping invalid record %s: %s", prop.house_id, errs)
+                    skipped += 1
+                    continue
+                inserted = self._db.insert_property(prop)
+                if inserted:
+                    imported += 1
+                else:
+                    skipped += 1
+            except Exception as exc:
+                logger.error("Error processing row: %s", exc)
+                errors += 1
+
+        self._db.close()
+        return {
+            "imported": imported,
+            "skipped": skipped,
+            "errors": errors,
+            "total": len(df),
         }
 
-
-
-        for record in records:
-
-
-            try:
-
-
-                property_obj = self.row_to_property(
-                    record
-                )
-
-
-                cleaned_property = self.cleaner.clean(
-                    property_obj
-                )
-
-
-                validation = self.validator.validate(
-                    cleaned_property
-                )
-
-
-                if not validation["valid"]:
-
-                    result["failed"] += 1
-
-                    continue
-
-
-
-                inserted = self.database_manager.insert_property(
-                    cleaned_property
-                )
-
-
-
-                if inserted:
-
-                    result["imported"] += 1
-
-
-                else:
-
-                    result["duplicates"] += 1
-
-
-
-            except Exception as exc:
-
-
-                result["failed"] += 1
-
-
-                logger.exception(
-                    "Record processing failed: %s",
-                    exc
-                )
-
-
-
-        logger.info(
-            "Import completed: %s",
-            result
+    # ------------------------------------------------------------------
+    # Import all cleaned files
+    # ------------------------------------------------------------------
+    def import_all(self) -> None:
+        """Import every CSV/XLSX file found in cleaned_data/."""
+        files = (
+            list(self._cleaned_dir.glob("*.csv"))
+            + list(self._cleaned_dir.glob("*.xlsx"))
         )
+        if not files:
+            logger.warning("No cleaned files found in %s", self._cleaned_dir)
+            print(f"No cleaned files found in {self._cleaned_dir}")
+            return
+
+        total_imported = total_skipped = total_errors = 0
+
+        for f in files:
+            print(f"\nImporting: {f.name}")
+            result = self.import_file(f)
+            total_imported += result["imported"]
+            total_skipped  += result["skipped"]
+            total_errors   += result["errors"]
+            self._print_summary(f.name, result)
+
+        print("\n" + "=" * 50)
+        print("  Import Complete — All Files")
+        print("=" * 50)
+        print(f"  Total Imported : {total_imported}")
+        print(f"  Total Skipped  : {total_skipped}")
+        print(f"  Total Errors   : {total_errors}")
+        print("=" * 50)
+
+    @staticmethod
+    def _print_summary(filename: str, result: dict) -> None:
+        print(f"  File     : {filename}")
+        print(f"  Total    : {result['total']}")
+        print(f"  Imported : {result['imported']}")
+        print(f"  Skipped  : {result['skipped']}")
+        print(f"  Errors   : {result['errors']}")
 
 
-        return result
-
-
-
-    def _safe_int(
-        self,
-        value: Any
-    ) -> int | None:
-        """
-        Convert value to integer.
-        """
-
-        try:
-
-            if value is None:
-                return None
-
-
-            return int(
-                float(
-                    str(value).replace(",", "")
-                )
-            )
-
-
-        except Exception:
-
-            return None
-
-
-
-    def _safe_float(
-        self,
-        value: Any
-    ) -> float | None:
-        """
-        Convert value to float.
-        """
-
-        try:
-
-            if value is None:
-                return None
-
-
-            return float(
-                str(value).replace(",", "")
-            )
-
-
-        except Exception:
-
-            return None
-
-
-
-
-
+# ======================================================================
+# Self-test
+# ======================================================================
 if __name__ == "__main__":
-
-
-    importer = PropertyImporter()
-
-
-    print(
-        "=============================================="
-    )
-
-    print(
-        "Importer Module Loaded Successfully"
-    )
-
-    print(
-        "=============================================="
-    )
-
-
-    print(
-        "Supported Formats:"
-    )
-
-    print(
-        "- CSV"
-    )
-
-    print(
-        "- XLSX"
-    )
-
-
-    print(
-        "Database Connection:"
-    )
-
-
-    try:
-
-        importer.database_manager.connect()
-
-        print(
-            "SUCCESS"
-        )
-
-
-    except Exception as exc:
-
-        logger.exception(
-            "Database connection failed: %s",
-            exc
-        )
-
-        print(
-            "FAILED"
-        )
-
-
-    finally:
-
-        importer.database_manager.close()
-
-
-
-    print(
-        "=============================================="
-    )
+    importer = DataImporter()
+    importer.import_all()
+    print("DataImporter module loaded successfully.")
