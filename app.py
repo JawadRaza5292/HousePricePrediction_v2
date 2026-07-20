@@ -3,26 +3,16 @@ from pathlib import Path
 
 import pandas as pd
 from flask import Flask, jsonify, render_template, request
-from sklearn.preprocessing import LabelEncoder
 
 # Initialize Flask application
 app = Flask(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "model" / "house_price_model.pkl"
-DATASET_PATH = BASE_DIR / "dataset" / "house_data_pakistan.csv"
 
-# Load the pre-trained model from the provided pickle file
+# Load the pre-trained pipeline (preprocessing + model)
 with MODEL_PATH.open("rb") as file:
     model = pickle.load(file)
-
-# Load the dataset only to derive the same categorical encoders used during training
-house_data = pd.read_csv(DATASET_PATH)
-
-city_encoder = LabelEncoder()
-property_encoder = LabelEncoder()
-city_encoder.fit(house_data["City"])
-property_encoder.fit(house_data["Property_Type"])
 
 FEATURE_COLUMNS = [
     "City",
@@ -74,18 +64,13 @@ def prepare_feature_frame(payload):
     city_value = str(payload.get("city", "")).strip().title()
     property_value = str(payload.get("property_type", "")).strip().title()
 
-    try:
-        city_code = city_encoder.transform([city_value])[0]
-    except ValueError as exc:
-        raise ValueError("Please choose a valid city.") from exc
-
-    try:
-        property_code = property_encoder.transform([property_value])[0]
-    except ValueError as exc:
-        raise ValueError("Please choose a valid property type.") from exc
+    if not city_value:
+        raise ValueError("Please choose a valid city.")
+    if not property_value:
+        raise ValueError("Please choose a valid property type.")
 
     feature_values = {
-        "City": city_code,
+        "City": city_value,
         "Area_sqft": parse_numeric_value("Area_sqft", payload.get("area_sqft")),
         "Bedrooms": parse_numeric_value("Bedrooms", payload.get("bedrooms")),
         "Bathrooms": parse_numeric_value("Bathrooms", payload.get("bathrooms")),
@@ -100,7 +85,7 @@ def prepare_feature_frame(payload):
         "Nearby_School": parse_numeric_value("Nearby_School", payload.get("nearby_school")),
         "Nearby_Hospital": parse_numeric_value("Nearby_Hospital", payload.get("nearby_hospital")),
         "Nearby_Market": parse_numeric_value("Nearby_Market", payload.get("nearby_market")),
-        "Property_Type": property_code,
+        "Property_Type": property_value,
     }
 
     return pd.DataFrame([feature_values], columns=FEATURE_COLUMNS)
@@ -127,7 +112,7 @@ def predict():
         prediction = model.predict(feature_frame)[0]
     except ValueError as exc:
         return jsonify({"error": str(exc)}), 400
-    except Exception as exc:
+    except Exception:
         return jsonify({"error": "Prediction failed. Please review your entries."}), 400
 
     formatted_price = f"PKR {prediction:,.0f}"

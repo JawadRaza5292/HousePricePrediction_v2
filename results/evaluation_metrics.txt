@@ -1,0 +1,11 @@
+Training Date: 2026-07-14 13:27:17
+Dataset Name: house_data_pakistan.csv
+Dataset Shape: 400 rows, 18 columns
+Training Records: 320
+Testing Records: 80
+Algorithm: Linear Regression
+MAE: 845801.345389
+MSE: 1303673965541.878906
+RMSE: 1141785.428853
+R^2 Score: 0.985053
+Model Location: C:\Users\Arsalan\Documents\HousePricePrediction_v2\model\house_price_model.pkl

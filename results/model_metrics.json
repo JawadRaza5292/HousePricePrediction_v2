@@ -1,0 +1,30 @@
+{
+  "training_date": "2026-07-20 10:09:10",
+  "dataset": "Real_House_Data_Sindh_cleaned.csv",
+  "best_model": {
+    "model_name": "GradientBoostingRegressor",
+    "mae": 1199338.66,
+    "rmse": 1804108.25,
+    "r2_score": 0.961422
+  },
+  "all_models": [
+    {
+      "model_name": "LinearRegression",
+      "mae": 2051086.54,
+      "rmse": 3356038.49,
+      "r2_score": 0.866506
+    },
+    {
+      "model_name": "RandomForestRegressor",
+      "mae": 1565963.24,
+      "rmse": 2316239.3,
+      "r2_score": 0.936412
+    },
+    {
+      "model_name": "GradientBoostingRegressor",
+      "mae": 1199338.66,
+      "rmse": 1804108.25,
+      "r2_score": 0.961422
+    }
+  ]
+}
