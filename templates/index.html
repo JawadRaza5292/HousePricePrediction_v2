@@ -5,9 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>House Price Prediction</title>
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/analytics.css') }}">
 </head>
 <body>
     <div class="page-shell">
+
+        <nav class="top-nav">
+            <div class="nav-brand">
+                <span class="nav-icon">🏠</span>
+                <span>HousePricePrediction</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/">Prediction</a></li>
+                <li><a href="/analytics">Analytics</a></li>
+            </ul>
+        </nav>
         <header class="hero-card">
             <div class="hero-content">
                 <p class="eyebrow">AI Powered Real Estate Analytics</p>

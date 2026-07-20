@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard — House Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/analytics.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="page-shell">
+
+        <!-- ── NAV ─────────────────────────────────────────────────── -->
+        <nav class="top-nav">
+            <div class="nav-brand">
+                <span class="nav-icon">🏠</span>
+                <span>HousePricePrediction</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="/">Prediction</a></li>
+                <li><a href="/analytics" class="active">Analytics</a></li>
+            </ul>
+        </nav>
+
+        <!-- ── HERO ────────────────────────────────────────────────── -->
+        <header class="hero-card analytics-hero">
+            <div class="hero-content">
+                <p class="eyebrow">Phase 4 — AI Real Estate Analytics</p>
+                <h1>Analytics Dashboard</h1>
+                <p class="hero-text">
+                    Live insights from <strong>{{ stats.total_properties | int }}</strong> Sindh property records
+                    powered by <strong>GradientBoostingRegressor</strong> (R² {{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%).
+                </p>
+            </div>
+            <div class="hero-badge">
+                <span>Model Accuracy</span>
+                <strong class="badge-big">{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%</strong>
+                <span>R² Score</span>
+            </div>
+        </header>
+
+        <!-- ── KPI CARDS ───────────────────────────────────────────── -->
+        <section class="kpi-grid">
+            <div class="kpi-card kpi-blue">
+                <div class="kpi-icon">🏘️</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Total Properties</span>
+                    <span class="kpi-value">{{ stats.total_properties | int }}</span>
+                </div>
+            </div>
+
+            <div class="kpi-card kpi-green">
+                <div class="kpi-icon">💰</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Average Price</span>
+                    <span class="kpi-value">PKR {{ "{:,.0f}".format(stats.average_price) }}</span>
+                </div>
+            </div>
+
+            <div class="kpi-card kpi-purple">
+                <div class="kpi-icon">📈</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Highest Price City</span>
+                    <span class="kpi-value">{{ city_analysis.highest_price_city.city }}</span>
+                    <span class="kpi-sub">PKR {{ "{:,.0f}".format(city_analysis.highest_price_city.average_price) }} avg</span>
+                </div>
+            </div>
+
+            <div class="kpi-card kpi-orange">
+                <div class="kpi-icon">📉</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Lowest Price City</span>
+                    <span class="kpi-value">{{ city_analysis.lowest_price_city.city }}</span>
+                    <span class="kpi-sub">PKR {{ "{:,.0f}".format(city_analysis.lowest_price_city.average_price) }} avg</span>
+                </div>
+            </div>
+
+            <div class="kpi-card kpi-teal">
+                <div class="kpi-icon">🤖</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Model Accuracy</span>
+                    <span class="kpi-value">{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%</span>
+                    <span class="kpi-sub">GradientBoostingRegressor</span>
+                </div>
+            </div>
+
+            <div class="kpi-card kpi-indigo">
+                <div class="kpi-icon">📐</div>
+                <div class="kpi-body">
+                    <span class="kpi-label">Avg Price / sqft</span>
+                    <span class="kpi-value">PKR {{ "{:,.0f}".format(stats.average_price_per_sqft) }}</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CHARTS ROW 1 ────────────────────────────────────────── -->
+        <section class="charts-grid">
+            <div class="chart-card chart-wide">
+                <h3 class="chart-title">Average Property Price by City</h3>
+                <p class="chart-sub">PKR in millions — all 8 Sindh cities</p>
+                <div class="chart-wrap">
+                    <canvas id="cityPriceChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3 class="chart-title">Property Type Distribution</h3>
+                <p class="chart-sub">Share of each property category</p>
+                <div class="chart-wrap chart-wrap-sm">
+                    <canvas id="propTypeChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CHARTS ROW 2 ────────────────────────────────────────── -->
+        <section class="charts-grid">
+            <div class="chart-card">
+                <h3 class="chart-title">Price Range Distribution</h3>
+                <p class="chart-sub">Number of properties per price bracket</p>
+                <div class="chart-wrap">
+                    <canvas id="priceRangeChart"></canvas>
+                </div>
+            </div>
+
+            <div class="chart-card">
+                <h3 class="chart-title">Property Count by City</h3>
+                <p class="chart-sub">Total listings per city</p>
+                <div class="chart-wrap">
+                    <canvas id="cityCountChart"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── MODEL PERFORMANCE ───────────────────────────────────── -->
+        <section class="model-section">
+            <div class="model-header">
+                <h2>Model Performance</h2>
+                <p>Trained on <strong>{{ model_metrics.dataset }}</strong> &nbsp;·&nbsp; {{ model_metrics.training_date }}</p>
+            </div>
+
+            <div class="model-grid">
+                <div class="model-metric-card best-model">
+                    <span class="model-badge">Best Model</span>
+                    <span class="model-name">{{ model_metrics.best_model.model_name }}</span>
+                    <div class="model-stats">
+                        <div class="mstat">
+                            <span class="mstat-label">R² Score</span>
+                            <span class="mstat-value accent-green">{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%</span>
+                        </div>
+                        <div class="mstat">
+                            <span class="mstat-label">MAE</span>
+                            <span class="mstat-value">PKR {{ "{:,.0f}".format(model_metrics.best_model.mae) }}</span>
+                        </div>
+                        <div class="mstat">
+                            <span class="mstat-label">RMSE</span>
+                            <span class="mstat-value">PKR {{ "{:,.0f}".format(model_metrics.best_model.rmse) }}</span>
+                        </div>
+                    </div>
+                </div>
+
+                {% for m in model_metrics.all_models %}
+                <div class="model-metric-card {% if m.model_name == model_metrics.best_model.model_name %}is-best{% endif %}">
+                    <span class="model-name-sm">{{ m.model_name }}</span>
+                    <div class="r2-bar-wrap">
+                        <div class="r2-bar" style="width: {{ "%.1f"|format(m.r2_score * 100) }}%"></div>
+                    </div>
+                    <div class="model-stats-sm">
+                        <span>R² <strong>{{ "%.2f"|format(m.r2_score * 100) }}%</strong></span>
+                        <span>MAE <strong>{{ "{:,.0f}".format(m.mae) }}</strong></span>
+                        <span>RMSE <strong>{{ "{:,.0f}".format(m.rmse) }}</strong></span>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </section>
+
+        <!-- ── CITY DETAILS TABLE ──────────────────────────────────── -->
+        <section class="table-section">
+            <div class="table-header">
+                <h2>City-Level Statistics</h2>
+                <p>Detailed breakdown for all 8 Sindh cities</p>
+            </div>
+            <div class="table-wrap">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>City</th>
+                            <th>Properties</th>
+                            <th>Avg Price (PKR)</th>
+                            <th>Min Price (PKR)</th>
+                            <th>Max Price (PKR)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in city_analysis.city_details %}
+                        <tr>
+                            <td><strong>{{ row.city }}</strong></td>
+                            <td>{{ row.property_count }}</td>
+                            <td>{{ "{:,.0f}".format(row.average_price) }}</td>
+                            <td>{{ "{:,.0f}".format(row.minimum_price) }}</td>
+                            <td>{{ "{:,.0f}".format(row.maximum_price) }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- ── FOOTER ──────────────────────────────────────────────── -->
+        <footer class="dash-footer">
+            <span>HousePricePrediction v2 &nbsp;·&nbsp; Phase 4 Analytics &nbsp;·&nbsp; Sindh, Pakistan</span>
+            <a href="/">← Back to Prediction</a>
+        </footer>
+
+    </div><!-- /page-shell -->
+
+    <!-- ── CHART DATA (injected by Flask/Jinja2) ──────────────────── -->
+    <script>
+    const CITY_LABELS  = {{ city_analysis.average_price_by_city.keys()  | list | tojson }};
+    const CITY_PRICES  = {{ city_analysis.average_price_by_city.values() | list | tojson }};
+    const CITY_COUNTS  = {{ city_analysis.property_count_by_city.values() | list | tojson }};
+
+    const TYPE_LABELS  = {{ property_types.keys()  | list | tojson }};
+    const TYPE_COUNTS  = {{ property_types.values() | list | tojson }};
+
+    const RANGE_LABELS = {{ price_ranges | map(attribute='range') | list | tojson }};
+    const RANGE_COUNTS = {{ price_ranges | map(attribute='count') | list | tojson }};
+
+    const PALETTE = ['#3B82F6','#10B981','#F59E0B','#EF4444','#8B5CF6','#06B6D4','#F97316','#EC4899'];
+    const PALETTE2 = ['#6366F1','#22C55E','#EAB308','#F43F5E','#14B8A6','#A855F7'];
+
+    const CHART_DEFAULTS = {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+            legend: { labels: { font: { family: "'Segoe UI', sans-serif", size: 12 }, color: '#122033' } }
+        }
+    };
+
+    // 1. Average price by city (bar)
+    new Chart(document.getElementById('cityPriceChart'), {
+        type: 'bar',
+        data: {
+            labels: CITY_LABELS,
+            datasets: [{
+                label: 'Avg Price (PKR Millions)',
+                data: CITY_PRICES.map(v => +(v / 1e6).toFixed(2)),
+                backgroundColor: PALETTE,
+                borderRadius: 8,
+                borderSkipped: false,
+            }]
+        },
+        options: {
+            ...CHART_DEFAULTS,
+            plugins: {
+                ...CHART_DEFAULTS.plugins,
+                legend: { display: false },
+                tooltip: { callbacks: { label: ctx => ` PKR ${ctx.parsed.y.toFixed(2)}M` } }
+            },
+            scales: {
+                y: { ticks: { callback: v => `${v}M` }, grid: { color: '#e8f0fe' } },
+                x: { grid: { display: false } }
+            }
+        }
+    });
+
+    // 2. Property type distribution (doughnut)
+    new Chart(document.getElementById('propTypeChart'), {
+        type: 'doughnut',
+        data: {
+            labels: TYPE_LABELS,
+            datasets: [{ data: TYPE_COUNTS, backgroundColor: PALETTE2, hoverOffset: 10 }]
+        },
+        options: {
+            ...CHART_DEFAULTS,
+            cutout: '62%',
+            plugins: {
+                ...CHART_DEFAULTS.plugins,
+                tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.parsed}` } }
+            }
+        }
+    });
+
+    // 3. Price range distribution (bar)
+    new Chart(document.getElementById('priceRangeChart'), {
+        type: 'bar',
+        data: {
+            labels: RANGE_LABELS,
+            datasets: [{
+                label: 'Properties',
+                data: RANGE_COUNTS,
+                backgroundColor: PALETTE,
+                borderRadius: 8,
+                borderSkipped: false,
+            }]
+        },
+        options: {
+            ...CHART_DEFAULTS,
+            plugins: { ...CHART_DEFAULTS.plugins, legend: { display: false } },
+            scales: {
+                y: { grid: { color: '#e8f0fe' } },
+                x: { grid: { display: false } }
+            }
+        }
+    });
+
+    // 4. City property count (horizontal bar)
+    new Chart(document.getElementById('cityCountChart'), {
+        type: 'bar',
+        data: {
+            labels: CITY_LABELS,
+            datasets: [{
+                label: 'Properties',
+                data: CITY_COUNTS,
+                backgroundColor: PALETTE,
+                borderRadius: 8,
+                borderSkipped: false,
+            }]
+        },
+        options: {
+            ...CHART_DEFAULTS,
+            indexAxis: 'y',
+            plugins: { ...CHART_DEFAULTS.plugins, legend: { display: false } },
+            scales: {
+                x: { grid: { color: '#e8f0fe' } },
+                y: { grid: { display: false } }
+            }
+        }
+    });
+    </script>
+</body>
+</html>

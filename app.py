@@ -1,3 +1,4 @@
+import json
 import pickle
 from pathlib import Path
 
@@ -9,6 +10,7 @@ app = Flask(__name__)
 
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_PATH = BASE_DIR / "model" / "house_price_model.pkl"
+METRICS_PATH = BASE_DIR / "results" / "model_metrics.json"
 
 # Load the pre-trained pipeline (preprocessing + model)
 with MODEL_PATH.open("rb") as file:
@@ -95,6 +97,30 @@ def prepare_feature_frame(payload):
 def index():
     """Render the main prediction page."""
     return render_template("index.html")
+
+
+@app.route("/analytics")
+def analytics():
+    """Render the Phase 4 analytics dashboard."""
+    from analytics.reports import AnalyticsReporter
+    from analytics.visualization import ChartData
+
+    reporter = AnalyticsReporter()
+    charts   = ChartData()
+
+    model_metrics = {}
+    if METRICS_PATH.exists():
+        model_metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+
+    return render_template(
+        "analytics.html",
+        stats=reporter._stats.get_summary(),
+        city_analysis=reporter._cities.get_summary(),
+        property_types=reporter.property_type_distribution(),
+        price_ranges=reporter.price_range_distribution(),
+        model_metrics=model_metrics,
+        charts=charts.all_charts(),
+    )
 
 
 @app.route("/predict", methods=["POST"])
