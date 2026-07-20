@@ -157,6 +157,11 @@ class PropertyValidator:
             )
         return result.is_valid, result.errors, result.warnings
 
+    def validate(self, property_obj: Property) -> dict:
+        """Compatibility wrapper — returns {valid, errors, warnings} dict."""
+        is_valid, errors, warnings = self.validate_property(property_obj)
+        return {"valid": is_valid, "errors": errors, "warnings": warnings}
+
     # ------------------------------------------------------------------
     # Normalizer (utility)
     # ------------------------------------------------------------------

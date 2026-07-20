@@ -352,6 +352,20 @@ class PropertyCleaner:
     def __init__(self):
         pass
 
+    def clean_text(self, text: str) -> str:
+        """Strip and collapse internal whitespace. Returns '' for None."""
+        if text is None:
+            return ""
+        import re
+        return re.sub(r" +", " ", text).strip()
+
+    def clean_price(self, price) -> float:
+        """Convert formatted price string (e.g. 'PKR 5,000,000') to float."""
+        try:
+            return float(str(price).replace("PKR", "").replace(",", "").strip())
+        except (ValueError, TypeError):
+            return 0.0
+
     def clean(self, property_data: dict) -> dict:
         """
         Clean a single property record before database insertion.

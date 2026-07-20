@@ -102,8 +102,8 @@ def _row_to_property(row: sqlite3.Row) -> Property:
 class DatabaseManager:
     """Manages all SQLite interactions for the properties database."""
 
-    def __init__(self, db_path: Optional[Path] = None) -> None:
-        self._db_path = db_path or CONFIG.database_path
+    def __init__(self, db_path: Optional[Path] = None, database_path: Optional[Path] = None) -> None:
+        self._db_path = database_path or db_path or CONFIG.database_path
         self._conn: Optional[sqlite3.Connection] = None
 
     # ------------------------------------------------------------------
@@ -119,6 +119,10 @@ class DatabaseManager:
     # ------------------------------------------------------------------
     # Connection
     # ------------------------------------------------------------------
+    def connect(self) -> sqlite3.Connection:
+        """Return the active connection, opening it if needed."""
+        return self._get_conn()
+
     def create_connection(self) -> None:
         """Open the SQLite connection and enable WAL + row_factory."""
         try:
@@ -155,22 +159,23 @@ class DatabaseManager:
     # ------------------------------------------------------------------
     # Write operations
     # ------------------------------------------------------------------
-    def insert_property(self, prop: Property) -> bool:
-        """Insert a property record. Returns True if inserted, False if skipped."""
+    def insert_property(self, prop: Property) -> Optional[Property]:
+        """Insert a property record. Returns the Property with .id set, or None if skipped."""
         try:
             data = prop.to_dict()
             data.pop("id", None)
-            cursor = self._get_conn().execute(_INSERT_SQL, data)
-            self._get_conn().commit()
-            inserted = cursor.rowcount > 0
-            if inserted:
+            conn = self._get_conn()
+            cursor = conn.execute(_INSERT_SQL, data)
+            conn.commit()
+            if cursor.rowcount > 0:
+                prop.id = cursor.lastrowid
                 logger.info("Inserted property: %s", prop.house_id)
-            else:
-                logger.debug("Skipped duplicate: %s", prop.house_id)
-            return inserted
+                return prop
+            logger.debug("Skipped duplicate: %s", prop.house_id)
+            return None
         except sqlite3.Error as exc:
             logger.error("insert_property failed: %s", exc)
-            return False
+            return None
 
     def update_property(self, prop: Property) -> bool:
         """Update an existing property by house_id. Returns True on success."""
@@ -205,12 +210,17 @@ class DatabaseManager:
     # ------------------------------------------------------------------
     # Read operations
     # ------------------------------------------------------------------
-    def get_property_by_id(self, house_id: str) -> Optional[Property]:
-        """Fetch a single property by house_id."""
+    def get_property_by_id(self, id_value) -> Optional[Property]:
+        """Fetch by house_id (str) or by integer row id."""
         try:
-            row = self._get_conn().execute(
-                "SELECT * FROM properties WHERE house_id=?", (house_id,)
-            ).fetchone()
+            if isinstance(id_value, int):
+                row = self._get_conn().execute(
+                    "SELECT * FROM properties WHERE id=?", (id_value,)
+                ).fetchone()
+            else:
+                row = self._get_conn().execute(
+                    "SELECT * FROM properties WHERE house_id=?", (id_value,)
+                ).fetchone()
             return _row_to_property(row) if row else None
         except sqlite3.Error as exc:
             logger.error("get_property_by_id failed: %s", exc)
