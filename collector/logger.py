@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import logging
+import os
 import sys
 from logging.handlers import RotatingFileHandler
 from pathlib import Path
@@ -39,35 +40,31 @@ def get_logger(name: str = "") -> logging.Logger:
     logger.setLevel(CONFIG.LOG_LEVEL)
     logger.propagate = False
 
-    # Create logs directory if it does not exist
-    CONFIG.logs_dir.mkdir(parents=True, exist_ok=True)
-
     # Log format
     formatter = logging.Formatter(
         "%(asctime)s | %(levelname)s | %(name)s | %(message)s",
         datefmt="%Y-%m-%d %H:%M:%S",
     )
 
-    # File handler
-    file_handler = RotatingFileHandler(
-        filename=CONFIG.log_file,
-        maxBytes=5 * 1024 * 1024,  # 5 MB
-        backupCount=5,
-        encoding="utf-8",
-    )
-
-    file_handler.setLevel(logging.INFO)
-    file_handler.setFormatter(formatter)
-
-    # Console handler
+    # Console handler — always present
     console_handler = logging.StreamHandler()
-
     console_handler.setLevel(logging.INFO)
     console_handler.setFormatter(formatter)
-
-    # Add handlers
-    logger.addHandler(file_handler)
     logger.addHandler(console_handler)
+
+    # File handler — local only (skipped on Vercel read-only filesystem)
+    if not os.environ.get("VERCEL"):
+        CONFIG.logs_dir.mkdir(parents=True, exist_ok=True)
+
+        file_handler = RotatingFileHandler(
+            filename=CONFIG.log_file,
+            maxBytes=5 * 1024 * 1024,  # 5 MB
+            backupCount=5,
+            encoding="utf-8",
+        )
+        file_handler.setLevel(logging.INFO)
+        file_handler.setFormatter(formatter)
+        logger.addHandler(file_handler)
 
     return logger
 
