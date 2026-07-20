@@ -16,6 +16,10 @@ if str(PROJECT_ROOT) not in sys.path:
 from collector.logger import get_logger
 from collector.models import Property
 from collector.service import PropertyService
+from analytics.statistics import PropertyStatistics
+from analytics.city_analysis import CityAnalysis
+from analytics.reports import AnalyticsReporter
+from analytics.visualization import ChartData
 
 
 logger = get_logger("api")
@@ -118,6 +122,10 @@ app = FastAPI(
 
 
 service = PropertyService()
+_stats    = PropertyStatistics()
+_cities   = CityAnalysis()
+_reporter = AnalyticsReporter()
+_charts   = ChartData()
 
 
 @app.get("/")
@@ -460,6 +468,76 @@ def property_to_response(
         **data
     )
 
+
+
+# ======================================================================
+# Phase 4 — Analytics Endpoints
+# ======================================================================
+
+@app.get("/analytics/summary")
+def analytics_summary() -> dict[str, Any]:
+    """Return core property statistics."""
+    try:
+        return _stats.get_summary()
+    except Exception as exc:
+        logger.exception("analytics_summary failed: %s", exc)
+        raise HTTPException(status_code=500, detail="Analytics summary failed")
+
+
+@app.get("/analytics/cities")
+def analytics_cities() -> dict[str, Any]:
+    """Return per-city property statistics."""
+    try:
+        return _cities.get_summary()
+    except Exception as exc:
+        logger.exception("analytics_cities failed: %s", exc)
+        raise HTTPException(status_code=500, detail="City analytics failed")
+
+
+@app.get("/analytics/property-types")
+def analytics_property_types() -> dict[str, Any]:
+    """Return property type distribution."""
+    try:
+        return {
+            "property_type_distribution": _reporter.property_type_distribution()
+        }
+    except Exception as exc:
+        logger.exception("analytics_property_types failed: %s", exc)
+        raise HTTPException(status_code=500, detail="Property type analytics failed")
+
+
+@app.get("/analytics/prices")
+def analytics_prices() -> dict[str, Any]:
+    """Return price statistics and range distribution."""
+    try:
+        return {
+            "summary":            _stats.get_summary(),
+            "price_range_distribution": _reporter.price_range_distribution(),
+            "average_price_by_city":    _cities.average_price_by_city(),
+        }
+    except Exception as exc:
+        logger.exception("analytics_prices failed: %s", exc)
+        raise HTTPException(status_code=500, detail="Price analytics failed")
+
+
+@app.get("/analytics/charts")
+def analytics_charts() -> dict[str, Any]:
+    """Return all Chart.js-ready chart data for the dashboard."""
+    try:
+        return _charts.all_charts()
+    except Exception as exc:
+        logger.exception("analytics_charts failed: %s", exc)
+        raise HTTPException(status_code=500, detail="Chart data generation failed")
+
+
+@app.get("/analytics/model")
+def analytics_model() -> dict[str, Any]:
+    """Return ML model performance metrics."""
+    try:
+        return _reporter.model_performance()
+    except Exception as exc:
+        logger.exception("analytics_model failed: %s", exc)
+        raise HTTPException(status_code=500, detail="Model metrics failed")
 
 
 if __name__ == "__main__":

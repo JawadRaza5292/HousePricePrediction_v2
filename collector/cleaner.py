@@ -335,3 +335,70 @@ if __name__ == "__main__":
     cleaner = DataCleaner()
     cleaner.clean_all()
     print("DataCleaner module loaded successfully.")
+# ======================================================================
+# Database/API compatibility cleaner
+# Used by collector.service.py
+# ======================================================================
+
+class PropertyCleaner:
+    """
+    Compatibility cleaner for API/database property records.
+
+    The DataCleaner class above handles CSV/XLSX datasets.
+    This class handles individual property dictionaries
+    coming from FastAPI requests.
+    """
+
+    def __init__(self):
+        pass
+
+    def clean(self, property_data: dict) -> dict:
+        """
+        Clean a single property record before database insertion.
+        """
+
+        cleaned = {}
+
+        for key, value in property_data.items():
+
+            # Remove extra spaces
+            if isinstance(value, str):
+                value = value.strip()
+
+            cleaned[key] = value
+
+
+        # Normalize city
+        if "city" in cleaned and cleaned["city"]:
+            cleaned["city"] = str(cleaned["city"]).title()
+
+
+        # Normalize property type
+        if "property_type" in cleaned and cleaned["property_type"]:
+            cleaned["property_type"] = str(
+                cleaned["property_type"]
+            ).title()
+
+
+        # Normalize Yes/No fields
+        yes_no_fields = [
+            "garage",
+            "furnished",
+            "solar_system",
+            "electricity_backup"
+        ]
+
+        for field in yes_no_fields:
+
+            if field in cleaned:
+
+                value = str(cleaned[field]).lower()
+
+                if value in {"yes", "y", "true", "1"}:
+                    cleaned[field] = "Yes"
+
+                elif value in {"no", "n", "false", "0"}:
+                    cleaned[field] = "No"
+
+
+        return cleaned
