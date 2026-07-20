@@ -110,7 +110,12 @@ class Config:
 
 CONFIG = Config()
 
-CONFIG.create_directories()
+# Skip directory creation on Vercel (read-only filesystem at /var/task).
+# VERCEL environment variable is set automatically by the Vercel runtime.
+# On local Windows development this block runs normally.
+import os as _os
+if not _os.environ.get("VERCEL"):
+    CONFIG.create_directories()
 
 
 # ==========================================
