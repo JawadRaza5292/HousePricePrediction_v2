@@ -4,7 +4,6 @@ City-level property analysis for Phase 4 Analytics Platform.
 """
 from __future__ import annotations
 
-import sqlite3
 import sys
 from pathlib import Path
 from typing import Any
@@ -14,6 +13,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from collector.config import CONFIG
+from analytics.connection import analytics_connection
 from collector.logger import get_logger
 
 logger = get_logger("analytics.city_analysis")
@@ -25,10 +25,8 @@ class CityAnalysis:
     def __init__(self, db_path: Path | None = None) -> None:
         self._db_path = db_path or CONFIG.database_path
 
-    def _connect(self) -> sqlite3.Connection:
-        conn = sqlite3.connect(str(self._db_path))
-        conn.row_factory = sqlite3.Row
-        return conn
+    def _connect(self):
+        return analytics_connection(self._db_path)
 
     # ------------------------------------------------------------------
     def property_count_by_city(self) -> dict[str, int]:

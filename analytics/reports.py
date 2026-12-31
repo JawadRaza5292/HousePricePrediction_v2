@@ -6,7 +6,6 @@ Combines database statistics, city analysis, and ML model metrics.
 from __future__ import annotations
 
 import json
-import sqlite3
 import sys
 from pathlib import Path
 from typing import Any
@@ -16,6 +15,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from collector.config import CONFIG
+from analytics.connection import analytics_connection
 from collector.logger import get_logger
 from analytics.statistics import PropertyStatistics
 from analytics.city_analysis import CityAnalysis
@@ -33,10 +33,8 @@ class AnalyticsReporter:
         self._cities = CityAnalysis(db_path)
         self._db_path = db_path or CONFIG.database_path
 
-    def _connect(self) -> sqlite3.Connection:
-        conn = sqlite3.connect(str(self._db_path))
-        conn.row_factory = sqlite3.Row
-        return conn
+    def _connect(self):
+        return analytics_connection(self._db_path)
 
     # ------------------------------------------------------------------
     def property_type_distribution(self) -> dict[str, int]:
