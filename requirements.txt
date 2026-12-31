@@ -10,13 +10,14 @@ uvicorn>=0.30,<1.0
 gunicorn>=21.2,<22.0
 
 # Data Processing
-pandas>=2.0,<3.0
-numpy>=1.26,<3.0
+pandas==2.3.3
+numpy==2.5.1
 openpyxl>=3.1,<4.0
 
 # Machine Learning
-scikit-learn>=1.4,<2.0
-joblib>=1.3,<2.0
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
 
 # Template Engine
 jinja2>=3.1,<4.0

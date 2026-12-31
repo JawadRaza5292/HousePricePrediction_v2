@@ -1,5 +1,6 @@
 import json
 import pickle
+import sqlite3
 from pathlib import Path
 
 import pandas as pd
@@ -103,14 +104,24 @@ def index():
 def analytics():
     """Render the Phase 4 analytics dashboard."""
     from analytics.reports import AnalyticsReporter
-    from analytics.visualization import ChartData
+    from analytics.connection import analytics_connection
+    from collector.config import CONFIG
+
+    # Verify that the snapshot is available before calculating aggregates.
+    # Missing data is an availability error, not a zero-property market.
+    try:
+        with analytics_connection(CONFIG.database_path) as conn:
+            conn.execute("SELECT COUNT(*) FROM properties").fetchone()
+    except sqlite3.Error:
+        app.logger.exception("Analytics snapshot is unavailable")
+        return render_template("analytics_unavailable.html"), 503
 
     reporter = AnalyticsReporter()
-    charts   = ChartData()
-
     model_metrics = {}
-    if METRICS_PATH.exists():
+    try:
         model_metrics = json.loads(METRICS_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        app.logger.warning("Model metrics are unavailable")
 
     return render_template(
         "analytics.html",
@@ -119,7 +130,6 @@ def analytics():
         property_types=reporter.property_type_distribution(),
         price_ranges=reporter.price_range_distribution(),
         model_metrics=model_metrics,
-        charts=charts.all_charts(),
     )
 
 
