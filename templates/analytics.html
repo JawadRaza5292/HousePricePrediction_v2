@@ -30,13 +30,12 @@
                 <p class="eyebrow">Phase 4 — AI Real Estate Analytics</p>
                 <h1>Analytics Dashboard</h1>
                 <p class="hero-text">
-                    Live insights from <strong>{{ stats.total_properties | int }}</strong> Sindh property records
-                    powered by <strong>GradientBoostingRegressor</strong> (R² {{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%).
+                    Insights from a bundled dataset of <strong>{{ stats.total_properties | int }}</strong> simulated Sindh property records. Not live market valuations.
                 </p>
             </div>
             <div class="hero-badge">
-                <span>Model Accuracy</span>
-                <strong class="badge-big">{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%</strong>
+                <span>Development holdout</span>
+                <strong class="badge-big">{% if model_metrics.best_model %}{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%{% else %}N/A{% endif %}</strong>
                 <span>R² Score</span>
             </div>
         </header>
@@ -63,8 +62,8 @@
                 <div class="kpi-icon">📈</div>
                 <div class="kpi-body">
                     <span class="kpi-label">Highest Price City</span>
-                    <span class="kpi-value">{{ city_analysis.highest_price_city.city }}</span>
-                    <span class="kpi-sub">PKR {{ "{:,.0f}".format(city_analysis.highest_price_city.average_price) }} avg</span>
+                    <span class="kpi-value">{{ city_analysis.highest_price_city.city | default("N/A") }}</span>
+                    <span class="kpi-sub">{% if city_analysis.highest_price_city %}PKR {{ "{:,.0f}".format(city_analysis.highest_price_city.average_price) }} avg{% else %}No data{% endif %}</span>
                 </div>
             </div>
 
@@ -72,16 +71,16 @@
                 <div class="kpi-icon">📉</div>
                 <div class="kpi-body">
                     <span class="kpi-label">Lowest Price City</span>
-                    <span class="kpi-value">{{ city_analysis.lowest_price_city.city }}</span>
-                    <span class="kpi-sub">PKR {{ "{:,.0f}".format(city_analysis.lowest_price_city.average_price) }} avg</span>
+                    <span class="kpi-value">{{ city_analysis.lowest_price_city.city | default("N/A") }}</span>
+                    <span class="kpi-sub">{% if city_analysis.lowest_price_city %}PKR {{ "{:,.0f}".format(city_analysis.lowest_price_city.average_price) }} avg{% else %}No data{% endif %}</span>
                 </div>
             </div>
 
             <div class="kpi-card kpi-teal">
                 <div class="kpi-icon">🤖</div>
                 <div class="kpi-body">
-                    <span class="kpi-label">Model Accuracy</span>
-                    <span class="kpi-value">{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%</span>
+                    <span class="kpi-label">Model R² Score</span>
+                    <span class="kpi-value">{% if model_metrics.best_model %}{{ "%.2f"|format(model_metrics.best_model.r2_score * 100) }}%{% else %}N/A{% endif %}</span>
                     <span class="kpi-sub">GradientBoostingRegressor</span>
                 </div>
             </div>
@@ -134,6 +133,7 @@
         </section>
 
         <!-- ── MODEL PERFORMANCE ───────────────────────────────────── -->
+        {% if model_metrics.best_model %}
         <section class="model-section">
             <div class="model-header">
                 <h2>Model Performance</h2>
@@ -175,6 +175,8 @@
                 {% endfor %}
             </div>
         </section>
+
+        {% endif %}
 
         <!-- ── CITY DETAILS TABLE ──────────────────────────────────── -->
         <section class="table-section">
@@ -220,7 +222,8 @@
     <script>
     const CITY_LABELS  = {{ city_analysis.average_price_by_city.keys()  | list | tojson }};
     const CITY_PRICES  = {{ city_analysis.average_price_by_city.values() | list | tojson }};
-    const CITY_COUNTS  = {{ city_analysis.property_count_by_city.values() | list | tojson }};
+    const CITY_COUNT_LABELS = {{ city_analysis.property_count_by_city.keys() | list | tojson }};
+    const CITY_COUNTS = {{ city_analysis.property_count_by_city.values() | list | tojson }};
 
     const TYPE_LABELS  = {{ property_types.keys()  | list | tojson }};
     const TYPE_COUNTS  = {{ property_types.values() | list | tojson }};
@@ -310,7 +313,7 @@
     new Chart(document.getElementById('cityCountChart'), {
         type: 'bar',
         data: {
-            labels: CITY_LABELS,
+            labels: CITY_COUNT_LABELS,
             datasets: [{
                 label: 'Properties',
                 data: CITY_COUNTS,
